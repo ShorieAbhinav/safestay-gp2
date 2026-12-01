@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SafeStay
+.env
+cache/
+data/raw/
+*.parquet
+!outputs/*.parquet
+spark-warehouse/
