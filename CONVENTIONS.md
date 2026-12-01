@@ -1,0 +1,75 @@
+# SafeStay conventions (Group 53, Chicago)
+
+Paste this file at the start of every AI chat so both of us build code that fits together.
+Project: CS4371 Group Project 2. Due Dec 5, 11:59 pm. City: Chicago.
+
+## Ownership
+
+Abhinav: Tasks 1, 2, 3, 6, 7. Modules: llm.py, numcheck.py, outlook.py, categories.py, t1_*.py.
+Sarah: Tasks 4, 5, 8. Modules: cache.py, geo.py, hotels, attractions, app.py.
+
+## Shared rules
+
+1. Every constant (URLs, paths, dates, field names) lives in src/config.py. Nothing else hardcodes them.
+2. Keys come from environment variables only: SOCRATA_APP_TOKEN, GROQ_API_KEY, GEMINI_API_KEY, SERPAPI_KEY. Never commit a key.
+3. Every API response is cached to disk with its retrieval time. Wait 1 second between calls to the same service.
+4. Every number shown to a user comes from our data or an API response. LLM estimates are labelled as such. Hotel prices show when they were retrieved.
+5. Say "reported incidents", never "dangerous" or "safe". Never use demographic fields.
+6. No LangChain, LlamaIndex, CrewAI or similar. No real bookings or payment handling.
+7. No comments that only restate the code. Tests check behaviour, never internals.
+8. Pull from main before each session. Push small commits often. Work on main unless we agree otherwise.
+
+## Data conventions
+
+* month is an int 1 to 12 everywhere.
+* Neighbourhood names are the uppercase community names from the Chicago community areas GeoJSON, for example ROGERS PARK, exactly as spelled there.
+* Temperatures in degrees F, distances in km.
+* Category values: "crimes against persons", "crimes against property", "other".
+
+## Data contract: outputs/neighbourhood_month.parquet
+
+One row per neighbourhood, year (2022 to 2024) and month. 77 neighbourhoods, 2772 rows, zero months included.
+Columns: neighbourhood, year, month, total, persons, property, other, top1_offence, top2_offence, top3_offence.
+total = persons + property + other.
+
+## Function signatures
+
+src/outlook.py (Abhinav)
+* outlook(month) -> DataFrame: neighbourhood, month_avg, persons_avg, property_avg, overall_avg, share_pct, seasonal_ratio
+* top_lists(o) -> DataFrame: list, neighbourhood, month_avg, share_pct, seasonal_ratio, persons_avg, property_avg (15 rows, rounded)
+
+src/llm.py (Abhinav)
+* chat(system, user, provider="groq", model="openai/gpt-oss-120b") -> str, temperature 0
+* chat_json(system, user, required_keys) -> dict, validated, raises on bad JSON
+
+src/numcheck.py (Abhinav)
+* numbers_ok(summary_text, data_text) -> (bool, list of numbers not found in the data)
+
+src/cache.py (Sarah)
+* cached_get(url, params=None, headers=None) -> (data, retrieved_at, from_cache)
+
+src/geo.py (Sarah)
+* point_in_polygon(lon, lat, rings) -> bool, ray casting written by us
+* find_neighbourhood(lon, lat, features) -> str or None
+* haversine_km(lat1, lon1, lat2, lon2) -> float
+
+Task 4 (Sarah)
+* find_hotels(check_in, nights, guests, max_price, month) -> DataFrame
+* Columns: hotel_key, hotel, lat, lon, neighbourhood, one price column per booking site, cheapest_site, cheapest_nightly, total_stay, retrieved_at, from_cache
+
+Task 6 (Abhinav)
+* best_months() -> DataFrame: month, avg_temp_f, distance_from_70f, avg_incidents, score, rank
+
+Task 8 (Sarah)
+* attractions(month) -> DataFrame, neighbourhood_ranking(month, max_price) -> DataFrame
+
+## Outputs (all in outputs/)
+
+t1_summary.txt, neighbourhood_month.parquet, t2_outlook_<month>.csv, t2_summary_<month>.md,
+t3_llm_answers.json, t3_comparison.csv, t3_metrics.txt, t4_hotels.csv, t4_nearby.csv,
+t5_transcripts.md, t6_best_months.csv, t7_evaluation.csv,
+t8_attractions_<month>.csv, t8_neighbourhoods_<month>.csv, t8_summary_<month>.md
+
+## Run order (from src/)
+
+python3 t1_download.py, t1_ingest.py, t1_boundaries.py, t1_clean.py, t1_categorize.py, t1_summarise.py, t1_write_summary.py
