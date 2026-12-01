@@ -11,7 +11,7 @@ Sarah: Tasks 4, 5, 8. Modules: cache.py, geo.py, hotels, attractions, app.py.
 ## Shared rules
 
 1. Every constant (URLs, paths, dates, field names) lives in src/config.py. Nothing else hardcodes them.
-2. Keys come from environment variables only: SOCRATA_APP_TOKEN, GROQ_API_KEY, GEMINI_API_KEY, SERPAPI_KEY. Never commit a key.
+2. Keys come from environment variables only: SOCRATA_APP_TOKEN, GROQ_API_KEY, GEMINI_API_KEY, SERPAPI_KEY. Each of us keeps our own keys in a local .env file (copy .env.example). config.py loads it with python-dotenv, so scripts never need export. .env is git ignored. Never commit a key.
 3. Every API response is cached to disk with its retrieval time. Wait 1 second between calls to the same service.
 4. Every number shown to a user comes from our data or an API response. LLM estimates are labelled as such. Hotel prices show when they were retrieved.
 5. Say "reported incidents", never "dangerous" or "safe". Never use demographic fields.
@@ -41,10 +41,16 @@ src/outlook.py (Abhinav)
 src/llm.py (Abhinav)
 * chat(system, user, provider="groq", model="openai/gpt-oss-120b") -> str, temperature 0
 * Endpoints for groq, openrouter and ollama live in config.LLM_ENDPOINTS
-* chat_json(system, user, required_keys) -> dict, validated, raises on bad JSON
+* chat_json(system, user, required_keys, provider=..., model=...) -> dict, validated, raises on bad JSON or missing keys. Extra keyword args go to chat.
 
 src/numcheck.py (Abhinav)
-* numbers_ok(summary_text, data_text) -> (bool, list of numbers not found in the data)
+* numbers_ok(summary_text, data_text, allowed=()) -> (bool, list of numbers not found in the data). allowed lists harmless numbers such as years or the 5 in top 5. Commas in data_text are treated as separators, so pass data as CSV or JSON text.
+
+src/grounded.py (Abhinav)
+* grounded_summary(system, user_intro, data_text, allowed=(), tries=3) -> (summary or None, attempts)
+* Sends data_text (CSV or JSON text) to the main LLM, runs numbers_ok on the reply, retries with the unmatched numbers named, returns None if it never passes. Tasks 2, 5 and 8 all use it. When it returns None, show the table alone.
+
+config.OUTPUTS is the outputs/ folder path.
 
 src/cache.py (Sarah)
 * cached_get(url, params=None, headers=None) -> (data, retrieved_at, from_cache)
