@@ -1,0 +1,26 @@
+[
+  [
+    "rows at start",
+    764131
+  ],
+  [
+    "after dropping duplicate ids",
+    764131
+  ],
+  [
+    "after dropping rows without a date",
+    764131
+  ],
+  [
+    "after dropping rows without a neighbourhood",
+    763034
+  ],
+  [
+    "after dropping rows without coordinates",
+    753590
+  ],
+  [
+    "after dropping rows outside Chicago",
+    753588
+  ]
+]
