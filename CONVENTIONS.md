@@ -40,6 +40,7 @@ src/outlook.py (Abhinav)
 
 src/llm.py (Abhinav)
 * chat(system, user, provider="groq", model="openai/gpt-oss-120b") -> str, temperature 0
+* Endpoints for groq, openrouter and ollama live in config.LLM_ENDPOINTS
 * chat_json(system, user, required_keys) -> dict, validated, raises on bad JSON
 
 src/numcheck.py (Abhinav)
@@ -47,6 +48,7 @@ src/numcheck.py (Abhinav)
 
 src/cache.py (Sarah)
 * cached_get(url, params=None, headers=None) -> (data, retrieved_at, from_cache)
+* cached_json(key_parts, fetch) -> (data, retrieved_at, from_cache): generic disk cache. key_parts is a list of strings that identify the call, fetch is a function that returns JSON data when nothing is cached. cached_get is built on it. llm.py uses it for every LLM call, so LLM responses are cached too.
 
 src/geo.py (Sarah)
 * point_in_polygon(lon, lat, rings) -> bool, ray casting written by us
