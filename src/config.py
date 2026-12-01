@@ -25,3 +25,4 @@ LLM_ENDPOINTS = {
     "openrouter": {"url": "https://openrouter.ai/api/v1/chat/completions", "key_env": "OPENROUTER_API_KEY"},
     "ollama": {"url": "http://localhost:11434/v1/chat/completions", "key_env": None},
 }
+OUTPUTS = ROOT / "outputs"
