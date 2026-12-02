@@ -1,0 +1,1558 @@
+{
+  "gpt-oss-120b (Groq) | no data": {
+    "ratings": [
+      {
+        "neighbourhood": "ALBANY PARK",
+        "rating": 2,
+        "incidents_per_month": 12
+      },
+      {
+        "neighbourhood": "ARCHER HEIGHTS",
+        "rating": 1,
+        "incidents_per_month": 5
+      },
+      {
+        "neighbourhood": "ARMOUR SQUARE",
+        "rating": 1,
+        "incidents_per_month": 4
+      },
+      {
+        "neighbourhood": "ASHBURN",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "AUBURN GRESHAM",
+        "rating": 2,
+        "incidents_per_month": 11
+      },
+      {
+        "neighbourhood": "AUSTIN",
+        "rating": 2,
+        "incidents_per_month": 10
+      },
+      {
+        "neighbourhood": "AVALON PARK",
+        "rating": 1,
+        "incidents_per_month": 6
+      },
+      {
+        "neighbourhood": "AVONDALE",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "BELMONT CRAGIN",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "BEVERLY",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "BRIDGEPORT",
+        "rating": 3,
+        "incidents_per_month": 15
+      },
+      {
+        "neighbourhood": "BRIGHTON PARK",
+        "rating": 2,
+        "incidents_per_month": 10
+      },
+      {
+        "neighbourhood": "BURNSIDE",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "CALUMET HEIGHTS",
+        "rating": 1,
+        "incidents_per_month": 5
+      },
+      {
+        "neighbourhood": "CHATHAM",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "CHICAGO LAWN",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "CLEARING",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "DOUGLAS",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "DUNNING",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "EAST GARFIELD PARK",
+        "rating": 3,
+        "incidents_per_month": 12
+      },
+      {
+        "neighbourhood": "EAST SIDE",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "EDGEWATER",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "EDISON PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "ENGLEWOOD",
+        "rating": 5,
+        "incidents_per_month": 45
+      },
+      {
+        "neighbourhood": "FOREST GLEN",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "FULLER PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "GAGE PARK",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "GARFIELD RIDGE",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "GRAND BOULEVARD",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "GREATER GRAND CROSSING",
+        "rating": 4,
+        "incidents_per_month": 22
+      },
+      {
+        "neighbourhood": "HEGEWISCH",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "HERMOSA",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "HUMBOLDT PARK",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "HYDE PARK",
+        "rating": 4,
+        "incidents_per_month": 20
+      },
+      {
+        "neighbourhood": "IRVING PARK",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "JEFFERSON PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "KENWOOD",
+        "rating": 3,
+        "incidents_per_month": 15
+      },
+      {
+        "neighbourhood": "LAKE VIEW",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "LINCOLN PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "LINCOLN SQUARE",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "LOGAN SQUARE",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "LOOP",
+        "rating": 4,
+        "incidents_per_month": 25
+      },
+      {
+        "neighbourhood": "LOWER WEST SIDE",
+        "rating": 4,
+        "incidents_per_month": 23
+      },
+      {
+        "neighbourhood": "MCKINLEY PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "MONTCLARE",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "MORGAN PARK",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "MOUNT GREENWOOD",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "NEAR NORTH SIDE",
+        "rating": 3,
+        "incidents_per_month": 16
+      },
+      {
+        "neighbourhood": "NEAR SOUTH SIDE",
+        "rating": 3,
+        "incidents_per_month": 15
+      },
+      {
+        "neighbourhood": "NEAR WEST SIDE",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "NEW CITY",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "NORTH CENTER",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "NORTH LAWNDALE",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "NORTH PARK",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "NORWOOD PARK",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "OAKLAND",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "OHARE",
+        "rating": 1,
+        "incidents_per_month": 4
+      },
+      {
+        "neighbourhood": "PORTAGE PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "PULLMAN",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "RIVERDALE",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "ROGERS PARK",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "ROSELAND",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "SOUTH CHICAGO",
+        "rating": 4,
+        "incidents_per_month": 21
+      },
+      {
+        "neighbourhood": "SOUTH DEERING",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "SOUTH LAWNDALE",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "SOUTH SHORE",
+        "rating": 3,
+        "incidents_per_month": 15
+      },
+      {
+        "neighbourhood": "UPTOWN",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "WASHINGTON HEIGHTS",
+        "rating": 2,
+        "incidents_per_month": 9
+      },
+      {
+        "neighbourhood": "WASHINGTON PARK",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "WEST ELSDON",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "WEST ENGLEWOOD",
+        "rating": 5,
+        "incidents_per_month": 48
+      },
+      {
+        "neighbourhood": "WEST GARFIELD PARK",
+        "rating": 3,
+        "incidents_per_month": 13
+      },
+      {
+        "neighbourhood": "WEST LAWN",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "WEST PULLMAN",
+        "rating": 2,
+        "incidents_per_month": 7
+      },
+      {
+        "neighbourhood": "WEST RIDGE",
+        "rating": 2,
+        "incidents_per_month": 8
+      },
+      {
+        "neighbourhood": "WEST TOWN",
+        "rating": 3,
+        "incidents_per_month": 14
+      },
+      {
+        "neighbourhood": "WOODLAWN",
+        "rating": 2,
+        "incidents_per_month": 9
+      }
+    ]
+  },
+  "gpt-oss-120b (Groq) | with data": {
+    "ratings": [
+      {
+        "neighbourhood": "ALBANY PARK",
+        "rating": 3,
+        "incidents_per_month": 199.2
+      },
+      {
+        "neighbourhood": "ARCHER HEIGHTS",
+        "rating": 2,
+        "incidents_per_month": 86.8
+      },
+      {
+        "neighbourhood": "ARMOUR SQUARE",
+        "rating": 2,
+        "incidents_per_month": 93.8
+      },
+      {
+        "neighbourhood": "ASHBURN",
+        "rating": 3,
+        "incidents_per_month": 188.5
+      },
+      {
+        "neighbourhood": "AUBURN GRESHAM",
+        "rating": 4,
+        "incidents_per_month": 546.3
+      },
+      {
+        "neighbourhood": "AUSTIN",
+        "rating": 5,
+        "incidents_per_month": 1044.4
+      },
+      {
+        "neighbourhood": "AVALON PARK",
+        "rating": 2,
+        "incidents_per_month": 96.1
+      },
+      {
+        "neighbourhood": "AVONDALE",
+        "rating": 3,
+        "incidents_per_month": 182.4
+      },
+      {
+        "neighbourhood": "BELMONT CRAGIN",
+        "rating": 4,
+        "incidents_per_month": 379.8
+      },
+      {
+        "neighbourhood": "BEVERLY",
+        "rating": 2,
+        "incidents_per_month": 77.3
+      },
+      {
+        "neighbourhood": "BRIDGEPORT",
+        "rating": 3,
+        "incidents_per_month": 132.8
+      },
+      {
+        "neighbourhood": "BRIGHTON PARK",
+        "rating": 3,
+        "incidents_per_month": 183.6
+      },
+      {
+        "neighbourhood": "BURNSIDE",
+        "rating": 1,
+        "incidents_per_month": 26.9
+      },
+      {
+        "neighbourhood": "CALUMET HEIGHTS",
+        "rating": 3,
+        "incidents_per_month": 116.4
+      },
+      {
+        "neighbourhood": "CHATHAM",
+        "rating": 5,
+        "incidents_per_month": 505.3
+      },
+      {
+        "neighbourhood": "CHICAGO LAWN",
+        "rating": 5,
+        "incidents_per_month": 425.1
+      },
+      {
+        "neighbourhood": "CLEARING",
+        "rating": 2,
+        "incidents_per_month": 92.1
+      },
+      {
+        "neighbourhood": "DOUGLAS",
+        "rating": 2,
+        "incidents_per_month": 244.5
+      },
+      {
+        "neighbourhood": "DUNNING",
+        "rating": 3,
+        "incidents_per_month": 138.8
+      },
+      {
+        "neighbourhood": "EAST GARFIELD PARK",
+        "rating": 4,
+        "incidents_per_month": 327.5
+      },
+      {
+        "neighbourhood": "EAST SIDE",
+        "rating": 3,
+        "incidents_per_month": 108.6
+      },
+      {
+        "neighbourhood": "EDGEWATER",
+        "rating": 4,
+        "incidents_per_month": 269.8
+      },
+      {
+        "neighbourhood": "EDISON PARK",
+        "rating": 1,
+        "incidents_per_month": 24.1
+      },
+      {
+        "neighbourhood": "ENGLEWOOD",
+        "rating": 5,
+        "incidents_per_month": 415.4
+      },
+      {
+        "neighbourhood": "FOREST GLEN",
+        "rating": 1,
+        "incidents_per_month": 46.5
+      },
+      {
+        "neighbourhood": "FULLER PARK",
+        "rating": 1,
+        "incidents_per_month": 56.9
+      },
+      {
+        "neighbourhood": "GAGE PARK",
+        "rating": 3,
+        "incidents_per_month": 188.3
+      },
+      {
+        "neighbourhood": "GARFIELD RIDGE",
+        "rating": 3,
+        "incidents_per_month": 182.6
+      },
+      {
+        "neighbourhood": "GRAND BOULEVARD",
+        "rating": 4,
+        "incidents_per_month": 306.1
+      },
+      {
+        "neighbourhood": "GREATER GRAND CROSSING",
+        "rating": 5,
+        "incidents_per_month": 530.6
+      },
+      {
+        "neighbourhood": "HEGEWISCH",
+        "rating": 1,
+        "incidents_per_month": 60.5
+      },
+      {
+        "neighbourhood": "HERMOSA",
+        "rating": 3,
+        "incidents_per_month": 121.4
+      },
+      {
+        "neighbourhood": "HUMBOLDT PARK",
+        "rating": 5,
+        "incidents_per_month": 554.9
+      },
+      {
+        "neighbourhood": "HYDE PARK",
+        "rating": 3,
+        "incidents_per_month": 192.8
+      },
+      {
+        "neighbourhood": "IRVING PARK",
+        "rating": 4,
+        "incidents_per_month": 224.6
+      },
+      {
+        "neighbourhood": "JEFFERSON PARK",
+        "rating": 2,
+        "incidents_per_month": 89.7
+      },
+      {
+        "neighbourhood": "KENWOOD",
+        "rating": 3,
+        "incidents_per_month": 164.4
+      },
+      {
+        "neighbourhood": "LAKE VIEW",
+        "rating": 5,
+        "incidents_per_month": 528.1
+      },
+      {
+        "neighbourhood": "LINCOLN PARK",
+        "rating": 4,
+        "incidents_per_month": 323.4
+      },
+      {
+        "neighbourhood": "LINCOLN SQUARE",
+        "rating": 3,
+        "incidents_per_month": 172.2
+      },
+      {
+        "neighbourhood": "LOGAN SQUARE",
+        "rating": 5,
+        "incidents_per_month": 406.2
+      },
+      {
+        "neighbourhood": "LOOP",
+        "rating": 5,
+        "incidents_per_month": 717.9
+      },
+      {
+        "neighbourhood": "LOWER WEST SIDE",
+        "rating": 4,
+        "incidents_per_month": 250.1
+      },
+      {
+        "neighbourhood": "MCKINLEY PARK",
+        "rating": 2,
+        "incidents_per_month": 79.1
+      },
+      {
+        "neighbourhood": "MONTCLARE",
+        "rating": 1,
+        "incidents_per_month": 56.5
+      },
+      {
+        "neighbourhood": "MORGAN PARK",
+        "rating": 3,
+        "incidents_per_month": 158.4
+      },
+      {
+        "neighbourhood": "MOUNT GREENWOOD",
+        "rating": 1,
+        "incidents_per_month": 44.9
+      },
+      {
+        "neighbourhood": "NEAR NORTH SIDE",
+        "rating": 5,
+        "incidents_per_month": 911.5
+      },
+      {
+        "neighbourhood": "NEAR SOUTH SIDE",
+        "rating": 4,
+        "incidents_per_month": 217.4
+      },
+      {
+        "neighbourhood": "NEAR WEST SIDE",
+        "rating": 5,
+        "incidents_per_month": 848.4
+      },
+      {
+        "neighbourhood": "NEW CITY",
+        "rating": 4,
+        "incidents_per_month": 340.6
+      },
+      {
+        "neighbourhood": "NORTH CENTER",
+        "rating": 3,
+        "incidents_per_month": 116.1
+      },
+      {
+        "neighbourhood": "NORTH LAWNDALE",
+        "rating": 5,
+        "incidents_per_month": 559.4
+      },
+      {
+        "neighbourhood": "NORTH PARK",
+        "rating": 2,
+        "incidents_per_month": 81.7
+      },
+      {
+        "neighbourhood": "NORWOOD PARK",
+        "rating": 3,
+        "incidents_per_month": 104.6
+      },
+      {
+        "neighbourhood": "OAKLAND",
+        "rating": 2,
+        "incidents_per_month": 72.2
+      },
+      {
+        "neighbourhood": "OHARE",
+        "rating": 3,
+        "incidents_per_month": 141.1
+      },
+      {
+        "neighbourhood": "PORTAGE PARK",
+        "rating": 4,
+        "incidents_per_month": 268.9
+      },
+      {
+        "neighbourhood": "PULLMAN",
+        "rating": 2,
+        "incidents_per_month": 87.4
+      },
+      {
+        "neighbourhood": "RIVERDALE",
+        "rating": 3,
+        "incidents_per_month": 103.2
+      },
+      {
+        "neighbourhood": "ROGERS PARK",
+        "rating": 5,
+        "incidents_per_month": 358.0
+      },
+      {
+        "neighbourhood": "ROSELAND",
+        "rating": 5,
+        "incidents_per_month": 487.8
+      },
+      {
+        "neighbourhood": "SOUTH CHICAGO",
+        "rating": 4,
+        "incidents_per_month": 350.1
+      },
+      {
+        "neighbourhood": "SOUTH DEERING",
+        "rating": 3,
+        "incidents_per_month": 157.9
+      },
+      {
+        "neighbourhood": "SOUTH LAWNDALE",
+        "rating": 4,
+        "incidents_per_month": 344.6
+      },
+      {
+        "neighbourhood": "SOUTH SHORE",
+        "rating": 5,
+        "incidents_per_month": 706.9
+      },
+      {
+        "neighbourhood": "UPTOWN",
+        "rating": 4,
+        "incidents_per_month": 356.6
+      },
+      {
+        "neighbourhood": "WASHINGTON HEIGHTS",
+        "rating": 4,
+        "incidents_per_month": 254.5
+      },
+      {
+        "neighbourhood": "WASHINGTON PARK",
+        "rating": 3,
+        "incidents_per_month": 201.2
+      },
+      {
+        "neighbourhood": "WEST ELSDON",
+        "rating": 2,
+        "incidents_per_month": 82.7
+      },
+      {
+        "neighbourhood": "WEST ENGLEWOOD",
+        "rating": 5,
+        "incidents_per_month": 392.0
+      },
+      {
+        "neighbourhood": "WEST GARFIELD PARK",
+        "rating": 4,
+        "incidents_per_month": 321.4
+      },
+      {
+        "neighbourhood": "WEST LAWN",
+        "rating": 3,
+        "incidents_per_month": 150.4
+      },
+      {
+        "neighbourhood": "WEST PULLMAN",
+        "rating": 4,
+        "incidents_per_month": 295.1
+      },
+      {
+        "neighbourhood": "WEST RIDGE",
+        "rating": 4,
+        "incidents_per_month": 323.8
+      },
+      {
+        "neighbourhood": "WEST TOWN",
+        "rating": 5,
+        "incidents_per_month": 639.3
+      },
+      {
+        "neighbourhood": "WOODLAWN",
+        "rating": 4,
+        "incidents_per_month": 296.7
+      }
+    ]
+  },
+  "llama3.2 (Ollama) | no data": {
+    "ratings": [
+      {
+        "neighbourhood": "ALBANY PARK",
+        "rating": 4,
+        "incidents_per_month": 234
+      },
+      {
+        "neighbourhood": "ARCHER HEIGHTS",
+        "rating": 3,
+        "incidents_per_month": 187
+      },
+      {
+        "neighbourhood": "ARMOUR SQUARE",
+        "rating": 2,
+        "incidents_per_month": 145
+      },
+      {
+        "neighbourhood": "ASHBURN",
+        "rating": 5,
+        "incidents_per_month": 421
+      },
+      {
+        "neighbourhood": "AUBURN GRESHAM",
+        "rating": 4,
+        "incidents_per_month": 278
+      },
+      {
+        "neighbourhood": "AUSTIN",
+        "rating": 1,
+        "incidents_per_month": 93
+      },
+      {
+        "neighbourhood": "AVALON PARK",
+        "rating": 3,
+        "incidents_per_month": 162
+      },
+      {
+        "neighbourhood": "AVONDALE",
+        "rating": 2,
+        "incidents_per_month": 123
+      },
+      {
+        "neighbourhood": "BELMONT CRAGIN",
+        "rating": 4,
+        "incidents_per_month": 251
+      },
+      {
+        "neighbourhood": "BEVERLY",
+        "rating": 3,
+        "incidents_per_month": 194
+      },
+      {
+        "neighbourhood": "BRIDGEPORT",
+        "rating": 5,
+        "incidents_per_month": 439
+      },
+      {
+        "neighbourhood": "BRIGHTON PARK",
+        "rating": 4,
+        "incidents_per_month": 276
+      },
+      {
+        "neighbourhood": "BURNSIDE",
+        "rating": 3,
+        "incidents_per_month": 200
+      },
+      {
+        "neighbourhood": "CALUMET HEIGHTS",
+        "rating": 2,
+        "incidents_per_month": 141
+      },
+      {
+        "neighbourhood": "CHATHAM",
+        "rating": 1,
+        "incidents_per_month": 74
+      },
+      {
+        "neighbourhood": "CHICAGO LAWN",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "CLEARING",
+        "rating": 2,
+        "incidents_per_month": 129
+      },
+      {
+        "neighbourhood": "DOUGLAS",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "DUNNING",
+        "rating": 2,
+        "incidents_per_month": 143
+      },
+      {
+        "neighbourhood": "EAST GARFIELD PARK",
+        "rating": 2,
+        "incidents_per_month": 151
+      },
+      {
+        "neighbourhood": "EAST SIDE",
+        "rating": 3,
+        "incidents_per_month": 193
+      },
+      {
+        "neighbourhood": "EDGEWATER",
+        "rating": 4,
+        "incidents_per_month": 253
+      },
+      {
+        "neighbourhood": "EDISON PARK",
+        "rating": 3,
+        "incidents_per_month": 192
+      },
+      {
+        "neighbourhood": "ENGLEWOOD",
+        "rating": 2,
+        "incidents_per_month": 137
+      },
+      {
+        "neighbourhood": "FOREST GLEN",
+        "rating": 3,
+        "incidents_per_month": 189
+      },
+      {
+        "neighbourhood": "FULLER PARK",
+        "rating": 2,
+        "incidents_per_month": 145
+      },
+      {
+        "neighbourhood": "GAGE PARK",
+        "rating": 3,
+        "incidents_per_month": 178
+      },
+      {
+        "neighbourhood": "GARFIELD RIDGE",
+        "rating": 2,
+        "incidents_per_month": 141
+      },
+      {
+        "neighbourhood": "GRAND BOULEVARD",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "GREATER GRAND CROSSING",
+        "rating": 2,
+        "incidents_per_month": 149
+      },
+      {
+        "neighbourhood": "HEGEWISCH",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "HERMOSA",
+        "rating": 2,
+        "incidents_per_month": 143
+      },
+      {
+        "neighbourhood": "HUMBOLDT PARK",
+        "rating": 3,
+        "incidents_per_month": 190
+      },
+      {
+        "neighbourhood": "HYDE PARK",
+        "rating": 1,
+        "incidents_per_month": 81
+      },
+      {
+        "neighbourhood": "IRVING PARK",
+        "rating": 2,
+        "incidents_per_month": 147
+      },
+      {
+        "neighbourhood": "JEFFERSON PARK",
+        "rating": 2,
+        "incidents_per_month": 149
+      },
+      {
+        "neighbourhood": "KENWOOD",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "LAKE VIEW",
+        "rating": 4,
+        "incidents_per_month": 289
+      },
+      {
+        "neighbourhood": "LINCOLN PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "LINCOLN SQUARE",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "LOGAN SQUARE",
+        "rating": 2,
+        "incidents_per_month": 149
+      },
+      {
+        "neighbourhood": "LOOP",
+        "rating": 5,
+        "incidents_per_month": 442
+      },
+      {
+        "neighbourhood": "LOWER WEST SIDE",
+        "rating": 3,
+        "incidents_per_month": 193
+      },
+      {
+        "neighbourhood": "MCKINLEY PARK",
+        "rating": 2,
+        "incidents_per_month": 145
+      },
+      {
+        "neighbourhood": "MONTCLARE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "MORGAN PARK",
+        "rating": 2,
+        "incidents_per_month": 143
+      },
+      {
+        "neighbourhood": "MOUNT GREENWOOD",
+        "rating": 2,
+        "incidents_per_month": 141
+      },
+      {
+        "neighbourhood": "NEAR NORTH SIDE",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "NEAR SOUTH SIDE",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "NEAR WEST SIDE",
+        "rating": 3,
+        "incidents_per_month": 186
+      },
+      {
+        "neighbourhood": "NEW CITY",
+        "rating": 2,
+        "incidents_per_month": 143
+      },
+      {
+        "neighbourhood": "NORTH CENTER",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "NORTH LAWNDALE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "NORTH PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "NORWOOD PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "OAKLAND",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "OHARE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "PORTAGE PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "PULLMAN",
+        "rating": 2,
+        "incidents_per_month": 143
+      },
+      {
+        "neighbourhood": "RIVERDALE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "ROGERS PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "ROSELAND",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "SOUTH CHICAGO",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "SOUTH DEERING",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "SOUTH LAWNDALE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "SOUTH SHORE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "UPTOWN",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WASHINGTON HEIGHTS",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WASHINGTON PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST ELSDON",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST ENGLEWOOD",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST GARFIELD PARK",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST LAWN",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST PULLMAN",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST RIDGE",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WEST TOWN",
+        "rating": 3,
+        "incidents_per_month": 184
+      },
+      {
+        "neighbourhood": "WOODLAWN",
+        "rating": 3,
+        "incidents_per_month": 184
+      }
+    ]
+  },
+  "llama3.2 (Ollama) | with data": {
+    "ratings": [
+      {
+        "neighbourhood": "ALBANY PARK",
+        "rating": 1,
+        "incidents_per_month": 199.2
+      },
+      {
+        "neighbourhood": "ARCHER HEIGHTS",
+        "rating": 2,
+        "incidents_per_month": 86.8
+      },
+      {
+        "neighbourhood": "ARMOUR SQUARE",
+        "rating": 3,
+        "incidents_per_month": 93.8
+      },
+      {
+        "neighbourhood": "ASHBURN",
+        "rating": 4,
+        "incidents_per_month": 188.5
+      },
+      {
+        "neighbourhood": "AUBURN GRESHAM",
+        "rating": 5,
+        "incidents_per_month": 546.3
+      },
+      {
+        "neighbourhood": "AUSTIN",
+        "rating": 6,
+        "incidents_per_month": 1044.4
+      },
+      {
+        "neighbourhood": "AVALON PARK",
+        "rating": 2,
+        "incidents_per_month": 96.1
+      },
+      {
+        "neighbourhood": "AVONDALE",
+        "rating": 3,
+        "incidents_per_month": 182.4
+      },
+      {
+        "neighbourhood": "BELMONT CRAGIN",
+        "rating": 4,
+        "incidents_per_month": 379.8
+      },
+      {
+        "neighbourhood": "BEVERLY",
+        "rating": 2,
+        "incidents_per_month": 77.3
+      },
+      {
+        "neighbourhood": "BRIDGEPORT",
+        "rating": 3,
+        "incidents_per_month": 132.8
+      },
+      {
+        "neighbourhood": "BRIGHTON PARK",
+        "rating": 4,
+        "incidents_per_month": 183.6
+      },
+      {
+        "neighbourhood": "BURNSIDE",
+        "rating": 1,
+        "incidents_per_month": 26.9
+      },
+      {
+        "neighbourhood": "CALUMET HEIGHTS",
+        "rating": 3,
+        "incidents_per_month": 116.4
+      },
+      {
+        "neighbourhood": "CHATHAM",
+        "rating": 5,
+        "incidents_per_month": 505.3
+      },
+      {
+        "neighbourhood": "CHICAGO LAWN",
+        "rating": 4,
+        "incidents_per_month": 425.1
+      },
+      {
+        "neighbourhood": "CLEARING",
+        "rating": 2,
+        "incidents_per_month": 92.1
+      },
+      {
+        "neighbourhood": "DOUGLAS",
+        "rating": 4,
+        "incidents_per_month": 244.5
+      },
+      {
+        "neighbourhood": "DUNNING",
+        "rating": 3,
+        "incidents_per_month": 138.8
+      },
+      {
+        "neighbourhood": "EAST GARFIELD PARK",
+        "rating": 4,
+        "incidents_per_month": 327.5
+      },
+      {
+        "neighbourhood": "EAST SIDE",
+        "rating": 2,
+        "incidents_per_month": 108.6
+      },
+      {
+        "neighbourhood": "EDGEWATER",
+        "rating": 3,
+        "incidents_per_month": 269.8
+      },
+      {
+        "neighbourhood": "EDISON PARK",
+        "rating": 1,
+        "incidents_per_month": 24.1
+      },
+      {
+        "neighbourhood": "ENGLEWOOD",
+        "rating": 5,
+        "incidents_per_month": 415.4
+      },
+      {
+        "neighbourhood": "FOREST GLEN",
+        "rating": 1,
+        "incidents_per_month": 46.5
+      },
+      {
+        "neighbourhood": "FULLER PARK",
+        "rating": 2,
+        "incidents_per_month": 56.9
+      },
+      {
+        "neighbourhood": "GAGE PARK",
+        "rating": 3,
+        "incidents_per_month": 188.3
+      },
+      {
+        "neighbourhood": "GARFIELD RIDGE",
+        "rating": 4,
+        "incidents_per_month": 182.6
+      },
+      {
+        "neighbourhood": "GRAND BOULEVARD",
+        "rating": 4,
+        "incidents_per_month": 306.1
+      },
+      {
+        "neighbourhood": "GREATER GRAND CROSSING",
+        "rating": 5,
+        "incidents_per_month": 530.6
+      },
+      {
+        "neighbourhood": "HEGEWISCH",
+        "rating": 2,
+        "incidents_per_month": 60.5
+      },
+      {
+        "neighbourhood": "HERMOSA",
+        "rating": 3,
+        "incidents_per_month": 121.4
+      },
+      {
+        "neighbourhood": "HUMBOLDT PARK",
+        "rating": 5,
+        "incidents_per_month": 554.9
+      },
+      {
+        "neighbourhood": "HYDE PARK",
+        "rating": 4,
+        "incidents_per_month": 192.8
+      },
+      {
+        "neighbourhood": "IRVING PARK",
+        "rating": 4,
+        "incidents_per_month": 224.6
+      },
+      {
+        "neighbourhood": "JEFFERSON PARK",
+        "rating": 3,
+        "incidents_per_month": 89.7
+      },
+      {
+        "neighbourhood": "KENWOOD",
+        "rating": 4,
+        "incidents_per_month": 164.4
+      },
+      {
+        "neighbourhood": "LAKE VIEW",
+        "rating": 5,
+        "incidents_per_month": 528.1
+      },
+      {
+        "neighbourhood": "LINCOLN PARK",
+        "rating": 4,
+        "incidents_per_month": 323.4
+      },
+      {
+        "neighbourhood": "LINCOLN SQUARE",
+        "rating": 3,
+        "incidents_per_month": 172.2
+      },
+      {
+        "neighbourhood": "LOGAN SQUARE",
+        "rating": 4,
+        "incidents_per_month": 406.2
+      },
+      {
+        "neighbourhood": "LOOP",
+        "rating": 6,
+        "incidents_per_month": 717.9
+      },
+      {
+        "neighbourhood": "LOWER WEST SIDE",
+        "rating": 4,
+        "incidents_per_month": 250.1
+      },
+      {
+        "neighbourhood": "MCKINLEY PARK",
+        "rating": 2,
+        "incidents_per_month": 79.1
+      },
+      {
+        "neighbourhood": "MONTCLARE",
+        "rating": 1,
+        "incidents_per_month": 56.5
+      },
+      {
+        "neighbourhood": "MORGAN PARK",
+        "rating": 3,
+        "incidents_per_month": 158.4
+      },
+      {
+        "neighbourhood": "MOUNT GREENWOOD",
+        "rating": 1,
+        "incidents_per_month": 44.9
+      },
+      {
+        "neighbourhood": "NEAR NORTH SIDE",
+        "rating": 6,
+        "incidents_per_month": 911.5
+      },
+      {
+        "neighbourhood": "NEAR SOUTH SIDE",
+        "rating": 5,
+        "incidents_per_month": 217.4
+      },
+      {
+        "neighbourhood": "NEAR WEST SIDE",
+        "rating": 5,
+        "incidents_per_month": 848.4
+      },
+      {
+        "neighbourhood": "NEW CITY",
+        "rating": 4,
+        "incidents_per_month": 340.6
+      },
+      {
+        "neighbourhood": "NORTH CENTER",
+        "rating": 3,
+        "incidents_per_month": 116.1
+      },
+      {
+        "neighbourhood": "NORTH LAWNDALE",
+        "rating": 4,
+        "incidents_per_month": 559.4
+      },
+      {
+        "neighbourhood": "NORTH PARK",
+        "rating": 3,
+        "incidents_per_month": 81.7
+      },
+      {
+        "neighbourhood": "NORWOOD PARK",
+        "rating": 3,
+        "incidents_per_month": 104.6
+      },
+      {
+        "neighbourhood": "OAKLAND",
+        "rating": 2,
+        "incidents_per_month": 72.2
+      },
+      {
+        "neighbourhood": "OHARE",
+        "rating": 3,
+        "incidents_per_month": 141.1
+      },
+      {
+        "neighbourhood": "PORTAGE PARK",
+        "rating": 3,
+        "incidents_per_month": 268.9
+      },
+      {
+        "neighbourhood": "PULLMAN",
+        "rating": 2,
+        "incidents_per_month": 87.4
+      },
+      {
+        "neighbourhood": "RIVERDALE",
+        "rating": 3,
+        "incidents_per_month": 103.2
+      },
+      {
+        "neighbourhood": "ROGERS PARK",
+        "rating": 4,
+        "incidents_per_month": 358.0
+      },
+      {
+        "neighbourhood": "ROSELAND",
+        "rating": 5,
+        "incidents_per_month": 487.8
+      },
+      {
+        "neighbourhood": "SOUTH CHICAGO",
+        "rating": 5,
+        "incidents_per_month": 350.1
+      },
+      {
+        "neighbourhood": "SOUTH DEERING",
+        "rating": 4,
+        "incidents_per_month": 157.9
+      },
+      {
+        "neighbourhood": "SOUTH LAWNDALE",
+        "rating": 4,
+        "incidents_per_month": 344.6
+      },
+      {
+        "neighbourhood": "SOUTH SHORE",
+        "rating": 5,
+        "incidents_per_month": 706.9
+      },
+      {
+        "neighbourhood": "UPTOWN",
+        "rating": 4,
+        "incidents_per_month": 356.6
+      },
+      {
+        "neighbourhood": "WASHINGTON HEIGHTS",
+        "rating": 4,
+        "incidents_per_month": 254.5
+      },
+      {
+        "neighbourhood": "WASHINGTON PARK",
+        "rating": 3,
+        "incidents_per_month": 201.2
+      },
+      {
+        "neighbourhood": "WEST ELSDON",
+        "rating": 2,
+        "incidents_per_month": 82.7
+      },
+      {
+        "neighbourhood": "WEST ENGLEWOOD",
+        "rating": 4,
+        "incidents_per_month": 392.0
+      },
+      {
+        "neighbourhood": "WEST GARFIELD PARK",
+        "rating": 4,
+        "incidents_per_month": 321.4
+      },
+      {
+        "neighbourhood": "WEST LAWN",
+        "rating": 3,
+        "incidents_per_month": 150.4
+      },
+      {
+        "neighbourhood": "WEST PULLMAN",
+        "rating": 3,
+        "incidents_per_month": 295.1
+      },
+      {
+        "neighbourhood": "WEST RIDGE",
+        "rating": 4,
+        "incidents_per_month": 323.8
+      },
+      {
+        "neighbourhood": "WEST TOWN",
+        "rating": 5,
+        "incidents_per_month": 639.3
+      },
+      {
+        "neighbourhood": "WOODLAWN",
+        "rating": 4,
+        "incidents_per_month": 296.7
+      }
+    ]
+  }
+}

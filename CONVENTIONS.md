@@ -39,7 +39,7 @@ src/outlook.py (Abhinav)
 * top_lists(o) -> DataFrame: list, neighbourhood, month_avg, share_pct, seasonal_ratio, persons_avg, property_avg (15 rows, rounded)
 
 src/llm.py (Abhinav)
-* chat(system, user, provider="groq", model="openai/gpt-oss-120b") -> str, temperature 0
+* chat(system, user, provider="groq", model="openai/gpt-oss-120b", max_tokens=8000, **extra) -> str, temperature 0. Extra keyword args such as reasoning_effort="low" are added to the request body. Raises RuntimeError if the reply was cut off (gpt-oss spends tokens on reasoning, so long answers need a big max_tokens).
 * Endpoints for groq, openrouter and ollama live in config.LLM_ENDPOINTS
 * chat_json(system, user, required_keys, provider=..., model=...) -> dict, validated, raises on bad JSON or missing keys. Extra keyword args go to chat.
 
@@ -65,8 +65,8 @@ Task 4 (Sarah)
 * find_hotels(check_in, nights, guests, max_price, month) -> DataFrame
 * Columns: hotel_key, hotel, lat, lon, neighbourhood, one price column per booking site, cheapest_site, cheapest_nightly, total_stay, retrieved_at, from_cache
 
-Task 6 (Abhinav)
-* best_months() -> DataFrame: month, avg_temp_f, distance_from_70f, avg_incidents, score, rank
+src/best_months.py (Abhinav, Task 6)
+* best_months() -> DataFrame sorted by rank: month, avg_temp_f, avg_incidents, distance_from_70f, score, rank. Score is 60% temperature comfort plus 40% low incidents (weights in config.py).
 
 Task 8 (Sarah)
 * attractions(month) -> DataFrame, neighbourhood_ranking(month, max_price) -> DataFrame

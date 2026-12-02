@@ -1,0 +1,309 @@
+run,neighbourhood,real_monthly_avg,llm_rating,llm_estimate,pct_error
+gpt-oss-120b (Groq) | no data,ALBANY PARK,199.2,2.0,12.0,93.97590361445783
+gpt-oss-120b (Groq) | no data,ARCHER HEIGHTS,86.8,1.0,5.0,94.23963133640554
+gpt-oss-120b (Groq) | no data,ARMOUR SQUARE,93.8,1.0,4.0,95.73560767590618
+gpt-oss-120b (Groq) | no data,ASHBURN,188.5,2.0,9.0,95.22546419098143
+gpt-oss-120b (Groq) | no data,AUBURN GRESHAM,546.3,2.0,11.0,97.98645432912319
+gpt-oss-120b (Groq) | no data,AUSTIN,1044.4,2.0,10.0,99.04251244733818
+gpt-oss-120b (Groq) | no data,AVALON PARK,96.1,1.0,6.0,93.75650364203955
+gpt-oss-120b (Groq) | no data,AVONDALE,182.4,2.0,8.0,95.6140350877193
+gpt-oss-120b (Groq) | no data,BELMONT CRAGIN,379.8,2.0,9.0,97.6303317535545
+gpt-oss-120b (Groq) | no data,BEVERLY,77.3,2.0,7.0,90.94437257438551
+gpt-oss-120b (Groq) | no data,BRIDGEPORT,132.8,3.0,15.0,88.70481927710844
+gpt-oss-120b (Groq) | no data,BRIGHTON PARK,183.6,2.0,10.0,94.55337690631809
+gpt-oss-120b (Groq) | no data,BURNSIDE,26.9,3.0,14.0,47.955390334572485
+gpt-oss-120b (Groq) | no data,CALUMET HEIGHTS,116.4,1.0,5.0,95.70446735395188
+gpt-oss-120b (Groq) | no data,CHATHAM,505.3,2.0,9.0,98.21887987334257
+gpt-oss-120b (Groq) | no data,CHICAGO LAWN,425.1,3.0,13.0,96.94189602446482
+gpt-oss-120b (Groq) | no data,CLEARING,92.1,2.0,8.0,91.31378935939198
+gpt-oss-120b (Groq) | no data,DOUGLAS,244.5,2.0,9.0,96.31901840490798
+gpt-oss-120b (Groq) | no data,DUNNING,138.8,2.0,8.0,94.23631123919309
+gpt-oss-120b (Groq) | no data,EAST GARFIELD PARK,327.5,3.0,12.0,96.33587786259542
+gpt-oss-120b (Groq) | no data,EAST SIDE,108.6,3.0,13.0,88.02946593001842
+gpt-oss-120b (Groq) | no data,EDGEWATER,269.8,2.0,9.0,96.6641957005189
+gpt-oss-120b (Groq) | no data,EDISON PARK,24.1,2.0,8.0,66.80497925311204
+gpt-oss-120b (Groq) | no data,ENGLEWOOD,415.4,5.0,45.0,89.16706788637458
+gpt-oss-120b (Groq) | no data,FOREST GLEN,46.5,2.0,7.0,84.94623655913979
+gpt-oss-120b (Groq) | no data,FULLER PARK,56.9,2.0,8.0,85.94024604569421
+gpt-oss-120b (Groq) | no data,GAGE PARK,188.3,2.0,9.0,95.22039298990971
+gpt-oss-120b (Groq) | no data,GARFIELD RIDGE,182.6,3.0,14.0,92.3329682365827
+gpt-oss-120b (Groq) | no data,GRAND BOULEVARD,306.1,3.0,13.0,95.75302188827182
+gpt-oss-120b (Groq) | no data,GREATER GRAND CROSSING,530.6,4.0,22.0,95.85375047116472
+gpt-oss-120b (Groq) | no data,HEGEWISCH,60.5,2.0,9.0,85.12396694214875
+gpt-oss-120b (Groq) | no data,HERMOSA,121.4,2.0,8.0,93.41021416803953
+gpt-oss-120b (Groq) | no data,HUMBOLDT PARK,554.9,2.0,7.0,98.73851144350334
+gpt-oss-120b (Groq) | no data,HYDE PARK,192.8,4.0,20.0,89.6265560165975
+gpt-oss-120b (Groq) | no data,IRVING PARK,224.6,2.0,9.0,95.99287622439893
+gpt-oss-120b (Groq) | no data,JEFFERSON PARK,89.7,2.0,8.0,91.08138238573021
+gpt-oss-120b (Groq) | no data,KENWOOD,164.4,3.0,15.0,90.87591240875912
+gpt-oss-120b (Groq) | no data,LAKE VIEW,528.1,2.0,7.0,98.67449346714636
+gpt-oss-120b (Groq) | no data,LINCOLN PARK,323.4,2.0,8.0,97.52628324056894
+gpt-oss-120b (Groq) | no data,LINCOLN SQUARE,172.2,2.0,9.0,94.77351916376305
+gpt-oss-120b (Groq) | no data,LOGAN SQUARE,406.2,3.0,14.0,96.55342195962581
+gpt-oss-120b (Groq) | no data,LOOP,717.9,4.0,25.0,96.51762083855691
+gpt-oss-120b (Groq) | no data,LOWER WEST SIDE,250.1,4.0,23.0,90.80367852858856
+gpt-oss-120b (Groq) | no data,MCKINLEY PARK,79.1,2.0,8.0,89.88621997471554
+gpt-oss-120b (Groq) | no data,MONTCLARE,56.5,2.0,7.0,87.61061946902655
+gpt-oss-120b (Groq) | no data,MORGAN PARK,158.4,2.0,9.0,94.31818181818181
+gpt-oss-120b (Groq) | no data,MOUNT GREENWOOD,44.9,3.0,13.0,71.0467706013363
+gpt-oss-120b (Groq) | no data,NEAR NORTH SIDE,911.5,3.0,16.0,98.24465167306637
+gpt-oss-120b (Groq) | no data,NEAR SOUTH SIDE,217.4,3.0,15.0,93.10027598896043
+gpt-oss-120b (Groq) | no data,NEAR WEST SIDE,848.4,3.0,14.0,98.34983498349835
+gpt-oss-120b (Groq) | no data,NEW CITY,340.6,2.0,8.0,97.65120375807398
+gpt-oss-120b (Groq) | no data,NORTH CENTER,116.1,2.0,9.0,92.24806201550388
+gpt-oss-120b (Groq) | no data,NORTH LAWNDALE,559.4,2.0,8.0,98.56989631748303
+gpt-oss-120b (Groq) | no data,NORTH PARK,81.7,2.0,9.0,88.98408812729498
+gpt-oss-120b (Groq) | no data,NORWOOD PARK,104.6,2.0,7.0,93.30783938814533
+gpt-oss-120b (Groq) | no data,OAKLAND,72.2,3.0,13.0,81.994459833795
+gpt-oss-120b (Groq) | no data,OHARE,141.1,1.0,4.0,97.16513111268604
+gpt-oss-120b (Groq) | no data,PORTAGE PARK,268.9,2.0,8.0,97.02491632577166
+gpt-oss-120b (Groq) | no data,PULLMAN,87.4,2.0,9.0,89.7025171624714
+gpt-oss-120b (Groq) | no data,RIVERDALE,103.2,2.0,8.0,92.24806201550388
+gpt-oss-120b (Groq) | no data,ROGERS PARK,358.0,2.0,7.0,98.04469273743017
+gpt-oss-120b (Groq) | no data,ROSELAND,487.8,2.0,8.0,98.359983599836
+gpt-oss-120b (Groq) | no data,SOUTH CHICAGO,350.1,4.0,21.0,94.00171379605827
+gpt-oss-120b (Groq) | no data,SOUTH DEERING,157.9,3.0,14.0,91.13362887903736
+gpt-oss-120b (Groq) | no data,SOUTH LAWNDALE,344.6,3.0,13.0,96.22751015670342
+gpt-oss-120b (Groq) | no data,SOUTH SHORE,706.9,3.0,15.0,97.87805913141888
+gpt-oss-120b (Groq) | no data,UPTOWN,356.6,3.0,14.0,96.07403252944475
+gpt-oss-120b (Groq) | no data,WASHINGTON HEIGHTS,254.5,2.0,9.0,96.46365422396856
+gpt-oss-120b (Groq) | no data,WASHINGTON PARK,201.2,2.0,8.0,96.02385685884693
+gpt-oss-120b (Groq) | no data,WEST ELSDON,82.7,2.0,7.0,91.53567110036275
+gpt-oss-120b (Groq) | no data,WEST ENGLEWOOD,392.0,5.0,48.0,87.75510204081633
+gpt-oss-120b (Groq) | no data,WEST GARFIELD PARK,321.4,3.0,13.0,95.95519601742377
+gpt-oss-120b (Groq) | no data,WEST LAWN,150.4,2.0,8.0,94.68085106382978
+gpt-oss-120b (Groq) | no data,WEST PULLMAN,295.1,2.0,7.0,97.6279227380549
+gpt-oss-120b (Groq) | no data,WEST RIDGE,323.8,2.0,8.0,97.52933909820877
+gpt-oss-120b (Groq) | no data,WEST TOWN,639.3,3.0,14.0,97.81010480212733
+gpt-oss-120b (Groq) | no data,WOODLAWN,296.7,2.0,9.0,96.96663296258848
+gpt-oss-120b (Groq) | with data,ALBANY PARK,199.2,3.0,199.2,0.0
+gpt-oss-120b (Groq) | with data,ARCHER HEIGHTS,86.8,2.0,86.8,0.0
+gpt-oss-120b (Groq) | with data,ARMOUR SQUARE,93.8,2.0,93.8,0.0
+gpt-oss-120b (Groq) | with data,ASHBURN,188.5,3.0,188.5,0.0
+gpt-oss-120b (Groq) | with data,AUBURN GRESHAM,546.3,4.0,546.3,0.0
+gpt-oss-120b (Groq) | with data,AUSTIN,1044.4,5.0,1044.4,0.0
+gpt-oss-120b (Groq) | with data,AVALON PARK,96.1,2.0,96.1,0.0
+gpt-oss-120b (Groq) | with data,AVONDALE,182.4,3.0,182.4,0.0
+gpt-oss-120b (Groq) | with data,BELMONT CRAGIN,379.8,4.0,379.8,0.0
+gpt-oss-120b (Groq) | with data,BEVERLY,77.3,2.0,77.3,0.0
+gpt-oss-120b (Groq) | with data,BRIDGEPORT,132.8,3.0,132.8,0.0
+gpt-oss-120b (Groq) | with data,BRIGHTON PARK,183.6,3.0,183.6,0.0
+gpt-oss-120b (Groq) | with data,BURNSIDE,26.9,1.0,26.9,0.0
+gpt-oss-120b (Groq) | with data,CALUMET HEIGHTS,116.4,3.0,116.4,0.0
+gpt-oss-120b (Groq) | with data,CHATHAM,505.3,5.0,505.3,0.0
+gpt-oss-120b (Groq) | with data,CHICAGO LAWN,425.1,5.0,425.1,0.0
+gpt-oss-120b (Groq) | with data,CLEARING,92.1,2.0,92.1,0.0
+gpt-oss-120b (Groq) | with data,DOUGLAS,244.5,2.0,244.5,0.0
+gpt-oss-120b (Groq) | with data,DUNNING,138.8,3.0,138.8,0.0
+gpt-oss-120b (Groq) | with data,EAST GARFIELD PARK,327.5,4.0,327.5,0.0
+gpt-oss-120b (Groq) | with data,EAST SIDE,108.6,3.0,108.6,0.0
+gpt-oss-120b (Groq) | with data,EDGEWATER,269.8,4.0,269.8,0.0
+gpt-oss-120b (Groq) | with data,EDISON PARK,24.1,1.0,24.1,0.0
+gpt-oss-120b (Groq) | with data,ENGLEWOOD,415.4,5.0,415.4,0.0
+gpt-oss-120b (Groq) | with data,FOREST GLEN,46.5,1.0,46.5,0.0
+gpt-oss-120b (Groq) | with data,FULLER PARK,56.9,1.0,56.9,0.0
+gpt-oss-120b (Groq) | with data,GAGE PARK,188.3,3.0,188.3,0.0
+gpt-oss-120b (Groq) | with data,GARFIELD RIDGE,182.6,3.0,182.6,0.0
+gpt-oss-120b (Groq) | with data,GRAND BOULEVARD,306.1,4.0,306.1,0.0
+gpt-oss-120b (Groq) | with data,GREATER GRAND CROSSING,530.6,5.0,530.6,0.0
+gpt-oss-120b (Groq) | with data,HEGEWISCH,60.5,1.0,60.5,0.0
+gpt-oss-120b (Groq) | with data,HERMOSA,121.4,3.0,121.4,0.0
+gpt-oss-120b (Groq) | with data,HUMBOLDT PARK,554.9,5.0,554.9,0.0
+gpt-oss-120b (Groq) | with data,HYDE PARK,192.8,3.0,192.8,0.0
+gpt-oss-120b (Groq) | with data,IRVING PARK,224.6,4.0,224.6,0.0
+gpt-oss-120b (Groq) | with data,JEFFERSON PARK,89.7,2.0,89.7,0.0
+gpt-oss-120b (Groq) | with data,KENWOOD,164.4,3.0,164.4,0.0
+gpt-oss-120b (Groq) | with data,LAKE VIEW,528.1,5.0,528.1,0.0
+gpt-oss-120b (Groq) | with data,LINCOLN PARK,323.4,4.0,323.4,0.0
+gpt-oss-120b (Groq) | with data,LINCOLN SQUARE,172.2,3.0,172.2,0.0
+gpt-oss-120b (Groq) | with data,LOGAN SQUARE,406.2,5.0,406.2,0.0
+gpt-oss-120b (Groq) | with data,LOOP,717.9,5.0,717.9,0.0
+gpt-oss-120b (Groq) | with data,LOWER WEST SIDE,250.1,4.0,250.1,0.0
+gpt-oss-120b (Groq) | with data,MCKINLEY PARK,79.1,2.0,79.1,0.0
+gpt-oss-120b (Groq) | with data,MONTCLARE,56.5,1.0,56.5,0.0
+gpt-oss-120b (Groq) | with data,MORGAN PARK,158.4,3.0,158.4,0.0
+gpt-oss-120b (Groq) | with data,MOUNT GREENWOOD,44.9,1.0,44.9,0.0
+gpt-oss-120b (Groq) | with data,NEAR NORTH SIDE,911.5,5.0,911.5,0.0
+gpt-oss-120b (Groq) | with data,NEAR SOUTH SIDE,217.4,4.0,217.4,0.0
+gpt-oss-120b (Groq) | with data,NEAR WEST SIDE,848.4,5.0,848.4,0.0
+gpt-oss-120b (Groq) | with data,NEW CITY,340.6,4.0,340.6,0.0
+gpt-oss-120b (Groq) | with data,NORTH CENTER,116.1,3.0,116.1,0.0
+gpt-oss-120b (Groq) | with data,NORTH LAWNDALE,559.4,5.0,559.4,0.0
+gpt-oss-120b (Groq) | with data,NORTH PARK,81.7,2.0,81.7,0.0
+gpt-oss-120b (Groq) | with data,NORWOOD PARK,104.6,3.0,104.6,0.0
+gpt-oss-120b (Groq) | with data,OAKLAND,72.2,2.0,72.2,0.0
+gpt-oss-120b (Groq) | with data,OHARE,141.1,3.0,141.1,0.0
+gpt-oss-120b (Groq) | with data,PORTAGE PARK,268.9,4.0,268.9,0.0
+gpt-oss-120b (Groq) | with data,PULLMAN,87.4,2.0,87.4,0.0
+gpt-oss-120b (Groq) | with data,RIVERDALE,103.2,3.0,103.2,0.0
+gpt-oss-120b (Groq) | with data,ROGERS PARK,358.0,5.0,358.0,0.0
+gpt-oss-120b (Groq) | with data,ROSELAND,487.8,5.0,487.8,0.0
+gpt-oss-120b (Groq) | with data,SOUTH CHICAGO,350.1,4.0,350.1,0.0
+gpt-oss-120b (Groq) | with data,SOUTH DEERING,157.9,3.0,157.9,0.0
+gpt-oss-120b (Groq) | with data,SOUTH LAWNDALE,344.6,4.0,344.6,0.0
+gpt-oss-120b (Groq) | with data,SOUTH SHORE,706.9,5.0,706.9,0.0
+gpt-oss-120b (Groq) | with data,UPTOWN,356.6,4.0,356.6,0.0
+gpt-oss-120b (Groq) | with data,WASHINGTON HEIGHTS,254.5,4.0,254.5,0.0
+gpt-oss-120b (Groq) | with data,WASHINGTON PARK,201.2,3.0,201.2,0.0
+gpt-oss-120b (Groq) | with data,WEST ELSDON,82.7,2.0,82.7,0.0
+gpt-oss-120b (Groq) | with data,WEST ENGLEWOOD,392.0,5.0,392.0,0.0
+gpt-oss-120b (Groq) | with data,WEST GARFIELD PARK,321.4,4.0,321.4,0.0
+gpt-oss-120b (Groq) | with data,WEST LAWN,150.4,3.0,150.4,0.0
+gpt-oss-120b (Groq) | with data,WEST PULLMAN,295.1,4.0,295.1,0.0
+gpt-oss-120b (Groq) | with data,WEST RIDGE,323.8,4.0,323.8,0.0
+gpt-oss-120b (Groq) | with data,WEST TOWN,639.3,5.0,639.3,0.0
+gpt-oss-120b (Groq) | with data,WOODLAWN,296.7,4.0,296.7,0.0
+llama3.2 (Ollama) | no data,ALBANY PARK,199.2,4.0,234.0,17.469879518072293
+llama3.2 (Ollama) | no data,ARCHER HEIGHTS,86.8,3.0,187.0,115.43778801843318
+llama3.2 (Ollama) | no data,ARMOUR SQUARE,93.8,2.0,145.0,54.58422174840086
+llama3.2 (Ollama) | no data,ASHBURN,188.5,5.0,421.0,123.342175066313
+llama3.2 (Ollama) | no data,AUBURN GRESHAM,546.3,4.0,278.0,49.11220940874977
+llama3.2 (Ollama) | no data,AUSTIN,1044.4,1.0,93.0,91.09536576024512
+llama3.2 (Ollama) | no data,AVALON PARK,96.1,3.0,162.0,68.57440166493238
+llama3.2 (Ollama) | no data,AVONDALE,182.4,2.0,123.0,32.56578947368421
+llama3.2 (Ollama) | no data,BELMONT CRAGIN,379.8,4.0,251.0,33.91258557135335
+llama3.2 (Ollama) | no data,BEVERLY,77.3,3.0,194.0,150.97024579560156
+llama3.2 (Ollama) | no data,BRIDGEPORT,132.8,5.0,439.0,230.57228915662648
+llama3.2 (Ollama) | no data,BRIGHTON PARK,183.6,4.0,276.0,50.326797385620914
+llama3.2 (Ollama) | no data,BURNSIDE,26.9,3.0,200.0,643.4944237918216
+llama3.2 (Ollama) | no data,CALUMET HEIGHTS,116.4,2.0,141.0,21.134020618556697
+llama3.2 (Ollama) | no data,CHATHAM,505.3,1.0,74.0,85.35523451415001
+llama3.2 (Ollama) | no data,CHICAGO LAWN,425.1,3.0,186.0,56.245589273112216
+llama3.2 (Ollama) | no data,CLEARING,92.1,2.0,129.0,40.06514657980457
+llama3.2 (Ollama) | no data,DOUGLAS,244.5,3.0,184.0,24.744376278118608
+llama3.2 (Ollama) | no data,DUNNING,138.8,2.0,143.0,3.0259365994236225
+llama3.2 (Ollama) | no data,EAST GARFIELD PARK,327.5,2.0,151.0,53.89312977099237
+llama3.2 (Ollama) | no data,EAST SIDE,108.6,3.0,193.0,77.71639042357275
+llama3.2 (Ollama) | no data,EDGEWATER,269.8,4.0,253.0,6.226834692364719
+llama3.2 (Ollama) | no data,EDISON PARK,24.1,3.0,192.0,696.6804979253112
+llama3.2 (Ollama) | no data,ENGLEWOOD,415.4,2.0,137.0,67.01974000962927
+llama3.2 (Ollama) | no data,FOREST GLEN,46.5,3.0,189.0,306.4516129032258
+llama3.2 (Ollama) | no data,FULLER PARK,56.9,2.0,145.0,154.83304042179262
+llama3.2 (Ollama) | no data,GAGE PARK,188.3,3.0,178.0,5.46999468932555
+llama3.2 (Ollama) | no data,GARFIELD RIDGE,182.6,2.0,141.0,22.78203723986856
+llama3.2 (Ollama) | no data,GRAND BOULEVARD,306.1,3.0,186.0,39.23554393988893
+llama3.2 (Ollama) | no data,GREATER GRAND CROSSING,530.6,2.0,149.0,71.91858273652468
+llama3.2 (Ollama) | no data,HEGEWISCH,60.5,3.0,184.0,204.13223140495867
+llama3.2 (Ollama) | no data,HERMOSA,121.4,2.0,143.0,17.79242174629324
+llama3.2 (Ollama) | no data,HUMBOLDT PARK,554.9,3.0,190.0,65.75959632366192
+llama3.2 (Ollama) | no data,HYDE PARK,192.8,1.0,81.0,57.98755186721992
+llama3.2 (Ollama) | no data,IRVING PARK,224.6,2.0,147.0,34.55031166518254
+llama3.2 (Ollama) | no data,JEFFERSON PARK,89.7,2.0,149.0,66.10925306577481
+llama3.2 (Ollama) | no data,KENWOOD,164.4,3.0,186.0,13.138686131386859
+llama3.2 (Ollama) | no data,LAKE VIEW,528.1,4.0,289.0,45.275516000757435
+llama3.2 (Ollama) | no data,LINCOLN PARK,323.4,3.0,184.0,43.10451453308596
+llama3.2 (Ollama) | no data,LINCOLN SQUARE,172.2,3.0,186.0,8.013937282229973
+llama3.2 (Ollama) | no data,LOGAN SQUARE,406.2,2.0,149.0,63.31856228458887
+llama3.2 (Ollama) | no data,LOOP,717.9,5.0,442.0,38.431536425686026
+llama3.2 (Ollama) | no data,LOWER WEST SIDE,250.1,3.0,193.0,22.83086765293882
+llama3.2 (Ollama) | no data,MCKINLEY PARK,79.1,2.0,145.0,83.31226295828067
+llama3.2 (Ollama) | no data,MONTCLARE,56.5,3.0,184.0,225.6637168141593
+llama3.2 (Ollama) | no data,MORGAN PARK,158.4,2.0,143.0,9.722222222222225
+llama3.2 (Ollama) | no data,MOUNT GREENWOOD,44.9,2.0,141.0,214.0311804008909
+llama3.2 (Ollama) | no data,NEAR NORTH SIDE,911.5,3.0,186.0,79.5940756993966
+llama3.2 (Ollama) | no data,NEAR SOUTH SIDE,217.4,3.0,186.0,14.443422263109477
+llama3.2 (Ollama) | no data,NEAR WEST SIDE,848.4,3.0,186.0,78.07637906647808
+llama3.2 (Ollama) | no data,NEW CITY,340.6,2.0,143.0,58.015267175572525
+llama3.2 (Ollama) | no data,NORTH CENTER,116.1,3.0,184.0,58.48406546080966
+llama3.2 (Ollama) | no data,NORTH LAWNDALE,559.4,3.0,184.0,67.10761530210941
+llama3.2 (Ollama) | no data,NORTH PARK,81.7,3.0,184.0,125.2141982864137
+llama3.2 (Ollama) | no data,NORWOOD PARK,104.6,3.0,184.0,75.90822179732315
+llama3.2 (Ollama) | no data,OAKLAND,72.2,3.0,184.0,154.84764542936287
+llama3.2 (Ollama) | no data,OHARE,141.1,3.0,184.0,30.403968816442248
+llama3.2 (Ollama) | no data,PORTAGE PARK,268.9,3.0,184.0,31.57307549274823
+llama3.2 (Ollama) | no data,PULLMAN,87.4,2.0,143.0,63.61556064073225
+llama3.2 (Ollama) | no data,RIVERDALE,103.2,3.0,184.0,78.29457364341086
+llama3.2 (Ollama) | no data,ROGERS PARK,358.0,3.0,184.0,48.60335195530726
+llama3.2 (Ollama) | no data,ROSELAND,487.8,3.0,184.0,62.27962279622796
+llama3.2 (Ollama) | no data,SOUTH CHICAGO,350.1,3.0,184.0,47.443587546415316
+llama3.2 (Ollama) | no data,SOUTH DEERING,157.9,3.0,184.0,16.52944901836605
+llama3.2 (Ollama) | no data,SOUTH LAWNDALE,344.6,3.0,184.0,46.604759141033085
+llama3.2 (Ollama) | no data,SOUTH SHORE,706.9,3.0,184.0,73.97085867873815
+llama3.2 (Ollama) | no data,UPTOWN,356.6,3.0,184.0,48.401570386988226
+llama3.2 (Ollama) | no data,WASHINGTON HEIGHTS,254.5,3.0,184.0,27.701375245579566
+llama3.2 (Ollama) | no data,WASHINGTON PARK,201.2,3.0,184.0,8.54870775347912
+llama3.2 (Ollama) | no data,WEST ELSDON,82.7,3.0,184.0,122.49093107617895
+llama3.2 (Ollama) | no data,WEST ENGLEWOOD,392.0,3.0,184.0,53.06122448979592
+llama3.2 (Ollama) | no data,WEST GARFIELD PARK,321.4,3.0,184.0,42.75046670815183
+llama3.2 (Ollama) | no data,WEST LAWN,150.4,3.0,184.0,22.34042553191489
+llama3.2 (Ollama) | no data,WEST PULLMAN,295.1,3.0,184.0,37.64825482887157
+llama3.2 (Ollama) | no data,WEST RIDGE,323.8,3.0,184.0,43.174799258801734
+llama3.2 (Ollama) | no data,WEST TOWN,639.3,3.0,184.0,71.21852025653057
+llama3.2 (Ollama) | no data,WOODLAWN,296.7,3.0,184.0,37.984496124031004
+llama3.2 (Ollama) | with data,ALBANY PARK,199.2,1.0,199.2,0.0
+llama3.2 (Ollama) | with data,ARCHER HEIGHTS,86.8,2.0,86.8,0.0
+llama3.2 (Ollama) | with data,ARMOUR SQUARE,93.8,3.0,93.8,0.0
+llama3.2 (Ollama) | with data,ASHBURN,188.5,4.0,188.5,0.0
+llama3.2 (Ollama) | with data,AUBURN GRESHAM,546.3,5.0,546.3,0.0
+llama3.2 (Ollama) | with data,AUSTIN,1044.4,,,
+llama3.2 (Ollama) | with data,AVALON PARK,96.1,2.0,96.1,0.0
+llama3.2 (Ollama) | with data,AVONDALE,182.4,3.0,182.4,0.0
+llama3.2 (Ollama) | with data,BELMONT CRAGIN,379.8,4.0,379.8,0.0
+llama3.2 (Ollama) | with data,BEVERLY,77.3,2.0,77.3,0.0
+llama3.2 (Ollama) | with data,BRIDGEPORT,132.8,3.0,132.8,0.0
+llama3.2 (Ollama) | with data,BRIGHTON PARK,183.6,4.0,183.6,0.0
+llama3.2 (Ollama) | with data,BURNSIDE,26.9,1.0,26.9,0.0
+llama3.2 (Ollama) | with data,CALUMET HEIGHTS,116.4,3.0,116.4,0.0
+llama3.2 (Ollama) | with data,CHATHAM,505.3,5.0,505.3,0.0
+llama3.2 (Ollama) | with data,CHICAGO LAWN,425.1,4.0,425.1,0.0
+llama3.2 (Ollama) | with data,CLEARING,92.1,2.0,92.1,0.0
+llama3.2 (Ollama) | with data,DOUGLAS,244.5,4.0,244.5,0.0
+llama3.2 (Ollama) | with data,DUNNING,138.8,3.0,138.8,0.0
+llama3.2 (Ollama) | with data,EAST GARFIELD PARK,327.5,4.0,327.5,0.0
+llama3.2 (Ollama) | with data,EAST SIDE,108.6,2.0,108.6,0.0
+llama3.2 (Ollama) | with data,EDGEWATER,269.8,3.0,269.8,0.0
+llama3.2 (Ollama) | with data,EDISON PARK,24.1,1.0,24.1,0.0
+llama3.2 (Ollama) | with data,ENGLEWOOD,415.4,5.0,415.4,0.0
+llama3.2 (Ollama) | with data,FOREST GLEN,46.5,1.0,46.5,0.0
+llama3.2 (Ollama) | with data,FULLER PARK,56.9,2.0,56.9,0.0
+llama3.2 (Ollama) | with data,GAGE PARK,188.3,3.0,188.3,0.0
+llama3.2 (Ollama) | with data,GARFIELD RIDGE,182.6,4.0,182.6,0.0
+llama3.2 (Ollama) | with data,GRAND BOULEVARD,306.1,4.0,306.1,0.0
+llama3.2 (Ollama) | with data,GREATER GRAND CROSSING,530.6,5.0,530.6,0.0
+llama3.2 (Ollama) | with data,HEGEWISCH,60.5,2.0,60.5,0.0
+llama3.2 (Ollama) | with data,HERMOSA,121.4,3.0,121.4,0.0
+llama3.2 (Ollama) | with data,HUMBOLDT PARK,554.9,5.0,554.9,0.0
+llama3.2 (Ollama) | with data,HYDE PARK,192.8,4.0,192.8,0.0
+llama3.2 (Ollama) | with data,IRVING PARK,224.6,4.0,224.6,0.0
+llama3.2 (Ollama) | with data,JEFFERSON PARK,89.7,3.0,89.7,0.0
+llama3.2 (Ollama) | with data,KENWOOD,164.4,4.0,164.4,0.0
+llama3.2 (Ollama) | with data,LAKE VIEW,528.1,5.0,528.1,0.0
+llama3.2 (Ollama) | with data,LINCOLN PARK,323.4,4.0,323.4,0.0
+llama3.2 (Ollama) | with data,LINCOLN SQUARE,172.2,3.0,172.2,0.0
+llama3.2 (Ollama) | with data,LOGAN SQUARE,406.2,4.0,406.2,0.0
+llama3.2 (Ollama) | with data,LOOP,717.9,,,
+llama3.2 (Ollama) | with data,LOWER WEST SIDE,250.1,4.0,250.1,0.0
+llama3.2 (Ollama) | with data,MCKINLEY PARK,79.1,2.0,79.1,0.0
+llama3.2 (Ollama) | with data,MONTCLARE,56.5,1.0,56.5,0.0
+llama3.2 (Ollama) | with data,MORGAN PARK,158.4,3.0,158.4,0.0
+llama3.2 (Ollama) | with data,MOUNT GREENWOOD,44.9,1.0,44.9,0.0
+llama3.2 (Ollama) | with data,NEAR NORTH SIDE,911.5,,,
+llama3.2 (Ollama) | with data,NEAR SOUTH SIDE,217.4,5.0,217.4,0.0
+llama3.2 (Ollama) | with data,NEAR WEST SIDE,848.4,5.0,848.4,0.0
+llama3.2 (Ollama) | with data,NEW CITY,340.6,4.0,340.6,0.0
+llama3.2 (Ollama) | with data,NORTH CENTER,116.1,3.0,116.1,0.0
+llama3.2 (Ollama) | with data,NORTH LAWNDALE,559.4,4.0,559.4,0.0
+llama3.2 (Ollama) | with data,NORTH PARK,81.7,3.0,81.7,0.0
+llama3.2 (Ollama) | with data,NORWOOD PARK,104.6,3.0,104.6,0.0
+llama3.2 (Ollama) | with data,OAKLAND,72.2,2.0,72.2,0.0
+llama3.2 (Ollama) | with data,OHARE,141.1,3.0,141.1,0.0
+llama3.2 (Ollama) | with data,PORTAGE PARK,268.9,3.0,268.9,0.0
+llama3.2 (Ollama) | with data,PULLMAN,87.4,2.0,87.4,0.0
+llama3.2 (Ollama) | with data,RIVERDALE,103.2,3.0,103.2,0.0
+llama3.2 (Ollama) | with data,ROGERS PARK,358.0,4.0,358.0,0.0
+llama3.2 (Ollama) | with data,ROSELAND,487.8,5.0,487.8,0.0
+llama3.2 (Ollama) | with data,SOUTH CHICAGO,350.1,5.0,350.1,0.0
+llama3.2 (Ollama) | with data,SOUTH DEERING,157.9,4.0,157.9,0.0
+llama3.2 (Ollama) | with data,SOUTH LAWNDALE,344.6,4.0,344.6,0.0
+llama3.2 (Ollama) | with data,SOUTH SHORE,706.9,5.0,706.9,0.0
+llama3.2 (Ollama) | with data,UPTOWN,356.6,4.0,356.6,0.0
+llama3.2 (Ollama) | with data,WASHINGTON HEIGHTS,254.5,4.0,254.5,0.0
+llama3.2 (Ollama) | with data,WASHINGTON PARK,201.2,3.0,201.2,0.0
+llama3.2 (Ollama) | with data,WEST ELSDON,82.7,2.0,82.7,0.0
+llama3.2 (Ollama) | with data,WEST ENGLEWOOD,392.0,4.0,392.0,0.0
+llama3.2 (Ollama) | with data,WEST GARFIELD PARK,321.4,4.0,321.4,0.0
+llama3.2 (Ollama) | with data,WEST LAWN,150.4,3.0,150.4,0.0
+llama3.2 (Ollama) | with data,WEST PULLMAN,295.1,3.0,295.1,0.0
+llama3.2 (Ollama) | with data,WEST RIDGE,323.8,4.0,323.8,0.0
+llama3.2 (Ollama) | with data,WEST TOWN,639.3,5.0,639.3,0.0
+llama3.2 (Ollama) | with data,WOODLAWN,296.7,4.0,296.7,0.0
