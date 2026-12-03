@@ -1,0 +1,109 @@
+{
+  "verified_at": "2026-12-03T06:35:37.641836+00:00",
+  "scope": "Final recorded Windows tests plus actual model evidence and agent browser review; personal student review is separate.",
+  "test_command": "Final source pytest suite; real requests.Session HTTP disabled during regression tests.",
+  "pytest_passed": 200,
+  "pytest_subtests_passed": 12,
+  "junit_suites": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "212",
+      "time": "22.027",
+      "timestamp": "2026-12-03T00:15:16.015248-06:00"
+    }
+  ],
+  "junit_file": "outputs/final-regression-tests.xml",
+  "junit_sha256": "8450403a36da19ba9b2adc43d902e68e3e754f722e33d969666d32e9c2bf752f",
+  "source_sha256": {
+    "app.py": "71c6204015c0c9cbc21066c10f1d80258099108569d147dc3b37b2a0933350a4",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/assistant.py": "c692971e34645094b16e113ba87be7e870b00479acb60d6563f69a493a63d32b",
+    "src/attractions.py": "34038c41632d16fddad19926dd15d5da81785dd6da604710f78e99f4630a4c83",
+    "src/best_months.py": "2faac42f9d88c9d0689320734b3b52027a43969181b63f9b6954c03ec4ecba70",
+    "src/cache.py": "c9806dc70e1461118e481f371acb294be797627bcefe6f3ee411d51c43b02fe6",
+    "src/categories.py": "8130e2722a128b726d5fa50a54a3593ecc01f1e5678c2f2ec953d05b029d129e",
+    "src/config.py": "504c9f67deaef0cbd7cb9c8fda44c365240984c70f0411e7f0e171db2422be0c",
+    "src/evidence.py": "7cb3d85371ebdd9abba0836874b1cd215c3535f583abe979f4cb9d80784ba100",
+    "src/facts.py": "b10e80d944563ec3699ba5148d89adec7eec9057855604d59a92f22406f76d5d",
+    "src/finish_sarah.py": "3585f7d1180a88609c4c1aeb887ce3ab8fd7ae64d0a37b1573cd911145472ad9",
+    "src/geo.py": "3fb0d629cec04b1bf5178136d7621a511cf7f682ca153459a8a3ffa408c50d78",
+    "src/grounded.py": "75eff03a8612757d3ad94499530653725665bfa666d495a14b19cb35e6cd0537",
+    "src/hotels.py": "cf3ea98eca34db91bb3897f1c8efbcd01616e4188da64571300d851f9c25a5f7",
+    "src/llm.py": "a5c0b49a6ddeb04c2a7379d3df0ff3614deb5f8bb4216ba0d4f5364477b6288c",
+    "src/model_context.py": "df211e1f8993bfadb8843814b05a5df0d18ef51122bf4233432ac2a7ec0e3e57",
+    "src/numcheck.py": "ce39a9a20319f0b206a0ac43a8a3ecd7e6c64e9a73f60dca4fe7834ef61c412d",
+    "src/outlook.py": "8aacf97a8efd23b65abdf57eb8f3040ed80a9074d9777481e4c034e1807b276c",
+    "src/places.py": "3864b43990ab8d2d91391dc69ebe844cabdb6df26e7bd2b394035bf690b7dc8c",
+    "src/refresh_summaries.py": "3257919b82232eef277af640649dc6dfca69a3db37df2a09edf891a846cdfc98",
+    "src/run_acceptance.py": "3ff291639f5a9c95fe935eaec2072bf03c6c6e5169ad7b748e56be5e45862673",
+    "src/sarah_check.py": "a87d765af9bd574c30f90b4386baf4c27c3db8ec448d9562583210caa9db976a",
+    "src/spark_session.py": "3f48cde7050bb795d4ac31d334c0d9af278582de7c98d09895ba211b0963a750",
+    "src/submission_check.py": "f1e479cf2b3bf00cbd0d059695cb4899d4144e3f70f90dca308a2ef1d195d655",
+    "src/t1_boundaries.py": "7f185373d2c7f3c393e823ff485cca821e3121c32cf315642ef07671914a19e0",
+    "src/t1_categorize.py": "6e10543a6ed2615bf267da29f61ca807e0a3f2801aa32b21fef936a6b1c318c0",
+    "src/t1_clean.py": "13f539988ed6ef83e2ec51dbd94c9ded327bd982e3c1fbe6496665b12f0271dd",
+    "src/t1_download.py": "9428b131bf9bee0d9ed89fd70208f8b53a29af57847f83f6793657228a3b5a3c",
+    "src/t1_ingest.py": "3ec21c73cd6fcbf7c8781202112f8f49014af4226f0ed67a5d881969df5cafd6",
+    "src/t1_probe.py": "d06aef26e20ef1a8fd651abebd6736c896f2111f5383efd68b6d48a8ba8fcc1f",
+    "src/t1_summarise.py": "b89783f47302f5564a262a5909ae4a050d971a3ae136f2ae5e42ff647091f611",
+    "src/t1_write_summary.py": "ed0dc43dcc7a0b6052a4a78afefebe84b64156cada4ca614a23ffa5d40ccec98",
+    "src/t2_run.py": "250015e395f925e6458e1a6dd9a215ea349536ca1295174191b18511d122784c"
+  },
+  "live_llm_verified": true,
+  "application_acceptance": "outputs/t5_acceptance.json",
+  "task8_refresh": "outputs/t8_refresh_status.json",
+  "browser_visual_verified": true,
+  "browser_limitation": "Agent visually inspected rendered March and July maps in the local app: blue hotel markers, orange OSM markers, basemap tiles, quote dates/age and OSM attribution were visible. Sarah must still personally review and rehearse the submitted version.",
+  "browser_review": {
+    "reviewer": "Codex agent",
+    "url": "http://127.0.0.1:8501/",
+    "months": [
+      3,
+      7
+    ],
+    "budget_usd": 350,
+    "test_viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "viewport_restored": true,
+    "map_markers_and_basemap_rendered": true,
+    "source_and_age_captions_present": true,
+    "osm_credit_visible": true,
+    "top_places_rows": 10,
+    "top_neighbourhoods_rows": 5,
+    "sarah_personal_review_verified": false
+  },
+  "app_integration": {
+    "tested_at": "2026-12-02T10:30:28.685773+00:00",
+    "scope": "Real cached data exercised through Streamlit AppTest; no browser tile-render verification or live LLM calls",
+    "hotel_errors": [],
+    "hotel_tables": 2,
+    "map_errors": [],
+    "map_table_row_counts": [
+      10,
+      5,
+      77
+    ],
+    "api_stats": {
+      "api_calls": 0,
+      "cache_hits": 2,
+      "stale_fallbacks": 0
+    },
+    "price_source_captions": [
+      "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition.",
+      "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition.",
+      "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition."
+    ]
+  },
+  "historical_validation_preserved_at": "outputs/validation_results.json",
+  "demo_slot_as_provided": {
+    "date": "2026-12-10",
+    "time": "11:10",
+    "am_pm_specified": false,
+    "source": "User message in this chat"
+  }
+}

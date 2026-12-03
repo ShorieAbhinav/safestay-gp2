@@ -1,0 +1,43 @@
+{
+  "finished_at": "2026-12-03T06:13:27.250848+00:00",
+  "scope": "Sarah's Tasks 4, 5 and 8; partner tasks and whole-team submission are not certified.",
+  "blocked_reason": null,
+  "steps": [
+    {
+      "step": "Record and verify application conversations",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "step": "Generate and verify two Task 8 summaries",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "step": "Update Sarah's report contribution",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "automated_checks_passed": true,
+  "manual_review": [
+    {
+      "check": "Sarah complete development-AI transcripts",
+      "category": "manual",
+      "status": "review",
+      "detail": "0 Sarah-named PDF(s) found. Verify every complete unedited chat, long code blocks and the AI-use appendix; file presence cannot prove completeness."
+    },
+    {
+      "check": "Map and laptop demo review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Open the submitted app on the demo laptop; inspect both marker colours, source/price-age captions and OSM attribution, then rehearse live/cache and unseen requests."
+    },
+    {
+      "check": "Sarah personal code and results review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Sarah must understand and explain the submitted code, scoring, limitations and results; automated checks cannot establish understanding or attendance."
+    }
+  ]
+}

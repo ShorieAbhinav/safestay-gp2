@@ -1,0 +1,53 @@
+SARAH + LATEST PARTNER CODE: READY TO MERGE LOCALLY
+
+Abhinav is waiting for the working assistant and cache in GitHub so he can do
+Task 7. This package combines his supplied main snapshot cfe4587b4e315185bca34c1398610db1fe7bccf2
+with Sarah's verified work. No remote GitHub change or message has been made.
+
+1. Right-click SafeStay-GitHub-Merge-Ready.zip > Extract All.
+   Open the extracted folder. Do not run the CMD from inside the ZIP.
+
+2. In GitHub Desktop, open ShorieAbhinav/safestay-gp2. If needed, use
+   File > Clone Repository > URL and https://github.com/ShorieAbhinav/safestay-gp2
+   Select main, then Fetch origin / Pull origin if offered. Your team convention
+   says to work on main. Leave any existing uncommitted work intact.
+
+3. Choose Repository > Show in Explorer and copy the project folder's address.
+   Double-click APPLY_MERGE.cmd from this extracted package. Paste that address
+   when asked. It checks for conflicts before copying, backs up replaced files,
+   and leaves your local .env and his newer unrelated files alone. If it reports
+   a conflict, no changes were made: keep the conflicting files for comparison.
+
+4. In GitHub Desktop, review the Changes list. Use the summary:
+   Add Sarah assistant, API cache and Tasks 4/5/8
+   Click Commit to main, then Push origin. The ignored local .env and cache are
+   excluded from Git commits. The genuine cache is included in this ZIP for
+   local replay and the final course submission. If GitHub says you lack write
+   access, Abhinav can add your GitHub account as a collaborator, or you can
+   publish a branch in your fork and open a pull request to his main branch.
+
+5. AFTER the push succeeds, tell Abhinav:
+   "My assistant and cache integration are pushed. Please pull main so you can
+   run Task 7. Your latest Task 3 code/results are included unchanged."
+
+Do not upload this ZIP as a ZIP file into the source repository: the source
+files need to be committed so he can import and run them. The package's full
+working copy is safestay-gp2-sarah-merged. Your earlier working project and
+the original partner ZIP have not been changed.
+
+Verified locally: 204 tests and 12 subtests; all six recorded Task 5 scenarios;
+March/July Task 8 receipt and numerical checks; all four supplied Task 3 metric
+lines and comparison CSV reproduced from the partner's saved answers. The
+merge checks made no new provider calls. Synthetic tests are not live results.
+
+Remaining team work: real hand-labelled Task 7 evaluation, final group report,
+and complete development-AI chat PDFs. Task 3's original raw HTTP receipts
+were not supplied; Abhinav should retain/provide them, or preserve his current
+results before rerunning Task 3 on his machine through the merged cache.
+
+Demo booking provided: December 10 at 11:10; confirm AM/PM on the booking.
+Assignment deadline: December 5, 2026 at 11:59 PM.
+
+GitHub's instructions:
+https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop
+https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop

@@ -1,0 +1,36 @@
+FULL DEVELOPMENT-AI TRANSCRIPTS
+
+The required application transcript is already outputs/t5_transcripts.md.
+It records the trip-planning assistant's conversations. The files below concern
+AI tools used to build/debug the project and are a separate requirement.
+
+For every relevant development chat:
+
+1. Use the original complete conversation, from first message to last.
+2. For browser chats, the handout says Ctrl+P and Save as PDF.
+3. Inspect the saved PDF: first message, last message, all long code blocks,
+   and relevant attachments/tool context must be retained. Expand content or
+   use an appropriate complete export when printing omits it.
+4. Name it <Member>-<Tool>-<Number>.pdf, for example Sarah-ChatGPT-01.pdf.
+5. Put the genuine PDF in the final project's ai_transcripts folder.
+
+Known relevant sources
+
+- The earlier ChatGPT conversation titled Complete project assistance:
+  https://chatgpt.com/c/6b0fed5a-5e7c-83e9-bac7-03d4e2c82db7
+- This Codex conversation titled Diagnose SafeStay verification failures.
+- Every other project-development chat Sarah actually used.
+- Abhinav's and other members' actual relevant chats, supplied by those members.
+
+This current chat is still being completed. Include its closing preparation
+messages when preserving it. Record Codex's code-editing and terminal assistance
+in the appendix, along with the files and tasks it affected.
+
+The connected history tool could not retrieve the earlier complete ChatGPT
+conversation because it was rate-limited. No development-chat PDF was found in
+the current ai_transcripts folder. A summary, reconstructed chat, application
+log or another course/project's PDF cannot stand in for the original transcript.
+
+AI_DISCLOSURE_NOTES.txt helps describe the actual work; it is not a transcript.
+Confirm any export limitation with course staff rather than claiming an
+incomplete file is complete. Keep every member's disclosures truthful.

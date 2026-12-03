@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-12-02T19:43:24.951708+00:00",
+  "pdf": "report/Group53-Chicago-Report-DRAFT.pdf",
+  "pdf_bytes": 109621,
+  "sha256": "08e6d52715492e3b7bdf1e8c6ad209b46ded6d0513382700c3f5acb3add2dbe5",
+  "total_pages": 16,
+  "body_pages": 14,
+  "ai_appendix_pages": 2,
+  "prompt_constants_verified": 5,
+  "validation_snapshot_at": "2026-12-02T19:39:44.139080+00:00",
+  "pytest_passed": 179,
+  "pytest_subtests_passed": 12,
+  "renderer": "Poppler pdftoppm, 100 dpi PNG",
+  "visual_review": "Every page visually inspected. Final source-date, scoring, status, current prompt and validation pages checked; final group-page-9 wording correction separately re-rendered and inspected. No clipping, overlap or unreadable headers observed.",
+  "review_scope": "AI-assisted document layout and source-text verification; does not claim Sarah performed a personal review or that live model evidence is complete.",
+  "text_bounds_issues": [],
+  "status": "layout_reviewed"
+}

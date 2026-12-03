@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-12-02T10:15:34.914352+00:00",
+  "verification_scope": "Structural validation of supplied partner output and supplied course temperature file; no independent rerun of Spark pipeline or incident download.",
+  "files": [
+    {
+      "path": "outputs/neighbourhood_month.parquet",
+      "sha256": "e2b6a900a158761f107aad55403f0bad47bc4e06e8bd59700423b7e0a55ec464",
+      "bytes": 31008
+    },
+    {
+      "path": "data/city_temperature.csv",
+      "sha256": "5d17575a11a4c20eebae9b10ab414a4693fdc58476337625b5c8af768e078b7f",
+      "bytes": 2352025
+    },
+    {
+      "path": "outputs/t1_summary.txt",
+      "sha256": "0617ac9bee523c4eef066bd20d4ee8d58d90e6a7cf9f9953afa649224af7b35d",
+      "bytes": 477
+    }
+  ],
+  "incident_table": {
+    "rows": 2772,
+    "neighbourhoods": 77,
+    "years": [
+      2022,
+      2023,
+      2024
+    ],
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "duplicate_keys": 0,
+    "category_sum_matches": true,
+    "total_incidents": 753588,
+    "complete_grid": true,
+    "null_count": 0,
+    "source_retrieved_at": null,
+    "source_note": "Source retrieval timestamp is not present in supplied aggregate Parquet or summary."
+  },
+  "temperature_table": {
+    "city": "Chicago",
+    "rows": 1827,
+    "years": {
+      "2020": 366,
+      "2021": 365,
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "null_temperature_rows": 0,
+    "sentinel_rows": 0,
+    "min_f": -6.9,
+    "max_f": 90.2,
+    "source_note": "Course-provided city_temperature.csv; no external weather API used."
+  },
+  "review_items": [
+    "Task 1 city inclusion uses a broad bounding box. Review exact city-polygon inclusion with partner; aggregates alone cannot quantify exclusions.",
+    "Live API cache/source retrieval dates for partner Tasks 1/2 were not included in uploaded ZIP.",
+    "Task 3 and Task 7 results, report and development AI chat PDFs are separate outstanding submission requirements."
+  ]
+}

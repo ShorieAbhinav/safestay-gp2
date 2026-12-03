@@ -1,0 +1,49 @@
+{
+  "query": {
+    "city": "Chicago",
+    "check_in": "2027-03-12",
+    "check_out": "2027-03-14",
+    "nights": 2,
+    "guests": 2,
+    "max_price_per_night": 350.0,
+    "month": 3,
+    "currency": "USD",
+    "rooms": 1,
+    "excluded_top5": [
+      "AUSTIN",
+      "LOOP",
+      "NEAR NORTH SIDE",
+      "NEAR WEST SIDE",
+      "SOUTH SHORE"
+    ]
+  },
+  "sources": [
+    {
+      "source": "xotelo",
+      "url": "https://data.xotelo.com/api/list",
+      "description": "Hotel inventory",
+      "retrieved_at": "2026-12-02T10:20:05.171+00:00",
+      "from_cache": false,
+      "stale": false,
+      "age_seconds": 0.015695
+    },
+    {
+      "source": "socrata_chicago",
+      "url": "https://data.cityofchicago.org/resource/igwz-8jzy.geojson",
+      "description": "Chicago community boundaries",
+      "retrieved_at": "2026-12-02T10:20:00.540+00:00",
+      "from_cache": false,
+      "stale": false,
+      "age_seconds": 0.564844
+    }
+  ],
+  "warnings": [
+    "Cheapest means cheapest among returned usable quotes; unavailable hotels are not assumed free."
+  ],
+  "selected_nearby_hotels": [
+    "g35805-d90973",
+    "g35805-d12099633"
+  ],
+  "hotel_count": 60,
+  "priced_hotel_count": 57
+}

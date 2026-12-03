@@ -1,0 +1,219 @@
+{
+  "checked_at": "2026-12-03T07:18:33.113236+00:00",
+  "scope": "File, schema, count, and reproducibility checks; not a guarantee of grading or a substitute for manual disclosure/demo verification.",
+  "automated_checks_passed": false,
+  "blocking_checks": 3,
+  "manual_review_checks": 4,
+  "checks": [
+    {
+      "check": "neighbourhood_month.parquet",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t1_summary.txt",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t3_llm_answers.json",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t3_comparison.csv",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t3_metrics.txt",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t4_hotels.csv",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t4_nearby.csv",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t5_transcripts.md",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t6_best_months.csv",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t7_evaluation.csv",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "README.md",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": ".env.example",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "app.py",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "Processed data contract",
+      "status": "pass",
+      "detail": "Valid complete year/month grid; 77 community areas"
+    },
+    {
+      "check": "Task 6 reproducibility",
+      "status": "pass",
+      "detail": "Twelve ranked months agree with recomputation from supplied sources"
+    },
+    {
+      "check": "t2_outlook months",
+      "status": "pass",
+      "detail": "Found 2 distinct month(s); two required"
+    },
+    {
+      "check": "t2_summary months",
+      "status": "pass",
+      "detail": "Found 2 distinct month(s); two required"
+    },
+    {
+      "check": "t8_attractions months",
+      "status": "pass",
+      "detail": "Found 2 distinct month(s); two required"
+    },
+    {
+      "check": "t8_attractions_july.csv coverage",
+      "status": "pass",
+      "detail": "948 records; requires at least 30 named attractions with valid coordinates"
+    },
+    {
+      "check": "t8_attractions_march.csv coverage",
+      "status": "pass",
+      "detail": "948 records; requires at least 30 named attractions with valid coordinates"
+    },
+    {
+      "check": "t8_neighbourhoods months",
+      "status": "pass",
+      "detail": "Found 2 distinct month(s); two required"
+    },
+    {
+      "check": "t8_summary months",
+      "status": "pass",
+      "detail": "Found 2 distinct month(s); two required"
+    },
+    {
+      "check": "Task 2 matching month outputs",
+      "status": "pass",
+      "detail": "Complete sets for 2 distinct month(s)"
+    },
+    {
+      "check": "Task 8 matching month outputs",
+      "status": "pass",
+      "detail": "Complete sets for 2 distinct month(s)"
+    },
+    {
+      "check": "Task 8 March grounding evidence",
+      "status": "pass",
+      "detail": "Exact summary and current tables match verified model receipts and an independent numerical check."
+    },
+    {
+      "check": "Task 8 July grounding evidence",
+      "status": "pass",
+      "detail": "Exact summary and current tables match verified model receipts and an independent numerical check."
+    },
+    {
+      "check": "Task 8 checked model summaries",
+      "status": "pass",
+      "detail": "2 month(s) have summaries matching real cached provider responses, unchanged output files and an independent numerical check; two required"
+    },
+    {
+      "check": "Task 4 hotel coverage",
+      "status": "pass",
+      "detail": "60 rows; missing columns: []"
+    },
+    {
+      "check": "Task 4 price evidence",
+      "status": "pass",
+      "detail": "57 positively priced hotels; each priced row needs retrieval time"
+    },
+    {
+      "check": "Task 4 two nearby examples",
+      "status": "pass",
+      "detail": "Nearby alternatives recorded for 2 selected hotels"
+    },
+    {
+      "check": "Task 5 conversation count",
+      "status": "pass",
+      "detail": "6 conversation headings; at least 5 complete real conversations required"
+    },
+    {
+      "check": "Task 5 live execution evidence",
+      "status": "pass",
+      "detail": "39 completed live_application sessions with model evidence or an actual deterministic decline"
+    },
+    {
+      "check": "Task 5 required scenarios",
+      "status": "pass",
+      "detail": "Requires a missing-field follow-up and an out-of-scope decline in the actual sessions"
+    },
+    {
+      "check": "Task 5 transcript authenticity",
+      "status": "review",
+      "detail": "Verify complete turns and model metadata; JSON labels alone cannot prove authenticity. Unit-test fixtures do not satisfy this requirement"
+    },
+    {
+      "check": "Report PDF",
+      "status": "missing",
+      "detail": "Expected report: report\\Group53-Chicago-Report.pdf"
+    },
+    {
+      "check": "Development AI transcript PDFs",
+      "status": "missing",
+      "detail": "0 nonempty PDFs with Member-Tool-Number filenames"
+    },
+    {
+      "check": "Development AI disclosure completeness",
+      "status": "review",
+      "detail": "Each member must include every unedited AI chat from first to last message, confirm long code blocks are present, and document non-chat tools in the report appendix"
+    },
+    {
+      "check": "API response cache",
+      "status": "pass",
+      "detail": "16078554 bytes, 350 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+    },
+    {
+      "check": "Empty example credentials",
+      "status": "pass",
+      "detail": "All .env.example values are empty"
+    },
+    {
+      "check": "Raw incident data exclusion",
+      "status": "pass",
+      "detail": "No full raw incident data directories found"
+    },
+    {
+      "check": "Task 7 hand-label provenance",
+      "status": "review",
+      "detail": "Correct request JSON must have been hand-labelled before model execution; verify extraction, number-check, follow-up/decline, latency and API-call metrics"
+    },
+    {
+      "check": "Live demo",
+      "status": "review",
+      "detail": "Confirm the scheduled in-person demo and rehearse the exact submitted version on the team's laptop; attendance cannot be verified by this script"
+    }
+  ]
+}

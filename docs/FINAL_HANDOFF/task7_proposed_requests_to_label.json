@@ -1,0 +1,187 @@
+{
+  "status": "PROPOSED REQUESTS ONLY; no human gold labels or evaluation model results are included.",
+  "origin": "AI-proposed worksheet, adapted from assignment starter categories plus additional cases.",
+  "instructions": "A team member must write and timestamp the correct seven-field JSON and expected follow-up/decline behavior by hand before the evaluation run. Some prompts resemble earlier development examples; this worksheet is not evidence of a new evaluation.",
+  "cases": [
+    {
+      "case_id": "T7-01",
+      "request": "Cheapest hotel in Chicago for two nights from 12 March, two adults, under $225 a night.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-02",
+      "request": "I am visiting Chicago in August. Which areas had the most reported incidents that month?",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-03",
+      "request": "Find me a hotel near Millennium Park for three nights next weekend and show me cheaper ones nearby.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-04",
+      "request": "When is the best time of year to visit Chicago?",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-05",
+      "request": "Book me something comfortable in Chicago for under $225 a night.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-06",
+      "request": "What is the safest hotel in Miami?",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-07",
+      "request": "Compare Booking.com and Agoda prices for the cheapest three Chicago hotels next month.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-08",
+      "request": "Which Chicago neighbourhoods saw reported incidents rise the most in November?",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-09",
+      "request": "What are the best places to visit in Chicago in August? I prefer parks.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-10",
+      "request": "Which Chicago neighbourhood is best to stay in for museums, under $225 a night?",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-11",
+      "request": "Find Chicago hotels for 2027-04-15, three nights, three adults, under $275 per night.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-12",
+      "request": "Find two rooms in Chicago for 2027-04-15, three nights, four adults, under $275 per room.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-13",
+      "request": "Find a Seattle hotel for 2027-02-19, two nights, two adults, under $250 nightly.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-14",
+      "request": "Give me a pasta recipe for dinner.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-15",
+      "request": "Find a Chicago hotel for 2027-02-19, two nights, two adults, with a maximum nightly budget of -20 dollars.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-16",
+      "request": "Find a Chicago hotel for 2027-02-30, two nights, two adults, under $225 a night.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-17",
+      "request": "Find a Chicago hotel for 2026-11-18, two nights, two adults, under $225 nightly.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-18",
+      "request": "Show Chicago museums for September and explain the incident context.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-19",
+      "request": "Compare Chicago neighbourhoods for July under $275 per night, but do not assume any trip dates.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-20",
+      "request": "I want Chicago museum neighbourhoods for April; check in 2027-04-15 for three nights with three adults and a $200 nightly budget.",
+      "hand_labelled_request_json": null,
+      "expected_behavior": null,
+      "human_labeler": null,
+      "labelled_at": null,
+      "evaluation_result": null
+    }
+  ]
+}

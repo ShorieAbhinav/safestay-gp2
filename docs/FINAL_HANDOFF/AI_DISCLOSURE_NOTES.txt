@@ -1,0 +1,53 @@
+AI ASSISTANCE NOTES FOR THE GROUP APPENDIX
+
+Current tool: OpenAI Codex desktop assistant, used in this conversation for
+Sarah's SafeStay Windows verification and final preparation.
+
+Actual work in this phase
+
+- Inspected immutable copies of the original evidence ZIP and the previous
+  updated package, checked file/source hashes, and compared recorded failures.
+- Fixed request extraction scope, bounded Groq 429 retries, Windows cache
+  locking, timestamp-derived numerical context, oversized model inputs,
+  subprocess UTF-8 output and nearby/neighbourhood answer focus.
+- Preserved full source tables and real cached receipts; no successful model
+  answer, human label, personal review or API result was fabricated.
+- Ran the real locally configured application verification. It passed six
+  configured conversations, exported the actual transcript, and verified two
+  Task 8 summaries. Rechecked receipts, hashes and numerical evidence.
+- Ran the final Windows regression suite: 200 tests and 12 subtests passed.
+- Visually inspected the real March/July map display and refreshed Sarah's
+  report from the current results and actual runtime prompts.
+- Prepared handoff/rehearsal documents and proposed evaluation requests with
+  blank human labels. No Task 7 evaluation results were generated.
+
+Affected runtime/test files in this phase
+
+src/assistant.py, src/cache.py, src/config.py, src/facts.py,
+src/finish_sarah.py, src/model_context.py, src/places.py,
+tests/test_live_verification_fixes.py,
+tests/test_request_context_encoding.py, tests/test_answer_focus.py.
+
+Report/preparation files include scripts/build_sarah_report.py,
+docs/SARAH_REPORT_SECTIONS.md, outputs/final_verification_results.json,
+outputs/final-regression-tests.xml and the handoff/rehearsal material.
+
+Earlier development
+
+The previous package already contained broader ChatGPT-assisted implementation
+and report work. Its existing disclosure is retained. Check it against the
+original full conversations; this phase could not retrieve that complete chat
+through the rate-limited history tool. Each member must supply their own actual
+tool history and complete original chat PDFs.
+
+Student verification to fill truthfully
+
+Sarah personally reviewed: [fill only after doing it]
+Sarah personally changed: [fill with actual work]
+Other members' tools/tasks/files/checks: [each member confirms]
+
+Agent tests and browser checks are not a statement that Sarah understands the
+code or has completed the personal demo review. This note is disclosure support,
+not a substitute for the required original full transcripts.
+
+Latest team merge: Codex compared the two partner snapshots and Sarah's verified code, resolved llm.py compatibility, declared SciPy, ran 204 tests plus 12 subtests with HTTP blocked, replayed genuine cached evidence, and recomputed the supplied Task 3 metrics. No new Task 3 model experiment or human labels were created. This note is not a full development-chat transcript.

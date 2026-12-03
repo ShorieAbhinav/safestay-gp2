@@ -1,0 +1,22 @@
+{
+  "tested_at": "2026-12-02T10:30:28.685773+00:00",
+  "scope": "Real cached data exercised through Streamlit AppTest; no browser tile-render verification or live LLM calls",
+  "hotel_errors": [],
+  "hotel_tables": 2,
+  "map_errors": [],
+  "map_table_row_counts": [
+    10,
+    5,
+    77
+  ],
+  "api_stats": {
+    "api_calls": 0,
+    "cache_hits": 2,
+    "stale_fallbacks": 0
+  },
+  "price_source_captions": [
+    "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition.",
+    "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition.",
+    "Price receipts: 2026-12-02T10:20:13.292+00:00 to 2026-12-02T10:26:37.537+00:00 \u00b7 0.06 to 0.17 hours old. Saved or reused views are cached; the Hotels page identifies a fresh live acquisition."
+  ]
+}

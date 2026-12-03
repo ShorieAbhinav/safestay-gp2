@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-02T19:42:47.441921+00:00",
+  "draft": true,
+  "body_pages": 14,
+  "ai_appendix_pages": 2,
+  "pdf": "report/Group53-Chicago-Report-DRAFT.pdf",
+  "hotel_scenarios": [
+    {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "check_out": "2027-03-14",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 350.0,
+      "month": 3,
+      "currency": "USD",
+      "rooms": 1,
+      "excluded_top5": [
+        "AUSTIN",
+        "LOOP",
+        "NEAR NORTH SIDE",
+        "NEAR WEST SIDE",
+        "SOUTH SHORE"
+      ]
+    },
+    {
+      "city": "Chicago",
+      "check_in": "2027-07-12",
+      "check_out": "2027-07-14",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 350.0,
+      "month": 7,
+      "currency": "USD",
+      "rooms": 1,
+      "excluded_top5": [
+        "AUSTIN",
+        "LOOP",
+        "NEAR NORTH SIDE",
+        "NEAR WEST SIDE",
+        "SOUTH SHORE"
+      ]
+    }
+  ],
+  "task8_months": [
+    3,
+    7
+  ],
+  "prompt_count": 5,
+  "source_scope": "Current local outputs; imported partner Spark aggregates structurally verified, not rerun; pending evidence is not invented."
+}

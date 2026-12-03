@@ -1,0 +1,17 @@
+{
+  "reviewed_at": "2026-12-03T06:43:16.910222+00:00",
+  "reviewer": "Codex agent",
+  "pdf": "report/Sarah-Tasks-4-5-8-Report.pdf",
+  "pdf_bytes": 77894,
+  "sha256": "db67b8e7aa47b81911bedce9d489ed6d6fc7241c1d07843cf49d2e99b276f00a",
+  "total_pages": 12,
+  "body_pages": 11,
+  "ai_appendix_pages": 1,
+  "prompt_constants_verified": 6,
+  "pytest_passed": 200,
+  "pytest_subtests_passed": 12,
+  "renderer": "Poppler pdftoppm, 100 dpi PNG",
+  "visual_review": "All 12 rendered pages inspected in overview; task-specific prompts and disclosure inspected at full page resolution. Strict fixed-page layout checks passed; no clipped or overlapping content observed.",
+  "review_scope": "Agent layout and source verification; not Sarah personal review or full-team submission certification.",
+  "status": "layout_reviewed"
+}

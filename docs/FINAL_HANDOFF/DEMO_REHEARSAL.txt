@@ -1,0 +1,66 @@
+SAFESTAY TEAM REHEARSAL
+
+Demo: December 10, 2026 at 11:10, as provided by the user.
+Check the booking confirmation for AM/PM, room and arrival details.
+Submission deadline in the supplied handout: December 5, 11:59 PM.
+
+Use the exact submitted version on the team's laptop. Keep a fresh extracted
+copy with the actual response cache and processed data. The local configuration
+belongs only on that laptop. Open the app before entering the demo session.
+
+Suggested ten-minute run order
+
+0:00-0:45  Architecture and real Task 1 data context. Have the owner explain
+           Spark processing and its actual row-count/cleaning evidence.
+0:45-1:45  Task 2 outlook for the TA's month: most incidents, seasonal rise,
+           and fewest incidents. Explain the difference between the lists.
+1:45-3:20  Task 4 hotel search for the TA's future dates and budget. Enable
+           the short live-demo search when appropriate. Repeat the exact query
+           from cache; point out receipt time, age and the live/cache labels.
+3:20-4:15  Nearby alternatives for the TA's chosen hotel: every other returned
+           hotel within 2 km, quote/price, community and straight-line distance.
+4:15-5:20  Task 6 best months and a real Task 3 comparison supplied by Abhinav.
+           Keep this part pending until the real comparison is present.
+5:20-6:50  Map & places: month and budget, blue hotels/orange OSM attractions,
+           top 10 places and top 5 communities, source credit and quote dates.
+6:50-8:40  Two unseen requests, including one with missing information. Use a
+           new conversation when starting an independent example.
+8:40-10:00 Code questions and explanation by each member.
+
+Sarah's personal review checklist
+
+[ ] Open the real app and inspect the map and both marker colours yourself.
+[ ] Read the exported six conversations and the two Task 8 summaries.
+[ ] Explain cached_json: exact request identity, original receipt time, cache
+    flag, timestamped fallback, and bounded service waits.
+[ ] Explain your ray-casting test, boundary/hole/multipolygon handling, and why
+    a rectangular bounding box does not prove exact city membership.
+[ ] Explain haversine, the 1 km attraction context and 2 km hotel alternatives;
+    these distances are not road routes or walking times.
+[ ] Explain the seven extraction fields, validation and st.session_state.
+[ ] Explain the Task 8 scoring weights and preference/budget eligibility.
+[ ] Explain that numerical membership checks do not prove the model attached
+    a number to the correct record; personally read the actual answers.
+[ ] Describe reported incidents without claiming personal risk or guaranteed
+    safety. Distinguish unavailable rates from free rooms.
+[ ] Explain which work AI assisted and which checks you personally performed.
+
+Real saved reference examples already available
+
+- March 12-14, 2027, 2 adults, one room, USD 350 nightly budget.
+- July 12-14, 2027, 2 adults, one room, USD 350 nightly budget.
+
+Prices belong only to their exact dates/occupancy and original retrieval time.
+A TA-selected month/date may need a new matching search. If the service is down,
+use a matching cached result and show its age honestly.
+
+Practice without claiming these are completed conversations
+
+- Ask for a Chicago hotel with missing dates/guest count/budget, then answer
+  the follow-up and inspect the result.
+- Ask for nearby cheaper alternatives and explain the reference hotel and
+  the difference between returned hotel rows and usable quotes.
+- Ask for museum neighbourhoods with no month, then supply a month.
+- Ask about Miami and check the supported-city decline.
+
+These are rehearsal suggestions, not Task 7 hand labels or evaluation results.

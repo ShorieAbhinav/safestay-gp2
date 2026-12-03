@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-03T07:17:31.939288+00:00",
+  "scope": "Actual application execution; not the hand-labelled Task 7 evaluation.",
+  "data_policy": "exact saved source responses",
+  "model_policy": "exact cached model responses only",
+  "passed": true,
+  "query": {
+    "check_in": "2027-03-12",
+    "month_name": "March",
+    "nights": 2,
+    "guests": 2,
+    "budget": 350
+  },
+  "scenarios": [
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "answered"
+      ],
+      "conversation_id": "5b99b2fcb35b464b9286b475a7599e30",
+      "assistant_turns": 1,
+      "scenario": "monthly_outlook"
+    },
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "follow_up",
+        "answered",
+        "answered"
+      ],
+      "conversation_id": "6edb2bb74b9b477289a40b9340594486",
+      "assistant_turns": 3,
+      "scenario": "hotel_follow_up_and_nearby"
+    },
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "answered"
+      ],
+      "conversation_id": "fa8fb1b43b7047958073fbf97720310e",
+      "assistant_turns": 1,
+      "scenario": "best_months"
+    },
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "answered"
+      ],
+      "conversation_id": "4b4a2f8c30b643229ebf7776928f6ae5",
+      "assistant_turns": 1,
+      "scenario": "places"
+    },
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "follow_up",
+        "answered"
+      ],
+      "conversation_id": "d92058eb2d3d411fa6c68978990260b1",
+      "assistant_turns": 2,
+      "scenario": "museum_neighbourhood_missing_month"
+    },
+    {
+      "passed": true,
+      "issues": [],
+      "statuses": [
+        "declined"
+      ],
+      "conversation_id": "4d7fdf95762441e9833e8dc1659ebbba",
+      "assistant_turns": 1,
+      "scenario": "unsupported_city"
+    }
+  ],
+  "transcripts_written": true
+}

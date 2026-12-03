@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-03T07:17:35.560351+00:00",
+  "requested_months": [
+    3,
+    7
+  ],
+  "passed_months": [
+    3,
+    7
+  ],
+  "all_requested_passed": true,
+  "two_month_requirement_met_in_this_run": true,
+  "source_data_mode": "cache_only",
+  "model_mode": "cache_only",
+  "results": [
+    {
+      "month": 3,
+      "status": "passed",
+      "grounding": {
+        "schema_version": 1,
+        "status": "passed",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "requested_provider": "groq",
+        "requested_model": "openai/gpt-oss-120b",
+        "response_model": "openai/gpt-oss-120b",
+        "retrieved_at": "2026-12-03T05:46:39.914+00:00",
+        "from_cache": true,
+        "stale": false,
+        "age_seconds": 5454.993543,
+        "attempts": 1,
+        "numbers_ok": true,
+        "number_check_performed": true,
+        "metadata_verified": true,
+        "used_fallback_provider": false,
+        "reason": "The model receipt and exact response hash were verified, and every numerical value passed the shared check.",
+        "data_text": "{\"month\": 3, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-03-12\", \"check_out\": \"2027-03-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.762253}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.762253}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.750488}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 208.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:24:19.446+00:00\", \"score\": 0.726959}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.697239}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.685475}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.638416}, {\"attraction\": \"Begin Route 66\", \"category\": \"attraction\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}, {\"attraction\": \"Millennium Park\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}, {\"attraction\": \"Pritzker Military Museum & Library\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 3, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 869.3333333333334, \"hotels_in_search\": 27, \"hotels_within_budget\": 22, \"median_nightly\": 247.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:34.229+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:37.537+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.67938, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 3, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 687.6666666666666, \"hotels_in_search\": 23, \"hotels_within_budget\": 18, \"median_nightly\": 267.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:19.627+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:00.117+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.669449, \"rank\": 2}, {\"neighbourhood\": \"NEAR SOUTH SIDE\", \"month\": 3, \"attraction_count\": 28, \"matching_attraction_count\": 28, \"month_avg\": 201.66666666666666, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:19.041+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:19.041+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.408933, \"rank\": 3}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 3, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 168.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 217.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:53.407+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:53.407+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.385927, \"rank\": 4}, {\"neighbourhood\": \"NEAR WEST SIDE\", \"month\": 3, \"attraction_count\": 50, \"matching_attraction_count\": 50, \"month_avg\": 819.3333333333334, \"hotels_in_search\": 3, \"hotels_within_budget\": 3, \"median_nightly\": 280.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:23:06.789+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:31.528+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.36896, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:20:47.188+00:00\", \"time_utc_to_seconds\": \"10:20:47\"}, {\"timestamp\": \"2026-12-02T10:21:50.159+00:00\", \"time_utc_to_seconds\": \"10:21:50\"}, {\"timestamp\": \"2026-12-02T10:24:19.446+00:00\", \"time_utc_to_seconds\": \"10:24:19\"}]}",
+        "data_sha256": "8662ae1e466f7a05d36955786bc042cbc4ebeb40e2f89876c86106bdf828383a",
+        "summary_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
+        "summary_text": "The highest‑scoring sights for a March visit are the Chicago Riverwalk and the McCormick Bridgehouse & Chicago River Museum, both in the Loop and each with a score of 0.762253. Nearby the Warwick Allerton – Chicago was listed as the cheapest hotel at a nightly rate of 117.0 USD, with pricing retrieved on 2026‑12‑02 at 10:21:50 UTC. Also in the Loop, the Chicago Architecture Center earned a score of 0.750488, the American Writers Museum scored 0.726959 and the Pritzker Military Museum & Library scored 0.621076; the latter three share the same cheapest nearby hotel (Warwick Allerton – Chicago at 117.0 USD) except the American Writers Museum, whose cheapest nearby option was Freehand Chicago at 208.0 USD, both prices recorded on 2026‑12‑02. Other well‑rated Loop attractions include Begin Route 66, Millennium Park and the Pritzker Military Museum & Library, each with a score of 0.621076 and the Congress Plaza Hotel & Convention Center listed as the cheapest nearby option at 132.0 USD per night, pricing retrieved on 2026‑12‑02 at 10:20:47 UTC.\n\nAmong neighbourhoods, Near North Side ranks first with a score of 0.67938, offering 27 hotels in the search and 22 within the 350.0 USD budget, a median nightly price of 247.5 USD and a maximum of 350.0 USD. The Loop follows with a score of 0.669449, 23 hotels in the search, 18 within budget, a median nightly price of 267.0 USD and the same maximum budget limit. Near South Side, Hyde Park and Near West Side complete the top five, with scores of 0.408933, 0.385927 and 0.36896 respectively, each meeting the budget cap and providing a handful of hotels for a two‑night stay from 2027‑03‑12 to 2027‑03‑14.",
+        "model_metadata": {
+          "retrieved_at": "2026-12-03T05:46:39.914+00:00",
+          "from_cache": true,
+          "age_seconds": 5454.993543,
+          "stale": false,
+          "warning": "Offline mode: using a saved response.",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "request_sha256": "93aefc674d26a6bf64de7f21c96db3869ef69d21386427816a581d9f66e5bd54",
+          "call_id": "2827f0a90f5b40d3aa9cadc74ebd235f",
+          "status": "succeeded",
+          "response_model": "openai/gpt-oss-120b",
+          "response_id": "chatcmpl-983dff9d-4ae9-41d9-bd1b-05e4ff85a7f5",
+          "request_digest": "78c8905c16e92a2ad13d315ee121cfd94d73fb58c88f4e02cb00236dc51fcbf6",
+          "response_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
+          "usage": {
+            "completion_time": 1.7427006999999999,
+            "completion_tokens": 833,
+            "completion_tokens_details": {
+              "reasoning_tokens": 364
+            },
+            "prompt_time": 0.152378551,
+            "prompt_tokens": 3096,
+            "queue_time": 0.221701183,
+            "total_time": 1.8950792509999999,
+            "total_tokens": 3929
+          }
+        },
+        "checked_at": "2026-12-03T07:17:34.902938+00:00",
+        "unmatched_numbers": [],
+        "response_id": "chatcmpl-983dff9d-4ae9-41d9-bd1b-05e4ff85a7f5",
+        "warning": "Offline mode: using a saved response.",
+        "response_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
+        "request_sha256": "93aefc674d26a6bf64de7f21c96db3869ef69d21386427816a581d9f66e5bd54",
+        "request_digest": "78c8905c16e92a2ad13d315ee121cfd94d73fb58c88f4e02cb00236dc51fcbf6",
+        "call_id": "2827f0a90f5b40d3aa9cadc74ebd235f",
+        "summary_file_sha256": "54fbce8f699f3ad1bcd506956a0aaf8b7b2c98781c55e669262d2141979c08ee",
+        "table_sha256": {
+          "t8_attractions_march.csv": "45c3f481ec994dc5a8df5979d028f20033d8e4f0ab78cee5030beeb0bc5e2693",
+          "t8_neighbourhoods_march.csv": "2e9b541d45a8366df005f909ecc634e771aae6c9ffa8458de21ded5dd398f992"
+        }
+      },
+      "summary_file": "t8_summary_march.md",
+      "provenance_file": "t8_provenance_march.json",
+      "attraction_rows": 948,
+      "neighbourhood_rows": 77
+    },
+    {
+      "month": 7,
+      "status": "passed",
+      "grounding": {
+        "schema_version": 1,
+        "status": "passed",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "requested_provider": "groq",
+        "requested_model": "openai/gpt-oss-120b",
+        "response_model": "openai/gpt-oss-120b",
+        "retrieved_at": "2026-12-03T05:47:41.200+00:00",
+        "from_cache": true,
+        "stale": false,
+        "age_seconds": 5394.265178,
+        "attempts": 3,
+        "numbers_ok": true,
+        "number_check_performed": true,
+        "metadata_verified": true,
+        "used_fallback_provider": false,
+        "reason": "The model receipt and exact response hash were verified, and every numerical value passed the shared check.",
+        "data_text": "{\"month\": 7, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-07-12\", \"check_out\": \"2027-07-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.719832}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.719832}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.708067}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.684538}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.664806}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.653042}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.605983}, {\"attraction\": \"Chinese American Museum of Chicago\", \"category\": \"museum\", \"neighbourhood\": \"ARMOUR SQUARE\", \"month_avg\": 119.66666666666667, \"hotels_within_1km\": 3, \"cheapest_nearby_hotel\": \"SpringHill Suites by Marriott Chicago Chinatown\", \"cheapest_nearby_nightly\": 359.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:32:21.693+00:00\", \"score\": 0.605786}, {\"attraction\": \"Brooks Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 26.0, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}, {\"attraction\": \"Edison Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 26.0, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 7, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 1090.0, \"hotels_in_search\": 27, \"hotels_within_budget\": 8, \"median_nightly\": 280.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:35.688+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:34:04.852+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.65158, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 7, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 915.3333333333334, \"hotels_in_search\": 23, \"hotels_within_budget\": 3, \"median_nightly\": 330.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:41.489+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:09.119+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.500134, \"rank\": 2}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 7, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 221.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:20.919+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:20.919+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.401511, \"rank\": 3}, {\"neighbourhood\": \"ROGERS PARK\", \"month\": 7, \"attraction_count\": 24, \"matching_attraction_count\": 24, \"month_avg\": 378.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 235.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:44.762+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:44.762+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.370228, \"rank\": 4}, {\"neighbourhood\": \"WOODLAWN\", \"month\": 7, \"attraction_count\": 14, \"matching_attraction_count\": 14, \"month_avg\": 343.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 349.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:50.600+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:50.600+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.324124, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:31:43.793+00:00\", \"time_utc_to_seconds\": \"10:31:43\"}, {\"timestamp\": \"2026-12-02T10:32:21.693+00:00\", \"time_utc_to_seconds\": \"10:32:21\"}]}",
+        "data_sha256": "0d9f1a19a6b888a5b6907b5a28e0f26b0a88b45730e5442cd3d61f332d0852b1",
+        "summary_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
+        "summary_text": "In July the city’s most‑visited sites cluster in the Loop and the Near North Side. Along the Loop’s riverfront the Chicago Riverwalk draws visitors and, according to police‑reported incidents, sees an average of 915.3333333333334 incidents for the month. It sits within 34 hotels that are a kilometre away, the cheapest of which is Freehand Chicago at 182.0 USD per night for the stay from 2027‑07‑12 to 2027‑07‑14, a price retrieved on 2026‑12‑02T10:31:43.793+00:00. The nearby McCormick Bridgehouse & Chicago River Museum shares the same incident average, hotel count and price. A short walk away the Chicago Architecture Center, also in the Loop, has a score of 0.708067, 33 nearby hotels and the same cheapest nightly rate. The American Writers Museum, still in the Loop, records a score of 0.684538 and is within 31 hotels, again with Freehand Chicago as the most affordable option.\n\nFurther north, the Near North Side hosts the Illinois Holocaust Museum Presents Experience360, which reports an average of 1090.0 incidents for July. It is surrounded by 34 hotels, the same Freehand Chicago rate of 182.0 USD per night. The Richard H. Driehaus Museum, also in this neighbourhood, has a score of 0.653042 and 33 nearby hotels. Ogden Plaza, a park in the Near North Side, carries a score of 0.605983 and 29 nearby hotels. In Armour Square, the Chinese American Museum of Chicago shows a lower incident average of 119.66666666666667, is within 3 hotels and the cheapest nearby option is SpringHill Suites by Marriott Chicago Chinatown at 359.0 USD per night, a price retrieved on 2026‑12‑02T10:32:21.693+00:00. The two parks in Edison Park—Brooks Park and Edison Park—each have a score of 0.6, an incident average of 26.0 and no hotels within a kilometre.\n\nWhen looking at broader neighbourhoods, the Near North Side ranks highest with a month‑average of 1090.0 incidents, 27 hotels in the search, 8 within the 350.0 USD budget, a median nightly price of 280.5 USD and a maximum nightly price of 350.0 USD. The Loop follows with a month‑average of 915.3333333333334 incidents, 23 hotels in the search, 3 within budget, a median nightly price of 330.0 USD and the same maximum of 350.0 USD. Hyde Park records a lower incident average of 221.0, a single hotel that fits the budget and a median nightly price of 275.0 USD. Rogers Park shows an incident average of 378.0, one budget‑friendly hotel and a median nightly price of 235.0 USD. Woodlawn has an incident average of 343.0, one hotel within budget and a median nightly price of 349.0 USD. All these figures apply only to the exact dates and retrieval times listed in the data.",
+        "model_metadata": {
+          "retrieved_at": "2026-12-03T05:47:41.200+00:00",
+          "from_cache": true,
+          "age_seconds": 5394.265178,
+          "stale": false,
+          "warning": "Offline mode: using a saved response.",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "request_sha256": "dcdbed74c126551a548ceee3469f4c93893a794afa8a3dbffa5b96ef2cd3358b",
+          "call_id": "0ea297194ecf41f38721c8f814b0306a",
+          "status": "succeeded",
+          "response_model": "openai/gpt-oss-120b",
+          "response_id": "chatcmpl-8720c60c-3d34-4573-976b-0ceec7054dd5",
+          "request_digest": "9a307db12493373728e758b580fb17a330d77fa24f214469ce8614cb4fe9d8c8",
+          "response_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
+          "usage": {
+            "completion_time": 3.282171373,
+            "completion_tokens": 1581,
+            "completion_tokens_details": {
+              "reasoning_tokens": 858
+            },
+            "prompt_time": 0.14736866,
+            "prompt_tokens": 3000,
+            "queue_time": 0.224397065,
+            "total_time": 3.429540033,
+            "total_tokens": 4581
+          }
+        },
+        "checked_at": "2026-12-03T07:17:35.408973+00:00",
+        "unmatched_numbers": [],
+        "response_id": "chatcmpl-8720c60c-3d34-4573-976b-0ceec7054dd5",
+        "warning": "Offline mode: using a saved response.",
+        "response_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
+        "request_sha256": "dcdbed74c126551a548ceee3469f4c93893a794afa8a3dbffa5b96ef2cd3358b",
+        "request_digest": "9a307db12493373728e758b580fb17a330d77fa24f214469ce8614cb4fe9d8c8",
+        "call_id": "0ea297194ecf41f38721c8f814b0306a",
+        "summary_file_sha256": "5908490ea88a873fb2f5f43ed6c5a7ccb81bf0bac1955efed40b9ba851ee1176",
+        "table_sha256": {
+          "t8_attractions_july.csv": "4802e239bc4941c00b051932e3229b937c4dd50104e3bb77e7cb3fd057ac6fea",
+          "t8_neighbourhoods_july.csv": "a2adeab674846c1f13c5cd2088988ca1ca38c5716c226661ff87c44eb2e3f52c"
+        }
+      },
+      "summary_file": "t8_summary_july.md",
+      "provenance_file": "t8_provenance_july.json",
+      "attraction_rows": 948,
+      "neighbourhood_rows": 77
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "checked_at": "2026-12-03T07:24:42.432053+00:00",
+  "reviewed_partner_commit": "cfe4587b4e315185bca34c1398610db1fe7bccf2",
+  "remote_head_read": false,
+  "remote_pushed": false,
+  "message_sent": false,
+  "tests": {
+    "passed": 204,
+    "subtests_passed": 12,
+    "junit_cases": 216,
+    "failures": 0,
+    "errors": 0,
+    "http_blocked": true,
+    "xml_sha256": "d61c3fe68fed72560cb382233b75ca12a25349dde65efcce3f5bcb5ecee468f2"
+  },
+  "task5": {
+    "passed": 6,
+    "total": 6,
+    "mode": "exact genuine cached responses; HTTP blocked"
+  },
+  "task8": {
+    "passed_months": [
+      3,
+      7
+    ],
+    "mode": "exact genuine cached responses; HTTP blocked"
+  },
+  "task3": {
+    "status": "passed",
+    "scope": "Offline recomputation from supplied partner answers; not a new live Task 3 run.",
+    "model_calls_made": 0,
+    "supplied_outputs_and_task3_source_preserved": {
+      "src/t3_lib.py": "ece777a66ba6d7f9a2eadc3830921f359ec268d80f4fed5b00cb0bc88a3a1324",
+      "src/t3_run.py": "8f2341bc851912ad2dca1920ed803ea847dbdf895c96386b851be27ba139819d",
+      "outputs/t3_comparison.csv": "41deaf41d24a5c25a24ade405ad6a134e014b91f14c5e2510acfd90719e1afd6",
+      "outputs/t3_llm_answers.json": "985de44928567e227aff1ad33da5a9b9196cdf4be2435a4ba1fdca3f76df9a4c",
+      "outputs/t3_metrics.txt": "963039af8ec006ba4a6ecf4c0f60edb5991d303639a4ea2fcebe6eb39fc4102d",
+      "CONVENTIONS.md": "1a8218dfb450a09fe4a8df90f139ecb37a06c1b4c83b2cc54e81a81a476bdb3a"
+    },
+    "raw_http_receipts_for_original_task3_calls": "Not supplied by partner; do not fabricate.",
+    "comparison_rows": 308,
+    "runs": [
+      {
+        "run": "gpt-oss-120b (Groq) | no data",
+        "labelled_answer_rows": 77,
+        "valid_rows": 77,
+        "skipped": [],
+        "invented": [],
+        "metrics": {
+          "spearman": 0.3548184729805202,
+          "top5_overlap": 1.0,
+          "median_pct_error": 95.22039298990971
+        }
+      },
+      {
+        "run": "gpt-oss-120b (Groq) | with data",
+        "labelled_answer_rows": 77,
+        "valid_rows": 77,
+        "skipped": [],
+        "invented": [],
+        "metrics": {
+          "spearman": 0.9558926276442309,
+          "top5_overlap": 5.0,
+          "median_pct_error": 0.0
+        }
+      },
+      {
+        "run": "llama3.2 (Ollama) | no data",
+        "labelled_answer_rows": 77,
+        "valid_rows": 77,
+        "skipped": [],
+        "invented": [],
+        "metrics": {
+          "spearman": 0.14064611507167357,
+          "top5_overlap": 1.0,
+          "median_pct_error": 53.89312977099237
+        }
+      },
+      {
+        "run": "llama3.2 (Ollama) | with data",
+        "labelled_answer_rows": 77,
+        "valid_rows": 74,
+        "skipped": [
+          "AUSTIN",
+          "LOOP",
+          "NEAR NORTH SIDE"
+        ],
+        "invented": [],
+        "metrics": {
+          "spearman": 0.88288008171426,
+          "top5_overlap": 2.0,
+          "median_pct_error": 0.0
+        }
+      }
+    ]
+  },
+  "sarah_automated_checks_passed": true,
+  "team_blockers": [
+    {
+      "check": "t7_evaluation.csv",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "Report PDF",
+      "status": "missing",
+      "detail": "Expected report: report\\Group53-Chicago-Report.pdf"
+    },
+    {
+      "check": "Development AI transcript PDFs",
+      "status": "missing",
+      "detail": "0 nonempty PDFs with Member-Tool-Number filenames"
+    }
+  ],
+  "source_sha256": {
+    "app.py": "8e9d5e979ea7c16b77d26281c7ac224ef71f5c845bc99c5e11f1f303966789f9",
+    "scripts/build_report.py": "fbdd9bc0314621117913a1949c580d3cb176560e70b1a81f52abade0ddd05a36",
+    "scripts/build_sarah_report.py": "140bef6512435869c2091c29fd0c1e74581d887d375dbdc6f8e3999cc954f34b",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/assistant.py": "69a7f92c4b3d8b0a8200438526bf83bc2aad3c46e583c3d235fdd20292e16ffc",
+    "src/attractions.py": "34038c41632d16fddad19926dd15d5da81785dd6da604710f78e99f4630a4c83",
+    "src/best_months.py": "2faac42f9d88c9d0689320734b3b52027a43969181b63f9b6954c03ec4ecba70",
+    "src/cache.py": "c9806dc70e1461118e481f371acb294be797627bcefe6f3ee411d51c43b02fe6",
+    "src/categories.py": "8130e2722a128b726d5fa50a54a3593ecc01f1e5678c2f2ec953d05b029d129e",
+    "src/config.py": "fc58fff0906d35bd8f3d89635e955466319f38a13a0f3888562f0c5380cf59a7",
+    "src/evidence.py": "7cb3d85371ebdd9abba0836874b1cd215c3535f583abe979f4cb9d80784ba100",
+    "src/facts.py": "b10e80d944563ec3699ba5148d89adec7eec9057855604d59a92f22406f76d5d",
+    "src/finish_sarah.py": "3585f7d1180a88609c4c1aeb887ce3ab8fd7ae64d0a37b1573cd911145472ad9",
+    "src/geo.py": "3fb0d629cec04b1bf5178136d7621a511cf7f682ca153459a8a3ffa408c50d78",
+    "src/grounded.py": "75eff03a8612757d3ad94499530653725665bfa666d495a14b19cb35e6cd0537",
+    "src/hotels.py": "cf3ea98eca34db91bb3897f1c8efbcd01616e4188da64571300d851f9c25a5f7",
+    "src/llm.py": "375f06ebbc6da865ba95e7ea6e41f7dd95ea8c9e7f1113febf4e52ec9bb65ea0",
+    "src/model_context.py": "df211e1f8993bfadb8843814b05a5df0d18ef51122bf4233432ac2a7ec0e3e57",
+    "src/numcheck.py": "ce39a9a20319f0b206a0ac43a8a3ecd7e6c64e9a73f60dca4fe7834ef61c412d",
+    "src/outlook.py": "8aacf97a8efd23b65abdf57eb8f3040ed80a9074d9777481e4c034e1807b276c",
+    "src/places.py": "e5d3b3eee87048c41d8c40e359c01932103a661e5d619dbefac8f4cd4850511b",
+    "src/refresh_summaries.py": "3257919b82232eef277af640649dc6dfca69a3db37df2a09edf891a846cdfc98",
+    "src/run_acceptance.py": "3ff291639f5a9c95fe935eaec2072bf03c6c6e5169ad7b748e56be5e45862673",
+    "src/sarah_check.py": "a87d765af9bd574c30f90b4386baf4c27c3db8ec448d9562583210caa9db976a",
+    "src/spark_session.py": "3f48cde7050bb795d4ac31d334c0d9af278582de7c98d09895ba211b0963a750",
+    "src/submission_check.py": "f1e479cf2b3bf00cbd0d059695cb4899d4144e3f70f90dca308a2ef1d195d655",
+    "src/t1_boundaries.py": "7f185373d2c7f3c393e823ff485cca821e3121c32cf315642ef07671914a19e0",
+    "src/t1_categorize.py": "6e10543a6ed2615bf267da29f61ca807e0a3f2801aa32b21fef936a6b1c318c0",
+    "src/t1_clean.py": "13f539988ed6ef83e2ec51dbd94c9ded327bd982e3c1fbe6496665b12f0271dd",
+    "src/t1_download.py": "9428b131bf9bee0d9ed89fd70208f8b53a29af57847f83f6793657228a3b5a3c",
+    "src/t1_ingest.py": "3ec21c73cd6fcbf7c8781202112f8f49014af4226f0ed67a5d881969df5cafd6",
+    "src/t1_probe.py": "d06aef26e20ef1a8fd651abebd6736c896f2111f5383efd68b6d48a8ba8fcc1f",
+    "src/t1_summarise.py": "b89783f47302f5564a262a5909ae4a050d971a3ae136f2ae5e42ff647091f611",
+    "src/t1_write_summary.py": "ed0dc43dcc7a0b6052a4a78afefebe84b64156cada4ca614a23ffa5d40ccec98",
+    "src/t2_run.py": "250015e395f925e6458e1a6dd9a215ea349536ca1295174191b18511d122784c",
+    "src/t3_lib.py": "ece777a66ba6d7f9a2eadc3830921f359ec268d80f4fed5b00cb0bc88a3a1324",
+    "src/t3_run.py": "8f2341bc851912ad2dca1920ed803ea847dbdf895c96386b851be27ba139819d",
+    "tests/conftest.py": "8c75b617726556b77f7765ea7fb2d37a0203fddb8c336687122f0030b78f3bf9",
+    "tests/test_answer_focus.py": "83027091b67b2ce6ecd94f1726a576fa69023ac07f9db81be7f736b48c2fed96",
+    "tests/test_app.py": "4f23c5038bd684338340fa29fd2c77742ad3ff31fb6beb7c7665b14faa245200",
+    "tests/test_assistant.py": "64522c406f70eaeb3dd775fd44dfd75bfac3d8b8c5345d549be4dc3076538cf5",
+    "tests/test_best_months.py": "009ba452772d07b45f2a973473af65f1f3a69ceb3e0f853830ef99758fce3b30",
+    "tests/test_cache_geo.py": "65daffc8f48e25f3c05b9caaba857c1a264fae6a72c4986c4f9f40aa55547ab5",
+    "tests/test_completion.py": "f1ec6dbf7234a7841bf3b704fdf98d91b6edb3a43db6aaa32a805aa078c3ec59",
+    "tests/test_evidence.py": "07e296fd2fb5fb42a8c5132f4b33ed2cad5cff93d9e0622ee213428ef5668a31",
+    "tests/test_facts.py": "02d789b288c247242c4ca5bdb09f63876c8cfe96fdf8f05912e211aec3a9f90a",
+    "tests/test_hotels.py": "bc9419dc1021360b08229808517c878c233764bc3e5465ae0a7b2ba61d114fd1",
+    "tests/test_live_verification_fixes.py": "560c401251613e0512965ddb111f630038dc33dc065ce6eeb5b55cddb6ad62fd",
+    "tests/test_numcheck.py": "545685295c675d3dfb2f20b4977ddd6a145a22ce3927a174247ad24e94706ef4",
+    "tests/test_places.py": "57b07a192e64a39321c888b9e099f968e3fbfaffc252731d50940510bf2dcfa5",
+    "tests/test_request_context_encoding.py": "7fba05f1e2efafe8cf6d9cd82206c37f2b99e8a600dcfa503c34865e8e79996a",
+    "tests/test_sarah_check.py": "42f0f0c4bb90e324595a4ca4d166089dc2b1f7d76f265da0c434f333a4b30604",
+    "tests/test_submission_check.py": "72aeac36f6107285e6c533cd0f1e1e5212775b5f03fe635cb05b30891c13f0be",
+    "tests/test_task8_evidence.py": "54046ed1c2a5d8f49db61b00d9a3cc5e09eead911b8957feea837c68e18fa182",
+    "tests/test_team_merge.py": "db5433e1e6626c22451e5c65a6f3bb8983127b1df393e3bdbf9262d5079c59b0"
+  },
+  "manual_work": "Full development-chat PDFs, final group report, hand-labelled Task 7 and Sarah's own review/demo rehearsal remain required."
+}

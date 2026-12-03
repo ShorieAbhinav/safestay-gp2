@@ -1,0 +1,16 @@
+DRAFT ONLY: SEND AFTER THE GITHUB PUSH HAS SUCCEEDED
+
+My assistant/cache integration and Tasks 4, 5 and 8 are pushed. Please pull main
+so you can run Task 7. Your latest Task 3 source/results are included unchanged.
+The merged code passed 204 tests plus 12 subtests, the six recorded chat cases,
+and March/July Task 8 checks using genuine cached responses.
+
+Please hand-label the Task 7 requests before running the evaluation. Your Task 3
+metrics reproduce, including the three skipped Ollama areas in the with-data
+run. The ZIP you sent had no raw HTTP receipts for those original model calls;
+please retain/provide them, or back up the existing Task 3 results before a
+genuine rerun through the merged response cache on your machine with Ollama.
+
+We still need the final group report and complete development-AI chat PDFs.
+Our demo booking is December 10 at 11:10; let's confirm the booking details and
+rehearse the exact submitted version.

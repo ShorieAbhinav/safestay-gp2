@@ -1,0 +1,50 @@
+{
+  "prepared_at": "2026-12-03T06:49:02.572151+00:00",
+  "scope": "Sarah handoff and rehearsal preparation; not the completed team submission.",
+  "sarah_automated_checks_passed": true,
+  "team_automated_checks_passed": false,
+  "remaining_team_blockers": [
+    {
+      "check": "t3_llm_answers.json",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "t3_comparison.csv",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "t3_metrics.txt",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "t7_evaluation.csv",
+      "status": "missing",
+      "detail": "Required output not present or empty"
+    },
+    {
+      "check": "Report PDF",
+      "status": "missing",
+      "detail": "Expected report: report\\Group53-Chicago-Report.pdf"
+    },
+    {
+      "check": "Development AI transcript PDFs",
+      "status": "missing",
+      "detail": "0 nonempty PDFs with Member-Tool-Number filenames"
+    }
+  ],
+  "report_pages": 12,
+  "report_review": "report/sarah_report_review.json",
+  "final_tests": "outputs/final_verification_results.json",
+  "demo_slot_as_provided": {
+    "date": "2026-12-10",
+    "time": "11:10",
+    "am_pm_specified": false
+  },
+  "partner_message_sent": false,
+  "task7_human_labels_created": false,
+  "development_chat_pdfs_created": false,
+  "sarah_personal_review_verified": false
+}

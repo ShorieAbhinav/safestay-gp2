@@ -1,0 +1,194 @@
+{
+  "checked_at": "2026-12-03T07:18:30.935852+00:00",
+  "scope": "Sarah's Tasks 4, 5 and 8 implementation/data and actual model evidence. Partner Tasks 3/7 and full team submission are not assessed.",
+  "implementation_checks_passed": true,
+  "live_evidence_checks_passed": true,
+  "automated_checks_passed": true,
+  "blockers": [],
+  "manual_review": [
+    {
+      "check": "Sarah complete development-AI transcripts",
+      "category": "manual",
+      "status": "review",
+      "detail": "0 Sarah-named PDF(s) found. Verify every complete unedited chat, long code blocks and the AI-use appendix; file presence cannot prove completeness."
+    },
+    {
+      "check": "Map and laptop demo review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Open the submitted app on the demo laptop; inspect both marker colours, source/price-age captions and OSM attribution, then rehearse live/cache and unseen requests."
+    },
+    {
+      "check": "Sarah personal code and results review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Sarah must understand and explain the submitted code, scoring, limitations and results; automated checks cannot establish understanding or attendance."
+    }
+  ],
+  "checks": [
+    {
+      "check": "Sarah source and documentation",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Required local app, source modules, setup and report sections are present."
+    },
+    {
+      "check": "t4_hotels.csv",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "t4_nearby.csv",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Present and nonempty"
+    },
+    {
+      "check": "Processed data contract",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Valid complete year/month grid; 77 community areas"
+    },
+    {
+      "check": "Task 4 hotel coverage",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "60 rows; missing columns: []"
+    },
+    {
+      "check": "Task 4 price evidence",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "57 positively priced hotels; each priced row needs retrieval time"
+    },
+    {
+      "check": "Task 4 two nearby examples",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Nearby alternatives recorded for 2 selected hotels"
+    },
+    {
+      "check": "API response cache",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "16078554 bytes, 350 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+    },
+    {
+      "check": "Empty example credentials",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "All .env.example values are empty"
+    },
+    {
+      "check": "Task 8 March data",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Named attractions, incident/hotel context and required ranked lists are present."
+    },
+    {
+      "check": "Task 8 July data",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "Named attractions, incident/hotel context and required ranked lists are present."
+    },
+    {
+      "check": "Task 8 two monthly data sets",
+      "category": "implementation",
+      "status": "pass",
+      "detail": "2 complete valid month(s); two are required."
+    },
+    {
+      "check": "Task 8 March model evidence",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Exact summary and current tables match verified model receipts and an independent numerical check."
+    },
+    {
+      "check": "Task 8 July model evidence",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Exact summary and current tables match verified model receipts and an independent numerical check."
+    },
+    {
+      "check": "Task 8 two grounded summaries",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "2 month(s) have complete verified model evidence; two are required."
+    },
+    {
+      "check": "Task 5 monthly_outlook",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 hotel_follow_up_and_nearby",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 best_months",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 places",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 museum_neighbourhood_missing_month",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 unsupported_city",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Expected complete turns, typed JSON, task routing, model receipts and numerical evidence reverified."
+    },
+    {
+      "check": "Task 5 complete conversations",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "6 accepted selected conversations; at least five plus all configured follow-up/nearby/missing-month/decline scenarios must pass."
+    },
+    {
+      "check": "Task 5 complete exported transcript",
+      "category": "live_evidence",
+      "status": "pass",
+      "detail": "Export includes the same accepted session IDs and every message."
+    },
+    {
+      "check": "Sarah report contribution",
+      "category": "manual",
+      "status": "pass",
+      "detail": "Independent Sarah report contribution is present; the group report and its page requirement are assessed separately."
+    },
+    {
+      "check": "Sarah complete development-AI transcripts",
+      "category": "manual",
+      "status": "review",
+      "detail": "0 Sarah-named PDF(s) found. Verify every complete unedited chat, long code blocks and the AI-use appendix; file presence cannot prove completeness."
+    },
+    {
+      "check": "Map and laptop demo review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Open the submitted app on the demo laptop; inspect both marker colours, source/price-age captions and OSM attribution, then rehearse live/cache and unseen requests."
+    },
+    {
+      "check": "Sarah personal code and results review",
+      "category": "manual",
+      "status": "review",
+      "detail": "Sarah must understand and explain the submitted code, scoring, limitations and results; automated checks cannot establish understanding or attendance."
+    }
+  ],
+  "team_submission_ready": false,
+  "team_submission_scope": "Not assessed; use the separate group submission checker and manual review."
+}
