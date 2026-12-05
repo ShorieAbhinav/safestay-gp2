@@ -5,7 +5,8 @@ after dropping duplicate ids: 764131 (removed 0)
 after dropping rows without a date: 764131 (removed 0)
 after dropping rows without a neighbourhood: 763034 (removed 1097)
 after dropping rows without coordinates: 753590 (removed 9444)
-after dropping rows outside Chicago: 753588 (removed 2)
+after dropping rows outside the bounding box: 753588 (removed 2)
+after dropping rows outside the Chicago polygons: 751392 (removed 2196)
 
 Neighbourhoods (community areas): 77
 Table rows (neighbourhood x year x month): 2772

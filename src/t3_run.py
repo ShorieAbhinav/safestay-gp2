@@ -1,7 +1,7 @@
 import json
 import pandas as pd
 from config import OUTPUTS
-from t3_lib import truth, ask, score
+from t3_lib import truth, ask, score, EXTRACTED_FROM_TEXT
 
 MODELS = {
     "gpt-oss-120b (Groq)": ("groq", "openai/gpt-oss-120b", {"reasoning_effort": "low"}),
@@ -30,6 +30,7 @@ for label, (provider, model, extra) in MODELS.items():
             f"{run}: spearman {m['spearman']:.3f}, top 5 overlap {m['top5_overlap']}/5, "
             f"median error {m['median_pct_error']:.1f}%, skipped {len(skipped)} {skipped}, "
             f"invented {len(invented)} {invented}"
+            + (" [JSON had to be cut out of surrounding text]" if (provider, model, csv is not None) in EXTRACTED_FROM_TEXT else "")
         )
 
 OUTPUTS.mkdir(exist_ok=True)

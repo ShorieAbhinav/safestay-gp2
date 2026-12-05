@@ -1,0 +1,25 @@
+Task 7 evaluation summary
+Labels verified by: NOT VERIFIED (draft labels)
+Requests evaluated: 30
+Labels not yet marked VERIFIED: 30
+
+Field match rate: 171/175 = 97.7%
+Status accuracy (all): 25/30 = 83.3%
+Answered accuracy: 10/14 = 71.4%
+Follow-up accuracy: 11/12 = 91.7%
+Decline accuracy: 4/4 = 100.0%
+Number-check pass rate: 10/13 = 76.9%
+Median seconds per request: 5.48
+Total live API calls (all services): 138
+Total cached calls (all services): 133
+Service unavailable replies (often a rate limit; rerun to retry): 1
+
+Failures:
+- T7-04: status expected answered, got table_only | number check failed
+- T7-07: month: expected None, got 1
+- T7-09: status expected answered, got service_unavailable
+- T7-12: status expected follow_up, got declined
+- T7-16: check_in: expected '2027-02-30', got None; month: expected 2, got None
+- T7-19: status expected answered, got table_only | number check failed
+- T7-20: status expected answered, got table_only | number check failed
+- T7-28: preferences: expected [], got ['cheaper']

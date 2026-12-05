@@ -1,0 +1,737 @@
+{
+  "id": "cfaba79552294e638edc799ebe195a46",
+  "started_at": "2026-12-05T21:32:26.289217+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 11,
+    "preferences": []
+  },
+  "intent": "outlook",
+  "awaiting": false,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Which Chicago neighbourhoods saw reported incidents rise the most in November?",
+      "created_at": "2026-12-05T21:32:26.289229+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "In November the City of Chicago police reported the highest average incident counts in Austin (982.0 incidents, average 355.3 persons and 471.7 properties), Near West Side (897.3 incidents, average 234.0 persons and 586.0 properties), Near North Side (893.3 incidents, average 212.0 persons and 609.7 properties), the Loop (683.3 incidents, average 152.3 persons and 472.7 properties) and South Shore (678.0 incidents, average 250.0 persons and 352.7 properties).  \n\nNeighborhoods showing the largest seasonal increase in reported incidents were Calumet Heights (138.3 incidents, average 43.7 persons and 81.0 properties), Edison Park (27.3 incidents, average 8.3 persons and 17.0 properties), Forest Glen (52.0 incidents, average 6.3 persons and 40.7 properties), Armour Square (104.3 incidents, average 35.3 persons and 61.7 properties) and Beverly (85.3 incidents, average 21.0 persons and 56.7 properties).  \n\nThe neighborhoods with the fewest reported incidents in November were Burnside (22.3 incidents, average 6.0 persons and 13.0 properties), Edison Park (27.3 incidents, average 8.3 persons and 17.0 properties), Mount Greenwood (45.7 incidents, average 10.3 persons and 29.0 properties), Forest Glen (52.0 incidents, average 6.3 persons and 40.7 properties) and Fuller Park (53.7 incidents, average 20.0 persons and 23.0 properties).  \n\nThese counts describe reported incidents; they are not an estimate of any individual visitor’s personal risk.",
+      "created_at": "2026-12-05T21:32:32.223462+00:00",
+      "status": "answered",
+      "intent": "outlook",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 11,
+        "preferences": []
+      },
+      "facts": {
+        "city": "Chicago",
+        "request": {
+          "city": "Chicago",
+          "check_in": null,
+          "nights": null,
+          "guests": null,
+          "max_price_per_night": null,
+          "month": 11,
+          "preferences": []
+        },
+        "sources": {
+          "incidents": "City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet",
+          "temperatures": "Supplied city_temperature.csv, Chicago daily observations, 2020-2024"
+        },
+        "limitations": [
+          "Reported incident counts are not an estimate of a visitor's personal risk.",
+          "Hotel comparisons cover fetched inventory only; taxes and mandatory fees may not be included."
+        ],
+        "monthly_outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 982.0,
+            "share_pct": 4.8,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 355.3,
+            "property_avg": 471.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 897.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 234.0,
+            "property_avg": 586.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 893.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 0.98,
+            "persons_avg": 212.0,
+            "property_avg": 609.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 683.3,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.95,
+            "persons_avg": 152.3,
+            "property_avg": 472.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 678.0,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 250.0,
+            "property_avg": 352.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "CALUMET HEIGHTS",
+            "month_avg": 138.3,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 43.7,
+            "property_avg": 81.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "ARMOUR SQUARE",
+            "month_avg": 104.3,
+            "share_pct": 0.5,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 35.3,
+            "property_avg": 61.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BEVERLY",
+            "month_avg": 85.3,
+            "share_pct": 0.4,
+            "seasonal_ratio": 1.1,
+            "persons_avg": 21.0,
+            "property_avg": 56.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 22.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 0.83,
+            "persons_avg": 6.0,
+            "property_avg": 13.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 45.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.02,
+            "persons_avg": 10.3,
+            "property_avg": 29.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FULLER PARK",
+            "month_avg": 53.7,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 20.0,
+            "property_avg": 23.0
+          }
+        ],
+        "month": 11
+      },
+      "llm_metadata": {
+        "retrieved_at": "2026-12-05T21:32:32.211+00:00",
+        "from_cache": false,
+        "age_seconds": 0.008854,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "80acaeb82ba9589bff76656c05530152240df0d23a5a53283b192a5ae0f8e8f0",
+        "call_id": "14d4a9a263cb4c778be67774b6908017",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-351668b7-7b88-4b08-8bc3-0b8d46da5920",
+        "request_digest": "c0f37ae454a3ae7b381065dc184a85672bc1766cb76902f7bf5b6fd7480b10e9",
+        "response_sha256": "4b37aa797f646fa4c396a74c96ee8de4e231378505b735e430cbf7d32a426932",
+        "usage": {
+          "queue_time": 0.085677251,
+          "prompt_tokens": 1290,
+          "prompt_time": 0.057212732,
+          "completion_tokens": 915,
+          "completion_time": 1.906244637,
+          "total_tokens": 2205,
+          "total_time": 1.963457369,
+          "completion_tokens_details": {
+            "reasoning_tokens": 458
+          }
+        }
+      },
+      "summary_attempts": 2,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 11,
+        "preferences": []
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:11:05.776+00:00",
+        "from_cache": true,
+        "age_seconds": 163280.514003,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "142bce1a7320dd401bff3f02a45b1c248999962e1ff1a475e248e0304cafbc47",
+        "call_id": "cf2e268be8e24680bade011415267824",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-5a8e4238-6758-4be3-977e-504c8254134c",
+        "request_digest": "674f02a5ec5d47989dabcedc363d1db0e5802bf9596585531b830908ec2e1792",
+        "response_sha256": "04988377c2127317eb705a145257296c4d8c2ccf77e4c31029d9a0bb516dc9d6",
+        "usage": {
+          "completion_time": 0.322372953,
+          "completion_tokens": 152,
+          "completion_tokens_details": {
+            "reasoning_tokens": 91
+          },
+          "prompt_time": 0.090568581,
+          "prompt_tokens": 528,
+          "queue_time": 0.201711154,
+          "total_time": 0.412941534,
+          "total_tokens": 680
+        }
+      },
+      "summary_metadata": {
+        "retrieved_at": "2026-12-05T21:32:32.211+00:00",
+        "from_cache": false,
+        "age_seconds": 0.008854,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "80acaeb82ba9589bff76656c05530152240df0d23a5a53283b192a5ae0f8e8f0",
+        "call_id": "14d4a9a263cb4c778be67774b6908017",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-351668b7-7b88-4b08-8bc3-0b8d46da5920",
+        "request_digest": "c0f37ae454a3ae7b381065dc184a85672bc1766cb76902f7bf5b6fd7480b10e9",
+        "response_sha256": "4b37aa797f646fa4c396a74c96ee8de4e231378505b735e430cbf7d32a426932",
+        "usage": {
+          "queue_time": 0.085677251,
+          "prompt_tokens": 1290,
+          "prompt_time": 0.057212732,
+          "completion_tokens": 915,
+          "completion_time": 1.906244637,
+          "total_tokens": 2205,
+          "total_time": 1.963457369,
+          "completion_tokens_details": {
+            "reasoning_tokens": 458
+          }
+        }
+      },
+      "numerical_check_passed": true,
+      "grounding_evidence_sha256": "81846381a2035b16d7ffca43833680f389953285e2f0e31e0a41d3b01cc366d9",
+      "grounding_evidence": {
+        "city": "Chicago",
+        "request": {
+          "city": "Chicago",
+          "check_in": null,
+          "nights": null,
+          "guests": null,
+          "max_price_per_night": null,
+          "month": 11,
+          "preferences": []
+        },
+        "sources": {
+          "incidents": "City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet",
+          "temperatures": "Supplied city_temperature.csv, Chicago daily observations, 2020-2024"
+        },
+        "limitations": [
+          "Reported incident counts are not an estimate of a visitor's personal risk.",
+          "Hotel comparisons cover fetched inventory only; taxes and mandatory fees may not be included."
+        ],
+        "monthly_outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 982.0,
+            "share_pct": 4.8,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 355.3,
+            "property_avg": 471.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 897.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 234.0,
+            "property_avg": 586.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 893.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 0.98,
+            "persons_avg": 212.0,
+            "property_avg": 609.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 683.3,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.95,
+            "persons_avg": 152.3,
+            "property_avg": 472.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 678.0,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 250.0,
+            "property_avg": 352.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "CALUMET HEIGHTS",
+            "month_avg": 138.3,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 43.7,
+            "property_avg": 81.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "ARMOUR SQUARE",
+            "month_avg": 104.3,
+            "share_pct": 0.5,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 35.3,
+            "property_avg": 61.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BEVERLY",
+            "month_avg": 85.3,
+            "share_pct": 0.4,
+            "seasonal_ratio": 1.1,
+            "persons_avg": 21.0,
+            "property_avg": 56.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 22.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 0.83,
+            "persons_avg": 6.0,
+            "property_avg": 13.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 45.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.02,
+            "persons_avg": 10.3,
+            "property_avg": 29.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FULLER PARK",
+            "month_avg": 53.7,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 20.0,
+            "property_avg": 23.0
+          }
+        ],
+        "month": 11
+      },
+      "tables": {
+        "Monthly outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 982.0,
+            "share_pct": 4.8,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 355.3,
+            "property_avg": 471.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 897.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 234.0,
+            "property_avg": 586.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 893.3,
+            "share_pct": 4.4,
+            "seasonal_ratio": 0.98,
+            "persons_avg": 212.0,
+            "property_avg": 609.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 683.3,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.95,
+            "persons_avg": 152.3,
+            "property_avg": 472.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 678.0,
+            "share_pct": 3.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 250.0,
+            "property_avg": 352.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "CALUMET HEIGHTS",
+            "month_avg": 138.3,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 43.7,
+            "property_avg": 81.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "ARMOUR SQUARE",
+            "month_avg": 104.3,
+            "share_pct": 0.5,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 35.3,
+            "property_avg": 61.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BEVERLY",
+            "month_avg": 85.3,
+            "share_pct": 0.4,
+            "seasonal_ratio": 1.1,
+            "persons_avg": 21.0,
+            "property_avg": 56.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 22.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 0.83,
+            "persons_avg": 6.0,
+            "property_avg": 13.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 27.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.14,
+            "persons_avg": 8.3,
+            "property_avg": 17.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 45.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.02,
+            "persons_avg": 10.3,
+            "property_avg": 29.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 52.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 6.3,
+            "property_avg": 40.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FULLER PARK",
+            "month_avg": 53.7,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.94,
+            "persons_avg": 20.0,
+            "property_avg": 23.0
+          }
+        ]
+      },
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 5.9347,
+      "api_calls": 2
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-08",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145",
+  "last_tables": {
+    "Monthly outlook": [
+      {
+        "list": "most_incidents",
+        "neighbourhood": "AUSTIN",
+        "month_avg": 982.0,
+        "share_pct": 4.8,
+        "seasonal_ratio": 0.94,
+        "persons_avg": 355.3,
+        "property_avg": 471.7
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "NEAR WEST SIDE",
+        "month_avg": 897.3,
+        "share_pct": 4.4,
+        "seasonal_ratio": 1.06,
+        "persons_avg": 234.0,
+        "property_avg": 586.0
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "NEAR NORTH SIDE",
+        "month_avg": 893.3,
+        "share_pct": 4.4,
+        "seasonal_ratio": 0.98,
+        "persons_avg": 212.0,
+        "property_avg": 609.7
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "LOOP",
+        "month_avg": 683.3,
+        "share_pct": 3.3,
+        "seasonal_ratio": 0.95,
+        "persons_avg": 152.3,
+        "property_avg": 472.7
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "SOUTH SHORE",
+        "month_avg": 678.0,
+        "share_pct": 3.3,
+        "seasonal_ratio": 0.96,
+        "persons_avg": 250.0,
+        "property_avg": 352.7
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "CALUMET HEIGHTS",
+        "month_avg": 138.3,
+        "share_pct": 0.7,
+        "seasonal_ratio": 1.19,
+        "persons_avg": 43.7,
+        "property_avg": 81.0
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "EDISON PARK",
+        "month_avg": 27.3,
+        "share_pct": 0.1,
+        "seasonal_ratio": 1.14,
+        "persons_avg": 8.3,
+        "property_avg": 17.0
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "FOREST GLEN",
+        "month_avg": 52.0,
+        "share_pct": 0.3,
+        "seasonal_ratio": 1.12,
+        "persons_avg": 6.3,
+        "property_avg": 40.7
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "ARMOUR SQUARE",
+        "month_avg": 104.3,
+        "share_pct": 0.5,
+        "seasonal_ratio": 1.11,
+        "persons_avg": 35.3,
+        "property_avg": 61.7
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "BEVERLY",
+        "month_avg": 85.3,
+        "share_pct": 0.4,
+        "seasonal_ratio": 1.1,
+        "persons_avg": 21.0,
+        "property_avg": 56.7
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "BURNSIDE",
+        "month_avg": 22.3,
+        "share_pct": 0.1,
+        "seasonal_ratio": 0.83,
+        "persons_avg": 6.0,
+        "property_avg": 13.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "EDISON PARK",
+        "month_avg": 27.3,
+        "share_pct": 0.1,
+        "seasonal_ratio": 1.14,
+        "persons_avg": 8.3,
+        "property_avg": 17.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "MOUNT GREENWOOD",
+        "month_avg": 45.7,
+        "share_pct": 0.2,
+        "seasonal_ratio": 1.02,
+        "persons_avg": 10.3,
+        "property_avg": 29.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "FOREST GLEN",
+        "month_avg": 52.0,
+        "share_pct": 0.3,
+        "seasonal_ratio": 1.12,
+        "persons_avg": 6.3,
+        "property_avg": 40.7
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "FULLER PARK",
+        "month_avg": 53.7,
+        "share_pct": 0.3,
+        "seasonal_ratio": 0.94,
+        "persons_avg": 20.0,
+        "property_avg": 23.0
+      }
+    ]
+  }
+}

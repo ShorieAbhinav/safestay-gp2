@@ -1,5 +1,5 @@
 list,neighbourhood,month_avg,share_pct,seasonal_ratio,persons_avg,property_avg
-most_incidents,AUSTIN,974.3,4.9,0.93,358.7,451.3
+most_incidents,AUSTIN,968.0,4.9,0.94,356.3,448.0
 most_incidents,NEAR NORTH SIDE,846.7,4.2,0.93,218.7,558.7
 most_incidents,NEAR WEST SIDE,838.7,4.2,0.99,229.7,555.0
 most_incidents,SOUTH SHORE,673.7,3.4,0.95,254.7,352.3
@@ -9,8 +9,8 @@ largest_seasonal_increase,ARCHER HEIGHTS,94.3,0.5,1.09,27.0,59.3
 largest_seasonal_increase,IRVING PARK,243.0,1.2,1.08,69.3,148.7
 largest_seasonal_increase,ALBANY PARK,213.7,1.1,1.07,71.0,118.7
 largest_seasonal_increase,KENWOOD,175.7,0.9,1.07,48.0,111.0
-fewest_incidents,EDISON PARK,21.7,0.1,0.9,5.7,15.0
+fewest_incidents,EDISON PARK,19.7,0.1,0.86,5.7,13.0
 fewest_incidents,BURNSIDE,27.0,0.1,1.0,8.3,15.7
-fewest_incidents,MOUNT GREENWOOD,40.3,0.2,0.9,11.7,22.7
+fewest_incidents,MOUNT GREENWOOD,37.7,0.2,0.91,10.7,21.7
 fewest_incidents,FOREST GLEN,48.7,0.2,1.05,5.3,39.3
-fewest_incidents,FULLER PARK,51.3,0.3,0.9,15.7,27.7
+fewest_incidents,MONTCLARE,50.7,0.3,0.92,14.0,33.0

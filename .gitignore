@@ -229,3 +229,4 @@ data/raw/
 *.parquet
 !outputs/*.parquet
 spark-warehouse/
+.DS_Store

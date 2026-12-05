@@ -1,0 +1,49 @@
+{
+  "id": "1befcaba647e4b6ab3fdf76cd6817258",
+  "started_at": "2026-12-05T21:36:07.402444+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": null,
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": null,
+    "preferences": []
+  },
+  "intent": null,
+  "awaiting": false,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Give me a pasta recipe for dinner.",
+      "created_at": "2026-12-05T21:36:07.402454+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with Chicago reported-incident patterns, hotel comparisons, places to visit, and best months to visit. Please ask about one of those.",
+      "created_at": "2026-12-05T21:36:07.402467+00:00",
+      "status": "declined",
+      "intent": "out_of_scope",
+      "extracted": null,
+      "facts": null,
+      "llm_metadata": {},
+      "summary_attempts": 0,
+      "raw_extraction": null,
+      "extraction_raw_response": null,
+      "extraction_metadata": {},
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.0,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-14",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

@@ -1,0 +1,18 @@
+Task 7 evaluation summary
+Labels verified by: NOT VERIFIED (draft labels)
+Requests evaluated: 2
+Labels not yet marked VERIFIED: 2
+
+Field match rate: 7/7 = 100.0%
+Status accuracy (all): 2/2 = 100.0%
+Answered accuracy: n/a (0 requests)
+Follow-up accuracy: 1/1 = 100.0%
+Decline accuracy: 1/1 = 100.0%
+Number-check pass rate: n/a (no generated answers were checked)
+Median seconds per request: 0.00
+Total live API calls (all services): 0
+Total cached calls (all services): 1
+Service unavailable replies (often a rate limit; rerun to retry): 0
+
+Failures:
+- none

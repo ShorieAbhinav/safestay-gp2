@@ -1,0 +1,702 @@
+[
+  {
+    "id": "T7-01",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD).",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225.0,
+      "month": 3,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225,
+      "month": 3,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-02",
+    "status": "answered",
+    "intent": "outlook",
+    "answer": "In August the City of Chicago police recorded the most incidents in Austin (1,127), Near North Side (1,020.7), Near West Side (911.7), the Loop (869.7) and South Shore (782.7). The fewest incidents were reported in Edison Park (27), Burnside (28.7), Forest Glen (42.7), Mount Greenwood (52) and Hegewisch (58). Neighborhoods with the largest seasonal increase that month included Bridgeport (163.7), the Loop (869.7), Grand Boulevard (366.7), Near South Side (259) and Lake View (628). These reported incident counts are simply the number of police‑recorded events for the month and are not an estimate of a visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 8,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 8,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-03",
+    "status": "follow_up",
+    "intent": "combined",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of adult guests, your maximum nightly budget in US dollars, the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 3,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": [
+        "near Millennium Park",
+        "cheaper"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 3,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": [
+        "near Millennium Park",
+        "cheaper"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-04",
+    "status": "table_only",
+    "intent": "best_months",
+    "answer": "The generated explanation did not pass the numerical check. Please use the verified result tables below.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": []
+    },
+    "numerical_check_passed": false
+  },
+  {
+    "id": "T7-05",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of nights, the number of adult guests, the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225.0,
+      "month": null,
+      "preferences": [
+        "comfortable"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225,
+      "month": null,
+      "preferences": [
+        "comfortable"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-06",
+    "status": "declined",
+    "intent": "combined",
+    "answer": "This assistant covers Chicago only, so I cannot compare hotels or reported incidents in Miami. I can help with a Chicago trip.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-07",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of nights, the number of adult guests, your maximum nightly budget in US dollars.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 1,
+      "preferences": [
+        "cheapest three hotels",
+        "Booking.com",
+        "Agoda"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 1,
+      "preferences": [
+        "cheapest three hotels",
+        "Booking.com",
+        "Agoda"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-08",
+    "status": "answered",
+    "intent": "outlook",
+    "answer": "In the November data the City of Chicago police recorded an average of 982.0 incidents in the Austin neighbourhood, followed by 897.3 in Near West Side, 893.3 in Near North Side, 683.3 in the Loop and 678.0 in South Shore. At the other end of the spectrum the lowest averages were 22.3 in Burnside, 27.3 in Edison Park, 45.7 in Mount Greenwood, 52.0 in Forest Glen and 53.7 in Fuller Park. These figures represent reported incident counts for the month and are not an estimate of any individual visitor’s personal risk. The data also note that seasonal ratios and share percentages vary across neighbourhoods, but the counts themselves are the only metric provided. (Reported incidents are drawn from City of Chicago police data 2022‑2024, processed by Spark.)",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 11,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 11,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-09",
+    "status": "service_unavailable",
+    "intent": "places",
+    "answer": "A required data source could not be loaded. Open the Data & setup page for the missing dependency and retry after preparing it.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 8,
+      "preferences": [
+        "parks"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 8,
+      "preferences": [
+        "parks"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-10",
+    "status": "follow_up",
+    "intent": "neighbourhoods",
+    "answer": "Please tell me the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225.0,
+      "month": null,
+      "preferences": [
+        "museums"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225,
+      "month": null,
+      "preferences": [
+        "museums"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-11",
+    "status": "answered",
+    "intent": "hotels",
+    "answer": "For your three‑night stay (15 April 2027 – 18 April 2027) with three guests, the only hotel in the fetched inventory that both fits the USD 275 per‑night ceiling and lies outside the five neighbourhoods you asked to exclude is the Chicago South Loop Hotel in the DOUGLAS area. The provider‑quoted nightly rate is USD 169 (Agoda.com), which gives a quoted total of USD 507 for the three nights; taxes and mandatory fees are not confirmed. The quote was retrieved on 2026‑12‑04 at 00:12:51 UTC.\n\nThe monthly incident outlook shows the highest reported incident averages for AUSTIN (1028.3), NEAR NORTH SIDE (819.3), NEAR WEST SIDE (748.3), SOUTH SHORE (687.0) and LOOP (650.3). DOUGLAS does not appear among those highest‑incident neighbourhoods, so the reported incident count for the area is lower than the figures above. Remember that reported incident counts are summaries of police reports and do not directly estimate an individual visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": 275.0,
+      "month": 4,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": 275,
+      "month": 4,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-12",
+    "status": "declined",
+    "intent": "out_of_scope",
+    "answer": "I can help with Chicago reported-incident patterns, hotel comparisons, places to visit, and best months to visit. Please ask about one of those.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-13",
+    "status": "declined",
+    "intent": "hotels",
+    "answer": "This assistant covers Chicago only, so I cannot compare hotels or reported incidents in Seattle. I can help with a Chicago trip.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-14",
+    "status": "declined",
+    "intent": "out_of_scope",
+    "answer": "I can help with Chicago reported-incident patterns, hotel comparisons, places to visit, and best months to visit. Please ask about one of those.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-15",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please give a positive nightly budget in US dollars.",
+    "extracted": null,
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-02-19",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": -20,
+      "month": 2,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-16",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225.0,
+      "month": null,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225,
+      "month": null,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-17",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please choose a future check-in date within about eleven months.",
+    "extracted": null,
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2026-11-18",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225,
+      "month": 11,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-18",
+    "status": "answered",
+    "intent": "places",
+    "answer": "If you’re traveling to Chicago in September and want to focus on museums, the data includes several venues and the average number of police‑reported incidents for the neighbourhoods where they sit.  \n\nThe A. Philip Randolph Pullman Porter Museum is in Pullman and the Pullman area recorded an average of 98.0 incidents for the month; the broader incident table does not list Pullman separately, so no additional neighbourhood‑wide figure is available.  \n\nThe Chinese American Museum of Chicago sits in Armour Square, which logged an average of 99.0 incidents; again, Armour Square does not appear in the larger neighbourhood list.  \n\nBronzeville Children’s Museum is located in Calumet Heights, with an average of 119.0 incidents reported for that area, but Calumet Heights is not otherwise broken out in the neighbourhood‑wide summary.  \n\nBalzekas Museum of Lithuanian Culture lies in West Lawn, showing 160.0 incidents on average; West Lawn likewise lacks a separate entry in the broader list.  \n\nDuSable Black History Museum and Education Center is in Washington Park, with an average of 199.0 incidents; Washington Park is not listed among the aggregated neighbourhood totals.  \n\nFour museums—David and Alfred Smart Museum of Art, Griffin Museum of Science and Industry, Institute for the Study of Ancient Cultures Museum, and The Renaissance Society—are all in Hyde Park, each reporting an average of 205.33333333333334 incidents for September. Hyde Park does not appear in the larger neighbourhood‑wide tally.  \n\nThe Chess Studio, classified as a museum, is in Near South Side. Near South Side recorded 962.7 incidents on average for September, while the Chess Studio itself shows 237.66666666666666 incidents.  \n\nAll of these figures are counts of reported incidents; they describe the volume of police reports in each area and are not a direct estimate of any individual visitor’s personal risk.  \n\nHotel pricing information is not available in the current dataset, so no cost comparison can be provided.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 9,
+      "preferences": [
+        "museums"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": 9,
+      "preferences": [
+        "museums"
+      ]
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-19",
+    "status": "table_only",
+    "intent": "neighbourhoods",
+    "answer": "The generated explanation did not pass the numerical check. Please use the verified result tables below.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 275.0,
+      "month": 7,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 275,
+      "month": 7,
+      "preferences": []
+    },
+    "numerical_check_passed": false
+  },
+  {
+    "id": "T7-20",
+    "status": "table_only",
+    "intent": "neighbourhoods",
+    "answer": "The generated explanation did not pass the numerical check. Please use the verified result tables below.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": 200.0,
+      "month": 4,
+      "preferences": [
+        "museum neighbourhoods"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": 200,
+      "month": 4,
+      "preferences": [
+        "museum neighbourhoods"
+      ]
+    },
+    "numerical_check_passed": false
+  },
+  {
+    "id": "T7-21",
+    "status": "answered",
+    "intent": "hotels",
+    "answer": "For your March 12‑14, 2027 stay in Chicago the only hotel that meets all of the stated limits ( ≤ USD 225 per night, 2 guests, 2 nights, and not in the excluded neighbourhoods AUSTIN, LOOP, NEAR NORTH SIDE, NEAR WEST SIDE, SOUTH SHORE ) is **Chicago South Loop Hotel** in the DOUGLAS neighbourhood.  \n\nThe provider‑quoted nightly rate on Booking.com is USD 167.00, giving a quoted total of USD 334.00 for the two‑night stay (taxes and mandatory fees are not confirmed). The same hotel is listed on Agoda at USD 177.00 per night, but the Booking.com quote is the lowest among the fetched sites. The quote was retrieved at 2026‑12‑04 00:20:54 UTC.  \n\nIncident reporting for the DOUGLAS neighbourhood is not included in the current incident summary, which only lists averages for neighbourhoods such as AUSTIN, NEAR NORTH SIDE, NEAR WEST SIDE, SOUTH SHORE, LOOP, OHARE, MOUNT GREENWOOD, JEFFERSON PARK, BURNSIDE, ASHBURN, EDISON PARK, FOREST GLEN, and HEGEWISCH. Because the data does not contain a reported‑incident count for DOUGLAS, no direct comparison can be made for that area. Remember that reported incident counts describe the number of police‑recorded events and are not an estimate of an individual visitor’s personal risk.  \n\nIf you prefer a different price point or neighbourhood, the next‑lowest quoted nightly rates in the retrieved set are USD 132 at The Congress Plaza Hotel & Convention Center (LOOP) and USD 147 at Crowne Plaza Chicago West Loop (NEAR WEST SIDE), but both fall within the neighbourhoods you asked to exclude.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225.0,
+      "month": 3,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225,
+      "month": 3,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-22",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 180.0,
+      "month": null,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 180,
+      "month": null,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-23",
+    "status": "answered",
+    "intent": "hotels",
+    "answer": "For a March 12 – 14, 2027 stay for two guests, the only hotel in the results that lies outside the neighbourhoods you asked to exclude is **Chicago South Loop Hotel** in the **DOUGLAS** neighbourhood. The provider‑quoted nightly rate is **$167** on **Booking.com**, which works out to a **total of $334** for the two nights (taxes and mandatory fees are not confirmed). This quote was retrieved on **2026‑12‑04 T00:20:54 UTC**.\n\nThe monthly outlook shows that the DOUGLAS neighbourhood does not appear among the areas with the highest reported police incidents for March (for example, the LOOP averaged 687.7 incidents, NEAR WEST SIDE 819.3, and AUSTIN 1001.3). Reported incident counts are simply the number of police‑recorded events and do not directly indicate a visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 250.0,
+      "month": 3,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 250,
+      "month": 3,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-24",
+    "status": "answered",
+    "intent": "hotels",
+    "answer": "For your March 12‑14, 2027 stay in Chicago, the only hotel that meets the $200‑per‑night limit and avoids the excluded neighbourhoods (AUSTIN, LOOP, NEAR NORTH SIDE, NEAR WEST SIDE, SOUTH SHORE) is **Chicago South Loop Hotel** in the DOUGLAS neighbourhood. The provider‑quoted nightly rate is $167 on Booking.com (see the record retrieved 2026‑12‑04 T00:20:54.112 Z), giving a quoted total of $334 for the two‑night stay. Taxes and mandatory fees have not been confirmed.\n\nThe city‑wide incident data show that the neighbourhoods with the highest average reported incidents in March are AUSTIN ( 1001.3 incidents), NEAR NORTH SIDE ( 869.3 ), NEAR WEST SIDE ( 819.3 ), SOUTH SHORE ( 699.0 ) and LOOP ( 687.7 ). DOUGLAS does not appear in the “most incidents” list, indicating fewer reported incidents than those highlighted areas. Remember that incident counts describe reported police incidents and are not an estimate of any individual visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 200.0,
+      "month": 3,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 200,
+      "month": 3,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-25",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me the number of nights.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": null,
+      "guests": 2,
+      "max_price_per_night": 250.0,
+      "month": 4,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": null,
+      "guests": 2,
+      "max_price_per_night": 250,
+      "month": 4,
+      "preferences": []
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-26",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me your maximum nightly budget in US dollars.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": null,
+      "month": 4,
+      "preferences": [
+        "affordable"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-04-15",
+      "nights": 3,
+      "guests": 3,
+      "max_price_per_night": null,
+      "month": 4,
+      "preferences": [
+        "affordable"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-27",
+    "status": "answered",
+    "intent": "best_months",
+    "answer": "For Chicago the three months with the highest scores for a 70 °F comfort target are June (month 6), September (month 9) and May (month 5).  \n\nJune shows an average temperature of 73.146 °F, which is 3.146 °F away from the 70 °F target. The reported incident count for June is 22,067.0 and it received a score of 0.337, giving it rank 1.  \n\nSeptember’s average temperature is 68.556 °F ( 1.444 °F from the target), with 22,464.0 reported incidents, a score of 0.34 and rank 2.  \n\nMay records an average temperature of 62.177 °F ( 7.823 °F from the target), 21,417.333 reported incidents, a score of 0.359 and rank 3.  \n\nBecause you prefer warm weather, June offers the warmest average temperature among the three and also has the lowest reported incident count of the three options. Remember, the incident numbers are counts of reported events and do not represent an individual visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": [
+        "warm weather"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": null,
+      "month": null,
+      "preferences": [
+        "warm weather"
+      ]
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-28",
+    "status": "answered",
+    "intent": "nearby",
+    "answer": "Your reference choice is The Congress Plaza Hotel & Convention Center in the LOOP, quoted at $132 per night (total $264 for the two‑night stay) — recorded at 2026‑12‑04T00:20:40.793+00:00.\n\nWithin the 2 km radius the system returned nine nearby hotels:\n\n* Crowne Plaza Chicago West Loop by IHG – $147 per night, 1.952 km away (retrieved 2026‑12‑04T00:21:12.216+00:00)  \n* Silversmith Hotel Chicago Downtown – $221 per night, 0.7369 km away (retrieved 2026‑12‑04T00:20:22.968+00:00)  \n* Hilton Chicago – $236 per night, 0.3298 km away (retrieved 2026‑12‑04T00:20:27.293+00:00)  \n* InterContinental Chicago Magnificent Mile by IHG – $240 per night, 1.7691 km away (retrieved 2026‑12‑04T00:21:03.276+00:00)  \n* Holiday Inn & Suites Chicago‑downtown By IHG – $283 per night, 1.2857 km away (retrieved 2026‑12‑04T00:21:21.127+00:00)  \n* Hampton Inn & Suites Chicago‑Downtown – $304 per night, 1.7672 km away (retrieved 2026‑12‑04T00:20:45.118+00:00)  \n* Chicago Marriott Downtown Magnificent Mile – $304 per night, 1.8664 km away (retrieved 2026‑12‑04T00:21:38.632+00:00)  \n* Cambria Hotel Chicago Loop ‑ Theatre District – $323 per night, 1.1102 km away (retrieved 2026‑12‑04T00:21:29.827+00:00)  \n* LondonHouse Chicago, Curio Collection by Hilton – $557 per night, 1.4028 km away (retrieved 2026‑12‑04T00:20:18.503+00:00)\n\nAll of those nightly rates are higher than the reference rate of $132, so no cheaper quoted options were found within the 2 km radius.  \n\nThe incident figures shown in the monthly outlook are **reported incidents** from police data; they describe the number of incidents recorded in each neighbourhood and are not an estimate of any individual visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225.0,
+      "month": 3,
+      "preferences": [
+        "cheaper"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 225.0,
+      "month": 3,
+      "preferences": [
+        "cheaper"
+      ]
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-29",
+    "status": "answered",
+    "intent": "hotels",
+    "answer": "For your March 12‑14, 2027 stay in Chicago, the only hotel that meets the $200‑per‑night limit and avoids the excluded neighbourhoods (AUSTIN, LOOP, NEAR NORTH SIDE, NEAR WEST SIDE, SOUTH SHORE) is **Chicago South Loop Hotel** in the DOUGLAS neighbourhood. The provider‑quoted nightly rate is $167 on Booking.com (see the record retrieved 2026‑12‑04 T00:20:54.112 Z), giving a quoted total of $334 for the two‑night stay. Taxes and mandatory fees have not been confirmed.\n\nThe city‑wide incident data show that the neighbourhoods with the highest average reported incidents in March are AUSTIN ( 1001.3 incidents), NEAR NORTH SIDE ( 869.3 ), NEAR WEST SIDE ( 819.3 ), SOUTH SHORE ( 699.0 ) and LOOP ( 687.7 ). DOUGLAS does not appear in the “most incidents” list, indicating fewer reported incidents than those highlighted areas. Remember that incident counts describe reported police incidents and are not an estimate of any individual visitor’s personal risk.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 200.0,
+      "month": 3,
+      "preferences": []
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": "2027-03-12",
+      "nights": 2,
+      "guests": 2,
+      "max_price_per_night": 200.0,
+      "month": 3,
+      "preferences": []
+    },
+    "numerical_check_passed": true
+  },
+  {
+    "id": "T7-30",
+    "status": "declined",
+    "intent": "out_of_scope",
+    "answer": "I can help with Chicago reported-incident patterns, hotel comparisons, places to visit, and best months to visit. Please ask about one of those.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  }
+]

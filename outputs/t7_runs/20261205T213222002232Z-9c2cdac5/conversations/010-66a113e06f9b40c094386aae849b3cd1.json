@@ -1,0 +1,125 @@
+{
+  "id": "66a113e06f9b40c094386aae849b3cd1",
+  "started_at": "2026-12-05T21:32:38.047701+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225.0,
+    "month": null,
+    "preferences": [
+      "museums"
+    ]
+  },
+  "intent": "neighbourhoods",
+  "awaiting": true,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Which Chicago neighbourhood is best to stay in for museums, under $225 a night?",
+      "created_at": "2026-12-05T21:32:38.047719+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Please tell me the month you want to compare.",
+      "created_at": "2026-12-05T21:32:38.048707+00:00",
+      "status": "follow_up",
+      "intent": "neighbourhoods",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225.0,
+        "month": null,
+        "preferences": [
+          "museums"
+        ]
+      },
+      "facts": null,
+      "llm_metadata": {
+        "retrieved_at": "2026-12-04T00:11:58.397+00:00",
+        "from_cache": true,
+        "age_seconds": 163239.651603,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "710bce49e5d9e9bf35d3f53b0d0511cc4983eb32805fece0a6565d99f06b5402",
+        "call_id": "c3e3baedfc334b6f9799aff8e51b9af9",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-8e5d3c17-235f-4094-8056-1b202c68291f",
+        "request_digest": "1fc513589ee9f9342e9f1b8ebc7c89720915841aaa2fd1d08420dd2e6a156a20",
+        "response_sha256": "862b907e4110266c8e87e3e406817db6fb86ce9f34ebfbb0638264f33cbaf965",
+        "usage": {
+          "completion_time": 0.617930648,
+          "completion_tokens": 296,
+          "completion_tokens_details": {
+            "reasoning_tokens": 231
+          },
+          "prompt_time": 0.023318631,
+          "prompt_tokens": 532,
+          "queue_time": 0.085757427,
+          "total_time": 0.641249279,
+          "total_tokens": 828
+        }
+      },
+      "summary_attempts": 0,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225,
+        "month": null,
+        "preferences": [
+          "museums"
+        ]
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:11:58.397+00:00",
+        "from_cache": true,
+        "age_seconds": 163239.651603,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "710bce49e5d9e9bf35d3f53b0d0511cc4983eb32805fece0a6565d99f06b5402",
+        "call_id": "c3e3baedfc334b6f9799aff8e51b9af9",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-8e5d3c17-235f-4094-8056-1b202c68291f",
+        "request_digest": "1fc513589ee9f9342e9f1b8ebc7c89720915841aaa2fd1d08420dd2e6a156a20",
+        "response_sha256": "862b907e4110266c8e87e3e406817db6fb86ce9f34ebfbb0638264f33cbaf965",
+        "usage": {
+          "completion_time": 0.617930648,
+          "completion_tokens": 296,
+          "completion_tokens_details": {
+            "reasoning_tokens": 231
+          },
+          "prompt_time": 0.023318631,
+          "prompt_tokens": 532,
+          "queue_time": 0.085757427,
+          "total_time": 0.641249279,
+          "total_tokens": 828
+        }
+      },
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.001,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-10",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

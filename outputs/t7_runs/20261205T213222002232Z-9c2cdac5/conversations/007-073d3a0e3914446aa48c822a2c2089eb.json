@@ -1,0 +1,131 @@
+{
+  "id": "073d3a0e3914446aa48c822a2c2089eb",
+  "started_at": "2026-12-05T21:32:26.283591+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 1,
+    "preferences": [
+      "cheapest three hotels",
+      "Booking.com",
+      "Agoda"
+    ]
+  },
+  "intent": "hotels",
+  "awaiting": true,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Compare Booking.com and Agoda prices for the cheapest three Chicago hotels next month.",
+      "created_at": "2026-12-05T21:32:26.283601+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of nights, the number of adult guests, your maximum nightly budget in US dollars.",
+      "created_at": "2026-12-05T21:32:26.284433+00:00",
+      "status": "follow_up",
+      "intent": "hotels",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 1,
+        "preferences": [
+          "cheapest three hotels",
+          "Booking.com",
+          "Agoda"
+        ]
+      },
+      "facts": null,
+      "llm_metadata": {
+        "retrieved_at": "2026-12-04T00:10:57.925+00:00",
+        "from_cache": true,
+        "age_seconds": 163288.35935,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "bea64ce195a39e5b4f995133219796626c22f6f93058c26ae75bb0307cd5687d",
+        "call_id": "412fe1187fb24a7e99b637b56c563701",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-4e64c63c-9630-467e-9bd8-30aabea8f5ec",
+        "request_digest": "2e3c13f9c508a5d4c09df9ec3bcc15cc1f700b96b65da2aafaaea8baf80d30ee",
+        "response_sha256": "957b1c1923f0079475b0ababdb63a070118ff386a243dc133d77881e1622d8c9",
+        "usage": {
+          "completion_time": 1.503510462,
+          "completion_tokens": 725,
+          "completion_tokens_details": {
+            "reasoning_tokens": 651
+          },
+          "prompt_time": 0.02301501,
+          "prompt_tokens": 530,
+          "queue_time": 0.138377603,
+          "total_time": 1.5265254719999999,
+          "total_tokens": 1255
+        }
+      },
+      "summary_attempts": 0,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 1,
+        "preferences": [
+          "cheapest three hotels",
+          "Booking.com",
+          "Agoda"
+        ]
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:10:57.925+00:00",
+        "from_cache": true,
+        "age_seconds": 163288.35935,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "bea64ce195a39e5b4f995133219796626c22f6f93058c26ae75bb0307cd5687d",
+        "call_id": "412fe1187fb24a7e99b637b56c563701",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-4e64c63c-9630-467e-9bd8-30aabea8f5ec",
+        "request_digest": "2e3c13f9c508a5d4c09df9ec3bcc15cc1f700b96b65da2aafaaea8baf80d30ee",
+        "response_sha256": "957b1c1923f0079475b0ababdb63a070118ff386a243dc133d77881e1622d8c9",
+        "usage": {
+          "completion_time": 1.503510462,
+          "completion_tokens": 725,
+          "completion_tokens_details": {
+            "reasoning_tokens": 651
+          },
+          "prompt_time": 0.02301501,
+          "prompt_tokens": 530,
+          "queue_time": 0.138377603,
+          "total_time": 1.5265254719999999,
+          "total_tokens": 1255
+        }
+      },
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.0008,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-07",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

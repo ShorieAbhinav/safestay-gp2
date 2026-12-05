@@ -1,6 +1,8 @@
 import pandas as pd
 from config import NEIGHBOURHOOD_MONTH
-from llm import chat_json
+from llm import chat_json, parse_json_object, LLMJSONError
+
+EXTRACTED_FROM_TEXT = set()
 
 SYSTEM = (
     "You estimate reported police incident levels for Chicago community areas. "
@@ -34,7 +36,21 @@ def ask(provider, model, names, data_csv=None, **extra):
     user = "Neighbourhoods:\n" + "\n".join(names)
     if data_csv:
         user += "\n\nReal average reported incidents per month, 2022 to 2024:\n" + data_csv
-    answer = chat_json(SYSTEM, user, ["ratings"], provider=provider, model=model, **extra)
+    run_key = (provider, model, data_csv is not None)
+    try:
+        answer = chat_json(SYSTEM, user, ["ratings"], provider=provider, model=model, **extra)
+    except LLMJSONError as exc:
+        raw = exc.raw_response
+        start, end = raw.find("{"), raw.rfind("}")
+        if start < 0 or end <= start:
+            raise
+        try:
+            answer = parse_json_object(raw[start:end + 1])
+        except ValueError:
+            raise exc
+        if "ratings" not in answer:
+            raise exc
+        EXTRACTED_FROM_TEXT.add(run_key)
     return answer, validate(answer, names)
 
 def score(real, rows):

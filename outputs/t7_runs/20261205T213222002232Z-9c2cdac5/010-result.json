@@ -1,0 +1,69 @@
+{
+  "case_id": "T7-10",
+  "request": "Which Chicago neighbourhood is best to stay in for museums, under $225 a night?",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:19:58.799Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225,
+    "month": null,
+    "preferences": [
+      "museums"
+    ]
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225,
+    "month": null,
+    "preferences": [
+      "museums"
+    ]
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225.0,
+    "month": null,
+    "preferences": [
+      "museums"
+    ]
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": true
+  },
+  "exact_json_match": true,
+  "matched_fields": 7,
+  "expected_behavior": "follow_up",
+  "actual_status": "follow_up",
+  "actual_intent": "neighbourhoods",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": true,
+  "numerical_check_passed": null,
+  "summary_attempts": 0,
+  "elapsed_seconds": 0.001,
+  "api_calls": 0,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "66a113e06f9b40c094386aae849b3cd1",
+  "executed_at": "2026-12-05T21:32:38.048707+00:00",
+  "cache_hits": 1,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": null,
+  "summary_receipt_note": "No model receipt for this phase."
+}

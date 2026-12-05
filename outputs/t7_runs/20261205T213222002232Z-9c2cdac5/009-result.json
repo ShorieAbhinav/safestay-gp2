@@ -1,0 +1,69 @@
+{
+  "case_id": "T7-09",
+  "request": "What are the best places to visit in Chicago in August? I prefer parks.",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:18:33.536Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": [
+      "parks"
+    ]
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": [
+      "parks"
+    ]
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": [
+      "parks"
+    ]
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": true
+  },
+  "exact_json_match": true,
+  "matched_fields": 7,
+  "expected_behavior": "answered",
+  "actual_status": "answered",
+  "actual_intent": "places",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": null,
+  "numerical_check_passed": true,
+  "summary_attempts": 1,
+  "elapsed_seconds": 5.791,
+  "api_calls": 2,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "5346ffbac3d146d5a0d209ea00862466",
+  "executed_at": "2026-12-05T21:32:38.031808+00:00",
+  "cache_hits": 2,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": true,
+  "summary_receipt_note": "Matches a timestamped successful provider response in the API cache."
+}

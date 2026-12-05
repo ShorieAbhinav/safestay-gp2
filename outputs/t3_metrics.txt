@@ -1,4 +1,4 @@
-gpt-oss-120b (Groq) | no data: spearman 0.355, top 5 overlap 1/5, median error 95.2%, skipped 0 [], invented 0 []
-gpt-oss-120b (Groq) | with data: spearman 0.956, top 5 overlap 5/5, median error 0.0%, skipped 0 [], invented 0 []
-llama3.2 (Ollama) | no data: spearman 0.141, top 5 overlap 1/5, median error 53.9%, skipped 0 [], invented 0 []
-llama3.2 (Ollama) | with data: spearman 0.883, top 5 overlap 2/5, median error 0.0%, skipped 3 ['AUSTIN', 'LOOP', 'NEAR NORTH SIDE'], invented 0 []
+gpt-oss-120b (Groq) | no data: spearman 0.365, top 5 overlap 1/5, median error 94.6%, skipped 0 [], invented 0 []
+gpt-oss-120b (Groq) | with data: spearman 0.976, top 5 overlap 5/5, median error 0.0%, skipped 0 [], invented 0 []
+llama3.2 (Ollama) | no data: spearman 0.064, top 5 overlap 1/5, median error 52.5%, skipped 0 [], invented 0 [] [JSON had to be cut out of surrounding text]
+llama3.2 (Ollama) | with data: spearman 0.908, top 5 overlap 5/5, median error 0.0%, skipped 0 [], invented 0 [] [JSON had to be cut out of surrounding text]

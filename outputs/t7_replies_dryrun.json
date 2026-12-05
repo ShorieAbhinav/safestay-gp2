@@ -1,0 +1,40 @@
+[
+  {
+    "id": "T7-05",
+    "status": "follow_up",
+    "intent": "hotels",
+    "answer": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of nights, the number of adult guests, the month you want to compare.",
+    "extracted": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225.0,
+      "month": null,
+      "preferences": [
+        "comfortable"
+      ]
+    },
+    "raw_extraction": {
+      "city": "Chicago",
+      "check_in": null,
+      "nights": null,
+      "guests": null,
+      "max_price_per_night": 225,
+      "month": null,
+      "preferences": [
+        "comfortable"
+      ]
+    },
+    "numerical_check_passed": null
+  },
+  {
+    "id": "T7-14",
+    "status": "declined",
+    "intent": "out_of_scope",
+    "answer": "I can help with Chicago reported-incident patterns, hotel comparisons, places to visit, and best months to visit. Please ask about one of those.",
+    "extracted": null,
+    "raw_extraction": null,
+    "numerical_check_passed": null
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "case_id": "T7-19",
+  "request": "Compare Chicago neighbourhoods for July under $275 per night, but do not assume any trip dates.",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:27:54.710Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 275,
+    "month": 7,
+    "preferences": []
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 275,
+    "month": 7,
+    "preferences": []
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 275.0,
+    "month": 7,
+    "preferences": []
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": true
+  },
+  "exact_json_match": true,
+  "matched_fields": 7,
+  "expected_behavior": "answered",
+  "actual_status": "answered",
+  "actual_intent": "neighbourhoods",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": null,
+  "numerical_check_passed": true,
+  "summary_attempts": 1,
+  "elapsed_seconds": 29.2237,
+  "api_calls": 3,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "3196ad64d85744aaad270fd4b185306d",
+  "executed_at": "2026-12-05T21:36:39.803754+00:00",
+  "cache_hits": 2,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": true,
+  "summary_receipt_note": "Matches a timestamped successful provider response in the API cache."
+}

@@ -2,6 +2,12 @@ import json
 from pyspark.sql import functions as F
 from config import RAW_PARQUET, CLEAN_PARQUET, CLEAN_LOG, BOUNDARIES_FILE, CITY_BBOX
 from spark_session import get_spark
+import os
+from pathlib import Path
+import pandas as pd
+
+os.environ["PYTHONPATH"] = str(Path(__file__).parent) + os.pathsep + os.environ.get("PYTHONPATH", "")
+from geo import prepare_boundaries, find_neighbourhood
 
 spark = get_spark()
 df = spark.read.parquet(str(RAW_PARQUET))
@@ -29,7 +35,19 @@ df = step("after dropping rows without coordinates", df.filter(F.col("lat").isNo
 
 b = CITY_BBOX
 inside = F.col("lat").between(b["lat_min"], b["lat_max"]) & F.col("lon").between(b["lon_min"], b["lon_max"])
-df = step("after dropping rows outside Chicago", df.filter(inside))
+df = step("after dropping rows outside the bounding box", df.filter(inside))
+
+prepared = prepare_boundaries(json.loads(BOUNDARIES_FILE.read_text()))
+shared = spark.sparkContext.broadcast(prepared)
+
+@F.pandas_udf("string")
+def polygon_area(lat: pd.Series, lon: pd.Series) -> pd.Series:
+    features = shared.value
+    return pd.Series([find_neighbourhood(lo, la, features) for la, lo in zip(lat, lon)])
+
+df = df.withColumn("polygon_area", polygon_area("lat", "lon")).filter(F.col("polygon_area").isNotNull()).persist()
+df = step("after dropping rows outside the Chicago polygons", df)
+disagree = df.filter(F.col("polygon_area") != F.upper(F.col("neighbourhood"))).count()
 
 clean = df.select(
     "id", "incident_time",
@@ -39,8 +57,10 @@ clean = df.select(
 CLEAN_LOG.parent.mkdir(parents=True, exist_ok=True)
 clean.write.mode("overwrite").parquet(str(CLEAN_PARQUET))
 
-CLEAN_LOG.write_text(json.dumps(log, indent=2))
 prev = None
 for name, n in log:
     print(f"{name}: {n}" + (f" (removed {prev - n})" if prev is not None else ""))
     prev = n
+print(f"rows whose point falls in a different community area than reported: {disagree}")
+CLEAN_LOG.with_name("t1_polygon_check.json").write_text(json.dumps({"rows_point_in_different_area_than_reported": disagree}, indent=2))
+CLEAN_LOG.write_text(json.dumps(log, indent=2))

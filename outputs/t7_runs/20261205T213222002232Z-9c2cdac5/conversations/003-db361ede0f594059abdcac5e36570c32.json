@@ -1,0 +1,128 @@
+{
+  "id": "db361ede0f594059abdcac5e36570c32",
+  "started_at": "2026-12-05T21:32:24.014119+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": 3,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": null,
+    "preferences": [
+      "near Millennium Park",
+      "cheaper"
+    ]
+  },
+  "intent": "combined",
+  "awaiting": true,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Find me a hotel near Millennium Park for three nights next weekend and show me cheaper ones nearby.",
+      "created_at": "2026-12-05T21:32:24.014198+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of adult guests, your maximum nightly budget in US dollars, the month you want to compare.",
+      "created_at": "2026-12-05T21:32:24.015207+00:00",
+      "status": "follow_up",
+      "intent": "combined",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 3,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "near Millennium Park",
+          "cheaper"
+        ]
+      },
+      "facts": null,
+      "llm_metadata": {
+        "retrieved_at": "2026-12-04T00:10:41.173+00:00",
+        "from_cache": true,
+        "age_seconds": 163302.841964,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "284d61bd4c1f0e43d600434670d9a4eff54cad5b924528913c45281ca9f02a0b",
+        "call_id": "fb1078914e2b49de80e836d5d7594176",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-7f3f4fb4-7b1a-4862-bc0d-b5f020a64bc1",
+        "request_digest": "e9b9e6c0bdd43d064c94f0e0aaa1ed52441a791dc11159cfcb4ba8ea32747e2e",
+        "response_sha256": "8d45189ef50f611239a466f0eec18eed98d82766991e830b7e30c163ab072e3c",
+        "usage": {
+          "completion_time": 0.666549834,
+          "completion_tokens": 325,
+          "completion_tokens_details": {
+            "reasoning_tokens": 256
+          },
+          "prompt_time": 0.070422267,
+          "prompt_tokens": 534,
+          "queue_time": 0.22294567,
+          "total_time": 0.736972101,
+          "total_tokens": 859
+        }
+      },
+      "summary_attempts": 0,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 3,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "near Millennium Park",
+          "cheaper"
+        ]
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:10:41.173+00:00",
+        "from_cache": true,
+        "age_seconds": 163302.841964,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "284d61bd4c1f0e43d600434670d9a4eff54cad5b924528913c45281ca9f02a0b",
+        "call_id": "fb1078914e2b49de80e836d5d7594176",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-7f3f4fb4-7b1a-4862-bc0d-b5f020a64bc1",
+        "request_digest": "e9b9e6c0bdd43d064c94f0e0aaa1ed52441a791dc11159cfcb4ba8ea32747e2e",
+        "response_sha256": "8d45189ef50f611239a466f0eec18eed98d82766991e830b7e30c163ab072e3c",
+        "usage": {
+          "completion_time": 0.666549834,
+          "completion_tokens": 325,
+          "completion_tokens_details": {
+            "reasoning_tokens": 256
+          },
+          "prompt_time": 0.070422267,
+          "prompt_tokens": 534,
+          "queue_time": 0.22294567,
+          "total_time": 0.736972101,
+          "total_tokens": 859
+        }
+      },
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.001,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-03",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

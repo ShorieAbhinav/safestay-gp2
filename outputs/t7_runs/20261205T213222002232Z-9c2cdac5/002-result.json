@@ -1,0 +1,63 @@
+{
+  "case_id": "T7-02",
+  "request": "I am visiting Chicago in August. Which areas had the most reported incidents that month?",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:10:39.204Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": []
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": []
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": []
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": true
+  },
+  "exact_json_match": true,
+  "matched_fields": 7,
+  "expected_behavior": "answered",
+  "actual_status": "answered",
+  "actual_intent": "outlook",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": null,
+  "numerical_check_passed": true,
+  "summary_attempts": 1,
+  "elapsed_seconds": 1.9634,
+  "api_calls": 1,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "b34744b96b0f45a1befebec18297be92",
+  "executed_at": "2026-12-05T21:32:23.985920+00:00",
+  "cache_hits": 1,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": true,
+  "summary_receipt_note": "Matches a timestamped successful provider response in the API cache."
+}

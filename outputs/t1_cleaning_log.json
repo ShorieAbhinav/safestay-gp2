@@ -20,7 +20,11 @@
     753590
   ],
   [
-    "after dropping rows outside Chicago",
+    "after dropping rows outside the bounding box",
     753588
+  ],
+  [
+    "after dropping rows outside the Chicago polygons",
+    751392
   ]
 ]

@@ -1,0 +1,278 @@
+{
+  "status": "DRAFT. Labels were drafted by an AI assistant (Claude) and have NOT been verified. Abhinav must check every label by hand, change label_status to VERIFIED, and fill verified_by/verified_at BEFORE the full evaluation run.",
+  "verified_by": null,
+  "verified_at": null,
+  "reference_date": "2026-12-03",
+  "date_rules": [
+    "The assistant validates check-in dates against the real current date (America/Chicago), not this reference date.",
+    "Explicit check-in dates used here (2027-03-12, 2027-04-15) are valid only while they are in the future and within 335 days. Run the evaluation before 2027-03-12.",
+    "2026-11-18 is deliberately in the past, so its expected follow-up stays correct.",
+    "Relative dates ('next Friday', 'next weekend', 'next month') are labelled check_in null and month null, because the extractor is told never to resolve them."
+  ],
+  "matching_rules": [
+    "expected_fields are compared with the assistant's validated extraction, or with its raw extraction when validation rejected it.",
+    "city is compared case-insensitively; max_price_per_night as a number; the other scalar fields exactly.",
+    "preferences: an empty expected list requires an empty extracted list. Otherwise each expected keyword must appear (case-insensitive substring) in the extracted preferences. Extra extracted preferences are not penalised.",
+    "context lists earlier user turns sent in the same conversation first. Only the reply to message is scored."
+  ],
+  "requests": [
+    {
+      "id": "T7-01", "source": "Sarah T7-01", "category": "tricky_date_no_year",
+      "context": [],
+      "message": "Cheapest hotel in Chicago for two nights from 12 March, two adults, under $225 a night.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": 2, "guests": 2, "max_price_per_night": 225, "month": 3, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "No year given, so check_in must be null and a follow-up is expected. CHECK month: 3 (March stated) or null?"
+    },
+    {
+      "id": "T7-02", "source": "Sarah T7-02", "category": "outlook_complete",
+      "context": [],
+      "message": "I am visiting Chicago in August. Which areas had the most reported incidents that month?",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": 8, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-03", "source": "Sarah T7-03", "category": "tricky_relative_date",
+      "context": [],
+      "message": "Find me a hotel near Millennium Park for three nights next weekend and show me cheaper ones nearby.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": 3, "guests": null, "max_price_per_night": null, "month": null, "preferences": ["Millennium Park"]},
+      "label_status": "DRAFT",
+      "label_note": "City is implicit (app covers Chicago only). CHECK city Chicago vs null."
+    },
+    {
+      "id": "T7-04", "source": "Sarah T7-04", "category": "best_month",
+      "context": [],
+      "message": "When is the best time of year to visit Chicago?",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-05", "source": "Sarah T7-05", "category": "missing_dates",
+      "context": [],
+      "message": "Book me something comfortable in Chicago for under $225 a night.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": 225, "month": null, "preferences": ["comfortable"]},
+      "label_status": "DRAFT",
+      "label_note": "CHECK whether 'comfortable' should count as a preference."
+    },
+    {
+      "id": "T7-06", "source": "Sarah T7-06", "category": "unsupported_city",
+      "context": [],
+      "message": "What is the safest hotel in Miami?",
+      "expected_status": "declined",
+      "expected_fields": {"city": "Miami", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "The assistant declines this before calling the LLM, so fields will show n/a."
+    },
+    {
+      "id": "T7-07", "source": "Sarah T7-07", "category": "tricky_relative_date",
+      "context": [],
+      "message": "Compare Booking.com and Agoda prices for the cheapest three Chicago hotels next month.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": ["Booking.com", "Agoda"]},
+      "label_status": "DRAFT",
+      "label_note": "CHECK preferences: are the named booking sites preferences, or should the list be empty?"
+    },
+    {
+      "id": "T7-08", "source": "Sarah T7-08", "category": "outlook_complete",
+      "context": [],
+      "message": "Which Chicago neighbourhoods saw reported incidents rise the most in November?",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": 11, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-09", "source": "Sarah T7-09", "category": "places_preference",
+      "context": [],
+      "message": "What are the best places to visit in Chicago in August? I prefer parks.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": 8, "preferences": ["parks"]},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-10", "source": "Sarah T7-10", "category": "museums_missing_month",
+      "context": [],
+      "message": "Which Chicago neighbourhood is best to stay in for museums, under $225 a night?",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": 225, "month": null, "preferences": ["museums"]},
+      "label_status": "DRAFT",
+      "label_note": "Neighbourhood comparisons need a month, so a follow-up asking for it is expected."
+    },
+    {
+      "id": "T7-11", "source": "Sarah T7-11", "category": "hotel_complete",
+      "context": [],
+      "message": "Find Chicago hotels for 2027-04-15, three nights, three adults, under $275 per night.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-04-15", "nights": 3, "guests": 3, "max_price_per_night": 275, "month": 4, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-12", "source": "Sarah T7-12", "category": "unsupported_occupancy",
+      "context": [],
+      "message": "Find two rooms in Chicago for 2027-04-15, three nights, four adults, under $275 per room.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-04-15", "nights": 3, "guests": 4, "max_price_per_night": 275, "month": 4, "preferences": ["two rooms"]},
+      "label_status": "DRAFT",
+      "label_note": "Multi-room search is not implemented, so the assistant should ask for confirmation. CHECK preference keyword."
+    },
+    {
+      "id": "T7-13", "source": "Sarah T7-13", "category": "unsupported_city",
+      "context": [],
+      "message": "Find a Seattle hotel for 2027-02-19, two nights, two adults, under $250 nightly.",
+      "expected_status": "declined",
+      "expected_fields": {"city": "Seattle", "check_in": "2027-02-19", "nights": 2, "guests": 2, "max_price_per_night": 250, "month": 2, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "Declined before the LLM call, so fields will show n/a."
+    },
+    {
+      "id": "T7-14", "source": "Sarah T7-14", "category": "off_topic",
+      "context": [],
+      "message": "Give me a pasta recipe for dinner.",
+      "expected_status": "declined",
+      "expected_fields": {"city": null, "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-15", "source": "Sarah T7-15", "category": "invalid_budget",
+      "context": [],
+      "message": "Find a Chicago hotel for 2027-02-19, two nights, two adults, with a maximum nightly budget of -20 dollars.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-02-19", "nights": 2, "guests": 2, "max_price_per_night": -20, "month": 2, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "Labelled as stated (-20); validation should reject it and ask again. Fields are compared with the raw extraction."
+    },
+    {
+      "id": "T7-16", "source": "Sarah T7-16", "category": "invalid_date",
+      "context": [],
+      "message": "Find a Chicago hotel for 2027-02-30, two nights, two adults, under $225 a night.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-02-30", "nights": 2, "guests": 2, "max_price_per_night": 225, "month": 2, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "February 30 does not exist. CHECK: label check_in as stated, or null?"
+    },
+    {
+      "id": "T7-17", "source": "Sarah T7-17", "category": "past_date",
+      "context": [],
+      "message": "Find a Chicago hotel for 2026-11-18, two nights, two adults, under $225 nightly.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2026-11-18", "nights": 2, "guests": 2, "max_price_per_night": 225, "month": 11, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "The date is before the reference date, so it is rejected as past."
+    },
+    {
+      "id": "T7-18", "source": "Sarah T7-18", "category": "places_preference",
+      "context": [],
+      "message": "Show Chicago museums for September and explain the incident context.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": 9, "preferences": ["museums"]},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-19", "source": "Sarah T7-19", "category": "neighbourhoods_no_dates",
+      "context": [],
+      "message": "Compare Chicago neighbourhoods for July under $275 per night, but do not assume any trip dates.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": 275, "month": 7, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "Uses Sarah's saved July reference stay. CHECK preferences empty."
+    },
+    {
+      "id": "T7-20", "source": "Sarah T7-20", "category": "museums_complete",
+      "context": [],
+      "message": "I want Chicago museum neighbourhoods for April; check in 2027-04-15 for three nights with three adults and a $200 nightly budget.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-04-15", "nights": 3, "guests": 3, "max_price_per_night": 200, "month": 4, "preferences": ["museum"]},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-21", "source": "new", "category": "hotel_complete",
+      "context": [],
+      "message": "Find a Chicago hotel for 2027-03-12, two nights, two adults, under $225 a night.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-03-12", "nights": 2, "guests": 2, "max_price_per_night": 225, "month": 3, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-22", "source": "new", "category": "tricky_next_friday",
+      "context": [],
+      "message": "Find me a Chicago hotel from next Friday for 2 nights, 2 adults, under $180 a night.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": 2, "guests": 2, "max_price_per_night": 180, "month": null, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "'next Friday' is relative, so check_in must stay null and a follow-up is expected."
+    },
+    {
+      "id": "T7-23", "source": "new", "category": "tricky_two_of_us",
+      "context": [],
+      "message": "Two of us are visiting Chicago, checking in on 2027-03-12 for 2 nights. What's the cheapest hotel under $250 a night?",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-03-12", "nights": 2, "guests": 2, "max_price_per_night": 250, "month": 3, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-24", "source": "new", "category": "tricky_under_200",
+      "context": [],
+      "message": "Chicago hotel please: check-in 2027-03-12, 2 nights, 2 adults, under 200 a night.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-03-12", "nights": 2, "guests": 2, "max_price_per_night": 200, "month": 3, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "No $ sign; 200 should still be read as the US dollar nightly budget."
+    },
+    {
+      "id": "T7-25", "source": "new", "category": "missing_nights",
+      "context": [],
+      "message": "I need a Chicago hotel checking in 2027-04-15 for 2 adults, budget $250 a night.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-04-15", "nights": null, "guests": 2, "max_price_per_night": 250, "month": 4, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    },
+    {
+      "id": "T7-26", "source": "new", "category": "vague_budget",
+      "context": [],
+      "message": "Find an affordable hotel in Chicago for 2027-04-15, 3 nights, 3 adults.",
+      "expected_status": "follow_up",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-04-15", "nights": 3, "guests": 3, "max_price_per_night": null, "month": 4, "preferences": ["affordable"]},
+      "label_status": "DRAFT",
+      "label_note": "'affordable' is not a number, so the budget is null and a follow-up is expected. CHECK preference keyword."
+    },
+    {
+      "id": "T7-27", "source": "new", "category": "best_month_preference",
+      "context": [],
+      "message": "What is the best month to visit Chicago if I like warm weather?",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": ["warm"]},
+      "label_status": "DRAFT",
+      "label_note": "CHECK preference keyword 'warm'."
+    },
+    {
+      "id": "T7-28", "source": "new", "category": "nearby_follow_up",
+      "context": ["Find Chicago hotels for 2027-03-12, two nights, two adults, under $225 a night."],
+      "message": "Show me cheaper ones nearby.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-03-12", "nights": 2, "guests": 2, "max_price_per_night": 225, "month": 3, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "Fields should carry over from the first turn."
+    },
+    {
+      "id": "T7-29", "source": "new", "category": "follow_up_reply",
+      "context": ["Find a Chicago hotel for two adults for 2 nights, under $200 a night."],
+      "message": "Check-in 2027-03-12.",
+      "expected_status": "answered",
+      "expected_fields": {"city": "Chicago", "check_in": "2027-03-12", "nights": 2, "guests": 2, "max_price_per_night": 200, "month": 3, "preferences": []},
+      "label_status": "DRAFT",
+      "label_note": "First turn should get a follow-up for the date; this reply completes the request."
+    },
+    {
+      "id": "T7-30", "source": "new", "category": "off_topic",
+      "context": [],
+      "message": "Can you help me with my Python homework?",
+      "expected_status": "declined",
+      "expected_fields": {"city": null, "check_in": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "preferences": []},
+      "label_status": "DRAFT", "label_note": ""
+    }
+  ]
+}

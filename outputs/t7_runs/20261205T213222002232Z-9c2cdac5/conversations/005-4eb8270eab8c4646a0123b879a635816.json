@@ -1,0 +1,125 @@
+{
+  "id": "4eb8270eab8c4646a0123b879a635816",
+  "started_at": "2026-12-05T21:32:26.271424+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225.0,
+    "month": null,
+    "preferences": [
+      "comfortable"
+    ]
+  },
+  "intent": "hotels",
+  "awaiting": true,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Book me something comfortable in Chicago for under $225 a night.",
+      "created_at": "2026-12-05T21:32:26.271441+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Please tell me an exact future check-in date including the year (YYYY-MM-DD), the number of nights, the number of adult guests, the month you want to compare.",
+      "created_at": "2026-12-05T21:32:26.272648+00:00",
+      "status": "follow_up",
+      "intent": "hotels",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225.0,
+        "month": null,
+        "preferences": [
+          "comfortable"
+        ]
+      },
+      "facts": null,
+      "llm_metadata": {
+        "retrieved_at": "2026-12-04T00:07:51.612+00:00",
+        "from_cache": true,
+        "age_seconds": 163474.660529,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "3048701cb26247c7eb26d805773f7e95bf8b12c0b0784cd38fb31f169ff1a0f8",
+        "call_id": "ea4d9151460a4e84b60e1a247680693b",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-73127d49-bafe-4b0c-9663-5ab33f461261",
+        "request_digest": "6ff50bbde67068be4f0d33c3c4cefa612764eba22b9822d35f90d6063dbfd9de",
+        "response_sha256": "a0f45578c906f56ea973264f02a27130893cee1a49dd53fdb3086741bdad7b24",
+        "usage": {
+          "completion_time": 0.467627646,
+          "completion_tokens": 225,
+          "completion_tokens_details": {
+            "reasoning_tokens": 162
+          },
+          "prompt_time": 0.02658421,
+          "prompt_tokens": 528,
+          "queue_time": 0.201185247,
+          "total_time": 0.494211856,
+          "total_tokens": 753
+        }
+      },
+      "summary_attempts": 0,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225,
+        "month": null,
+        "preferences": [
+          "comfortable"
+        ]
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:07:51.612+00:00",
+        "from_cache": true,
+        "age_seconds": 163474.660529,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "3048701cb26247c7eb26d805773f7e95bf8b12c0b0784cd38fb31f169ff1a0f8",
+        "call_id": "ea4d9151460a4e84b60e1a247680693b",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-73127d49-bafe-4b0c-9663-5ab33f461261",
+        "request_digest": "6ff50bbde67068be4f0d33c3c4cefa612764eba22b9822d35f90d6063dbfd9de",
+        "response_sha256": "a0f45578c906f56ea973264f02a27130893cee1a49dd53fdb3086741bdad7b24",
+        "usage": {
+          "completion_time": 0.467627646,
+          "completion_tokens": 225,
+          "completion_tokens_details": {
+            "reasoning_tokens": 162
+          },
+          "prompt_time": 0.02658421,
+          "prompt_tokens": 528,
+          "queue_time": 0.201185247,
+          "total_time": 0.494211856,
+          "total_tokens": 753
+        }
+      },
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.0012,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-05",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

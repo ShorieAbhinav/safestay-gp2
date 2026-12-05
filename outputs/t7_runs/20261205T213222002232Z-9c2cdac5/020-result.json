@@ -1,0 +1,69 @@
+{
+  "case_id": "T7-20",
+  "request": "I want Chicago museum neighbourhoods for April; check in 2027-04-15 for three nights with three adults and a $200 nightly budget.",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:28:35.429Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": "2027-04-15",
+    "nights": 3,
+    "guests": 3,
+    "max_price_per_night": 200,
+    "month": 4,
+    "preferences": [
+      "museum"
+    ]
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": "2027-04-15",
+    "nights": 3,
+    "guests": 3,
+    "max_price_per_night": 200,
+    "month": 4,
+    "preferences": [
+      "museum neighbourhoods"
+    ]
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": "2027-04-15",
+    "nights": 3,
+    "guests": 3,
+    "max_price_per_night": 200.0,
+    "month": 4,
+    "preferences": [
+      "museum neighbourhoods"
+    ]
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": false
+  },
+  "exact_json_match": false,
+  "matched_fields": 6,
+  "expected_behavior": "answered",
+  "actual_status": "answered",
+  "actual_intent": "neighbourhoods",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": null,
+  "numerical_check_passed": true,
+  "summary_attempts": 1,
+  "elapsed_seconds": 48.44,
+  "api_calls": 3,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "edd0e4931a58443c87e9316c96131056",
+  "executed_at": "2026-12-05T21:37:28.282904+00:00",
+  "cache_hits": 23,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": true,
+  "summary_receipt_note": "Matches a timestamped successful provider response in the API cache."
+}
