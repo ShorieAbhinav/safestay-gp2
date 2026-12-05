@@ -1,15 +1,15 @@
-# Task 7 evaluation — Sarah
+# Task 7 evaluation — Abhinav
 
 The handout requires at least twenty requests, including Appendix B plus team-written cases. A team member must write the expected seven JSON fields by hand before execution. The existing twenty-request worksheet is AI-proposed; disclose that origin and any earlier development exposure. It currently has no human labels.
 
-1. Open `docs/T7_Label_Worksheet.html` in a browser. Enter your name and personally fill each request's expected fields and behavior. Save every case, then export `Sarah-T7-labels.json`. The page supplies no expected answers or model calls. Its seven inputs format your entries as JSON and record the actual save time. You can instead edit a copy of `docs/FINAL_HANDOFF/task7_proposed_requests_to_label.json` by hand, including the labeler and timezone-aware timestamp for each case.
+1. Open `docs/T7_Label_Worksheet.html` in a browser. Enter your name and personally fill each request's expected fields and behavior. Save every case, then export `Team53-T7-labels.json`. The page supplies no expected answers or model calls. Its seven inputs format your entries as JSON and record the actual save time. You can instead edit a copy of `docs/FINAL_HANDOFF/task7_proposed_requests_to_label.json` by hand, including the labeler and timezone-aware timestamp for each case.
 2. Check labels without executing any requests:
 
-   `python src/t7_evaluate.py --labels /path/to/Sarah-T7-labels.json --validate-only`
+   `python src/t7_evaluate.py --labels /path/to/Team53-T7-labels.json --validate-only`
 
 3. Set your keys in the local ignored `.env`, or pass `--env-file /path/to/.env`. Run the actual application:
 
-   `python src/t7_evaluate.py --labels /path/to/Sarah-T7-labels.json --hotel-limit 20`
+   `python src/t7_evaluate.py --labels /path/to/Team53-T7-labels.json --hotel-limit 20`
 
    A hotel limit of 20 matches the bounded demo inventory; record that limit in the report. Omit it to use the configured full inventory. Sources and the model use live requests or exact-request caches. `--source-cache-only` prohibits fresh source requests but still permits model calls; disclose that condition if used. No other stay's hotel quotes are substituted.
 
