@@ -15,5 +15,7 @@ def grounded_summary(system, user_intro, data_text, allowed=(), tries=LLM_MAX_AT
         ok, missing = numbers_ok(summary, data_text, allowed)
         if ok:
             return summary, attempt
-        user += f"\n\nYour previous answer used numbers not in the data: {missing}. Use only numbers from the data."
+        user += (f"\n\nYour previous answer used numbers not in the data: {missing}. "
+                 "Copy the exact value from VERIFIED DATA or omit the number. "
+                 "Never round, add decimals, or compute totals, averages, or differences.")
     return None, tries

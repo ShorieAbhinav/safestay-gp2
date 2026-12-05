@@ -106,6 +106,35 @@ def test_nearby_continuation_after_completed_search_preserves_request(text):
     assert captured[0][2] is prior_hotels
 
 
+@pytest.mark.parametrize("text", [
+    "Find two rooms in Chicago for 2027-04-15, three nights, four adults, under $275 per room.",
+    "Find 2 rooms in Chicago for 2027-04-15, 3 nights, 4 adults, under $275 per room.",
+    "Two rooms, four adults.",
+])
+def test_multiple_rooms_reaches_occupancy_follow_up_and_can_be_corrected(text):
+    state = assistant.new_conversation(scope="unit_test")
+    fields = request(check_in="2027-04-15", nights=3, guests=4,
+                     max_price_per_night=275, month=4, preferences=["two rooms"])
+    first = assistant.process_message(state, text, extractor=lambda *_: fields,
+        runner=lambda *_a, **_k: pytest.fail("Multiple-room pricing reached runner"), persist=False)
+    assert first["intent"] == "hotels" and first["status"] == "follow_up"
+    assert "single room" in first["content"] and "multiple-room pricing" in first["content"]
+    assert state["awaiting"] and state["details"]["guests"] == 4
+
+    partial = {key: None for key in assistant.config.REQUEST_FIELDS}
+    partial.update(guests=2, preferences=[])
+    captured = []
+    def run(intent, extracted, **kwargs):
+        captured.append((intent, extracted))
+        return {"facts": {}, "tables": {}}
+    second = assistant.process_message(state, "Search one room for two adults instead.",
+        extractor=lambda *_: partial, runner=run,
+        summarizer=lambda _: ("Please compare the hotel quotes.", 1), persist=False)
+    assert second["status"] == "answered" and not state["awaiting"]
+    assert captured == [("hotels", request(check_in="2027-04-15", nights=3, guests=2,
+                                         max_price_per_night=275, month=4))]
+
+
 def test_explicit_nearby_museums_keeps_places_intent():
     assert assistant.classify_intent("What museums are nearby?", previous="hotels") == "places"
 
@@ -217,16 +246,26 @@ def test_offline_propagates_to_extraction_facts_and_summary(monkeypatch):
     assert seen == [("extract", True), ("facts", True), ("summary", True)]
 
 
-def test_grounded_retries_and_only_source_numbers_are_allowed(monkeypatch):
-    replies = iter(["The price is $999.", "The price is $120."])
+@pytest.mark.parametrize("invalid,source,corrected", [
+    ("The price is $999.", '{"price":120}', "The price is $120."),
+    ("The nightly price is $125.", '{"price":124.75}', "The nightly price is $124.75."),
+    ("The total is $249.5.", '{"nightly_price":124.75,"nights":2}', "The nightly price is $124.75."),
+    ("The average is $125.", '{"rates":[100,150]}', "The quotes are $100 and $150."),
+    ("The difference is $50.", '{"rates":[100,150]}', "The quotes are $100 and $150."),
+])
+def test_grounded_retries_and_only_source_numbers_are_allowed(monkeypatch, invalid, source, corrected):
+    replies = iter([invalid, corrected])
     calls = []
     def model(system, user, **kwargs):
         calls.append((user, kwargs))
         return next(replies)
     monkeypatch.setattr(grounded, "chat", model)
-    result = grounded.grounded_summary("Rules", "Question", '{"price":120}', tries=2, offline=True)
-    assert result == ("The price is $120.", 2)
-    assert "999" in calls[1][0] and calls[1][1]["offline"] is True
+    result = grounded.grounded_summary("Rules", "Question", source, tries=2, offline=True)
+    assert result == (corrected, 2)
+    retry_prompt = calls[1][0]
+    assert "Copy the exact value from VERIFIED DATA or omit the number." in retry_prompt
+    assert "Never round, add decimals, or compute totals, averages, or differences." in retry_prompt
+    assert source in retry_prompt and calls[1][1]["offline"] is True
 
 
 def test_grounded_exhaustion_returns_no_summary(monkeypatch):

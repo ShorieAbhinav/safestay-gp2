@@ -45,6 +45,8 @@ ANSWER_SYSTEM = """Write a short traveler-friendly answer using only VERIFIED DA
 Use 'reported incidents'. Never label a neighbourhood or hotel safe, safest, dangerous, or crime-free.
 Incident counts describe reports, not a visitor's personal risk; explain this when comparing areas.
 Every numerical value, including numbers written as words, must occur in VERIFIED DATA.
+Copy every number exactly as written in VERIFIED DATA. Never round numbers or add decimals.
+Never compute totals, averages, or differences. If an exact value is absent, omit the number.
 Do not calculate new figures, invent availability, opening hours, travel times, rates, or bookings.
 Quote names and associate numbers with the correct record. Cheapest means among the fetched usable quotes.
 If rates are unavailable, make that clear; taxes and fees are unconfirmed when stated.
@@ -114,7 +116,7 @@ def classify_intent(text, previous=None, awaiting=False):
         return "out_of_scope"
     if re.search(r"\b(best|good|recommend|ideal)\b.*\b(month|time|season)\b|\bwhen\b.*\bvisit\b", lowered):
         return "best_months"
-    hotel = bool(re.search(r"hotel|hostel|book\b|booking|agoda|nightly|stay in|stay for|accommodat", lowered))
+    hotel = bool(re.search(r"hotel|hostel|book\b|booking|agoda|nightly|stay in|stay for|accommodat|\brooms?\b", lowered))
     places = bool(re.search(r"place|attraction|museum|galler|park|zoo|aquarium|sightsee|things to do", lowered))
     incidents = bool(re.search(r"incident|crime|outlook|seasonal|rise|calmer|safest|safety", lowered))
     areas = bool(re.search(r"neighbou?rhood|areas?\b", lowered))
