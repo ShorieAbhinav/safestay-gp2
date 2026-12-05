@@ -164,9 +164,9 @@ python src/best_months.py
 
 This uses daily Chicago temperatures over 2020–2024 and city monthly incident averages over 2022–2024. The lower-is-better score weights normalized distance from 70°F at 0.6 and normalized incident counts at 0.4. `t6_best_months.csv` records all twelve months and ranks. Review the scoring choice with Abhinav before the final report.
 
-### Task 7: system evaluation (Abhinav; missing from supplied snapshot)
+### Task 7: system evaluation (Sarah)
 
-Merge the actual evaluation runner and at least twenty request labels, written by hand before execution. Record extraction accuracy, numerical-check behavior, appropriate follow-up/decline rates, time and API calls. Output `t7_evaluation.csv` and explain actual failures. The shared cache exposes `get_stats()` to measure network-call deltas. Mocked test results and the acceptance helper are not substitutes for this evaluation.
+Fill the twenty requests in `docs/T7_Label_Worksheet.html` personally and export the human labels before running the evaluation. Then run `python src/t7_evaluate.py --labels /path/to/Sarah-T7-labels.json --validate-only`, followed by the same command without `--validate-only` (with local API credentials available). See `docs/TASK7_EVALUATION.md` for options and evidence requirements. The runner saves a new timestamped run folder with `t7_evaluation.csv`, metrics, a results table, frozen labels, and actual conversations. Complete human labels and a real run are still required; unit tests and the acceptance helper do not complete Task 7.
 
 ### Task 8: attractions and neighbourhoods
 

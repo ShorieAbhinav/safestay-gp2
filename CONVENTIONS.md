@@ -5,8 +5,8 @@ Project: CS4371 Group Project 2. Due Dec 5, 11:59 pm. City: Chicago.
 
 ## Ownership
 
-Abhinav: Tasks 1, 2, 3, 6, 7. Modules: llm.py, numcheck.py, outlook.py, categories.py, t1_*.py.
-Sarah: Tasks 4, 5, 8. Modules: cache.py, geo.py, hotels, attractions, app.py.
+Abhinav: Tasks 1, 2, 3, 6. Modules: llm.py, numcheck.py, outlook.py, categories.py, t1_*.py.
+Sarah: Tasks 4, 5, 7, 8. Modules: cache.py, geo.py, hotels, attractions, app.py.
 
 ## Shared rules
 
