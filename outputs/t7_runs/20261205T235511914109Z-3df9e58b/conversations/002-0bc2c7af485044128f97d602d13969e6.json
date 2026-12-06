@@ -1,0 +1,737 @@
+{
+  "id": "0bc2c7af485044128f97d602d13969e6",
+  "started_at": "2026-12-05T23:55:11.942883+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": 8,
+    "preferences": []
+  },
+  "intent": "outlook",
+  "awaiting": false,
+  "messages": [
+    {
+      "role": "user",
+      "content": "I am visiting Chicago in August. Which areas had the most reported incidents that month?",
+      "created_at": "2026-12-05T23:55:11.942893+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "In August, the City of Chicago police recorded the highest average monthly incident totals in the neighbourhoods of Austin ( 1115.7 ), Near North Side ( 1020.7 ), Near West Side ( 911.7 ), the Loop ( 869.7 ) and South Shore ( 782.7 ). These figures reflect reported incidents, not an estimate of any individual visitor’s personal risk, and they are drawn from the city’s 2022‑2024 data set.\n\nAt the other end of the spectrum, the lowest average monthly incident counts were logged in Edison Park ( 26.3 ), Burnside ( 28.7 ), Forest Glen ( 42.0 ), Mount Greenwood ( 48.7 ) and Hegewisch ( 58.0 ). Again, these numbers are simply reports of what occurred in each area.\n\nIf you are interested in places that saw the biggest seasonal rise in August compared with other months, Bridgeport showed an increase to an average of 163.7 incidents (seasonal ratio 1.23), the Loop rose to 869.7 incidents (ratio 1.21), Grand Boulevard to 366.7 incidents (ratio 1.20), Near South Side to 259.0 incidents (ratio 1.19) and Lake View to 628.0 incidents (ratio 1.19). The “seasonal ratio” indicates how much the August count exceeds the typical monthly average for that neighbourhood.",
+      "created_at": "2026-12-05T23:55:13.963769+00:00",
+      "status": "answered",
+      "intent": "outlook",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 8,
+        "preferences": []
+      },
+      "facts": {
+        "city": "Chicago",
+        "request": {
+          "city": "Chicago",
+          "check_in": null,
+          "nights": null,
+          "guests": null,
+          "max_price_per_night": null,
+          "month": 8,
+          "preferences": []
+        },
+        "sources": {
+          "incidents": "City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet",
+          "temperatures": "Supplied city_temperature.csv, Chicago daily observations, 2020-2024"
+        },
+        "limitations": [
+          "Reported incident counts are not an estimate of a visitor's personal risk.",
+          "Hotel comparisons cover fetched inventory only; taxes and mandatory fees may not be included."
+        ],
+        "monthly_outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 1115.7,
+            "share_pct": 4.9,
+            "seasonal_ratio": 1.08,
+            "persons_avg": 436.0,
+            "property_avg": 503.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 1020.7,
+            "share_pct": 4.5,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 254.7,
+            "property_avg": 695.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 911.7,
+            "share_pct": 4.0,
+            "seasonal_ratio": 1.07,
+            "persons_avg": 253.7,
+            "property_avg": 586.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 782.7,
+            "share_pct": 3.4,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 302.7,
+            "property_avg": 400.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BRIDGEPORT",
+            "month_avg": 163.7,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.23,
+            "persons_avg": 49.7,
+            "property_avg": 101.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "GRAND BOULEVARD",
+            "month_avg": 366.7,
+            "share_pct": 1.6,
+            "seasonal_ratio": 1.2,
+            "persons_avg": 109.7,
+            "property_avg": 212.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "NEAR SOUTH SIDE",
+            "month_avg": 259.0,
+            "share_pct": 1.1,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 73.3,
+            "property_avg": 161.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LAKE VIEW",
+            "month_avg": 628.0,
+            "share_pct": 2.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 136.0,
+            "property_avg": 463.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 26.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.16,
+            "persons_avg": 7.7,
+            "property_avg": 15.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 28.7,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 12.3,
+            "property_avg": 12.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 42.0,
+            "share_pct": 0.2,
+            "seasonal_ratio": 0.91,
+            "persons_avg": 7.7,
+            "property_avg": 31.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 48.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.17,
+            "persons_avg": 11.0,
+            "property_avg": 31.3
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "HEGEWISCH",
+            "month_avg": 58.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 19.0,
+            "property_avg": 31.0
+          }
+        ],
+        "month": 8
+      },
+      "llm_metadata": {
+        "retrieved_at": "2026-12-05T23:55:13.952+00:00",
+        "from_cache": false,
+        "age_seconds": 0.006723,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "6836cb4116f84fa7efc17b4e134eef8d2f82e3ef0767b0ceab653ea69481e6ec",
+        "call_id": "4faa334bb2274a05bf2472a7073c11ae",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-2457b737-6d29-496d-bb0c-db5394ddc80b",
+        "request_digest": "ca83f918d17ee2760ea7f6be621525671c75904de1c86a197ed816e04878d227",
+        "response_sha256": "4666bf5373944e25df5cece7ebdedafcd81d395fa3c25b7b17aa1057582506ad",
+        "usage": {
+          "queue_time": 0.076575927,
+          "prompt_tokens": 1250,
+          "prompt_time": 0.055735511,
+          "completion_tokens": 582,
+          "completion_time": 1.206984595,
+          "total_tokens": 1832,
+          "total_time": 1.262720106,
+          "completion_tokens_details": {
+            "reasoning_tokens": 256
+          }
+        }
+      },
+      "summary_attempts": 1,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 8,
+        "preferences": []
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:10:29.932+00:00",
+        "from_cache": true,
+        "age_seconds": 171882.011465,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "263d80177aab13b3c1907bcc5b09a8f80829bf0ca0bf1a1ea710056e1468e590",
+        "call_id": "c2cdc553b0a549a8a9318e680ceb0dfa",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-63fe6e2b-fb2c-400f-b127-40dd25e6d6ae",
+        "request_digest": "c95b2f8fbee10087e63c5fa0273dd36a13ef447ef6b966879a7466dbe3f68dfa",
+        "response_sha256": "1b56e776e0c639a2832d2936c10d69dfa688db1556ba1c435c13cc26be006a4d",
+        "usage": {
+          "completion_time": 0.459428218,
+          "completion_tokens": 220,
+          "completion_tokens_details": {
+            "reasoning_tokens": 159
+          },
+          "prompt_time": 0.024110591,
+          "prompt_tokens": 532,
+          "queue_time": 0.221864414,
+          "total_time": 0.483538809,
+          "total_tokens": 752
+        }
+      },
+      "summary_metadata": {
+        "retrieved_at": "2026-12-05T23:55:13.952+00:00",
+        "from_cache": false,
+        "age_seconds": 0.006723,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "6836cb4116f84fa7efc17b4e134eef8d2f82e3ef0767b0ceab653ea69481e6ec",
+        "call_id": "4faa334bb2274a05bf2472a7073c11ae",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-2457b737-6d29-496d-bb0c-db5394ddc80b",
+        "request_digest": "ca83f918d17ee2760ea7f6be621525671c75904de1c86a197ed816e04878d227",
+        "response_sha256": "4666bf5373944e25df5cece7ebdedafcd81d395fa3c25b7b17aa1057582506ad",
+        "usage": {
+          "queue_time": 0.076575927,
+          "prompt_tokens": 1250,
+          "prompt_time": 0.055735511,
+          "completion_tokens": 582,
+          "completion_time": 1.206984595,
+          "total_tokens": 1832,
+          "total_time": 1.262720106,
+          "completion_tokens_details": {
+            "reasoning_tokens": 256
+          }
+        }
+      },
+      "numerical_check_passed": true,
+      "grounding_evidence_sha256": "747330a29123cc262f57481fcc0898b4cc36ef3aefa3e31bf41762c4b25a8640",
+      "grounding_evidence": {
+        "city": "Chicago",
+        "request": {
+          "city": "Chicago",
+          "check_in": null,
+          "nights": null,
+          "guests": null,
+          "max_price_per_night": null,
+          "month": 8,
+          "preferences": []
+        },
+        "sources": {
+          "incidents": "City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet",
+          "temperatures": "Supplied city_temperature.csv, Chicago daily observations, 2020-2024"
+        },
+        "limitations": [
+          "Reported incident counts are not an estimate of a visitor's personal risk.",
+          "Hotel comparisons cover fetched inventory only; taxes and mandatory fees may not be included."
+        ],
+        "monthly_outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 1115.7,
+            "share_pct": 4.9,
+            "seasonal_ratio": 1.08,
+            "persons_avg": 436.0,
+            "property_avg": 503.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 1020.7,
+            "share_pct": 4.5,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 254.7,
+            "property_avg": 695.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 911.7,
+            "share_pct": 4.0,
+            "seasonal_ratio": 1.07,
+            "persons_avg": 253.7,
+            "property_avg": 586.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 782.7,
+            "share_pct": 3.4,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 302.7,
+            "property_avg": 400.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BRIDGEPORT",
+            "month_avg": 163.7,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.23,
+            "persons_avg": 49.7,
+            "property_avg": 101.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "GRAND BOULEVARD",
+            "month_avg": 366.7,
+            "share_pct": 1.6,
+            "seasonal_ratio": 1.2,
+            "persons_avg": 109.7,
+            "property_avg": 212.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "NEAR SOUTH SIDE",
+            "month_avg": 259.0,
+            "share_pct": 1.1,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 73.3,
+            "property_avg": 161.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LAKE VIEW",
+            "month_avg": 628.0,
+            "share_pct": 2.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 136.0,
+            "property_avg": 463.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 26.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.16,
+            "persons_avg": 7.7,
+            "property_avg": 15.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 28.7,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 12.3,
+            "property_avg": 12.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 42.0,
+            "share_pct": 0.2,
+            "seasonal_ratio": 0.91,
+            "persons_avg": 7.7,
+            "property_avg": 31.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 48.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.17,
+            "persons_avg": 11.0,
+            "property_avg": 31.3
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "HEGEWISCH",
+            "month_avg": 58.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 19.0,
+            "property_avg": 31.0
+          }
+        ],
+        "month": 8
+      },
+      "tables": {
+        "Monthly outlook": [
+          {
+            "list": "most_incidents",
+            "neighbourhood": "AUSTIN",
+            "month_avg": 1115.7,
+            "share_pct": 4.9,
+            "seasonal_ratio": 1.08,
+            "persons_avg": 436.0,
+            "property_avg": 503.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR NORTH SIDE",
+            "month_avg": 1020.7,
+            "share_pct": 4.5,
+            "seasonal_ratio": 1.12,
+            "persons_avg": 254.7,
+            "property_avg": 695.0
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "NEAR WEST SIDE",
+            "month_avg": 911.7,
+            "share_pct": 4.0,
+            "seasonal_ratio": 1.07,
+            "persons_avg": 253.7,
+            "property_avg": 586.7
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "most_incidents",
+            "neighbourhood": "SOUTH SHORE",
+            "month_avg": 782.7,
+            "share_pct": 3.4,
+            "seasonal_ratio": 1.11,
+            "persons_avg": 302.7,
+            "property_avg": 400.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "BRIDGEPORT",
+            "month_avg": 163.7,
+            "share_pct": 0.7,
+            "seasonal_ratio": 1.23,
+            "persons_avg": 49.7,
+            "property_avg": 101.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LOOP",
+            "month_avg": 869.7,
+            "share_pct": 3.8,
+            "seasonal_ratio": 1.21,
+            "persons_avg": 188.3,
+            "property_avg": 615.3
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "GRAND BOULEVARD",
+            "month_avg": 366.7,
+            "share_pct": 1.6,
+            "seasonal_ratio": 1.2,
+            "persons_avg": 109.7,
+            "property_avg": 212.7
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "NEAR SOUTH SIDE",
+            "month_avg": 259.0,
+            "share_pct": 1.1,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 73.3,
+            "property_avg": 161.0
+          },
+          {
+            "list": "largest_seasonal_increase",
+            "neighbourhood": "LAKE VIEW",
+            "month_avg": 628.0,
+            "share_pct": 2.7,
+            "seasonal_ratio": 1.19,
+            "persons_avg": 136.0,
+            "property_avg": 463.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "EDISON PARK",
+            "month_avg": 26.3,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.16,
+            "persons_avg": 7.7,
+            "property_avg": 15.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "BURNSIDE",
+            "month_avg": 28.7,
+            "share_pct": 0.1,
+            "seasonal_ratio": 1.06,
+            "persons_avg": 12.3,
+            "property_avg": 12.0
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "FOREST GLEN",
+            "month_avg": 42.0,
+            "share_pct": 0.2,
+            "seasonal_ratio": 0.91,
+            "persons_avg": 7.7,
+            "property_avg": 31.7
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "MOUNT GREENWOOD",
+            "month_avg": 48.7,
+            "share_pct": 0.2,
+            "seasonal_ratio": 1.17,
+            "persons_avg": 11.0,
+            "property_avg": 31.3
+          },
+          {
+            "list": "fewest_incidents",
+            "neighbourhood": "HEGEWISCH",
+            "month_avg": 58.0,
+            "share_pct": 0.3,
+            "seasonal_ratio": 0.96,
+            "persons_avg": 19.0,
+            "property_avg": 31.0
+          }
+        ]
+      },
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 2.0213,
+      "api_calls": 1
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-02",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145",
+  "last_tables": {
+    "Monthly outlook": [
+      {
+        "list": "most_incidents",
+        "neighbourhood": "AUSTIN",
+        "month_avg": 1115.7,
+        "share_pct": 4.9,
+        "seasonal_ratio": 1.08,
+        "persons_avg": 436.0,
+        "property_avg": 503.3
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "NEAR NORTH SIDE",
+        "month_avg": 1020.7,
+        "share_pct": 4.5,
+        "seasonal_ratio": 1.12,
+        "persons_avg": 254.7,
+        "property_avg": 695.0
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "NEAR WEST SIDE",
+        "month_avg": 911.7,
+        "share_pct": 4.0,
+        "seasonal_ratio": 1.07,
+        "persons_avg": 253.7,
+        "property_avg": 586.7
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "LOOP",
+        "month_avg": 869.7,
+        "share_pct": 3.8,
+        "seasonal_ratio": 1.21,
+        "persons_avg": 188.3,
+        "property_avg": 615.3
+      },
+      {
+        "list": "most_incidents",
+        "neighbourhood": "SOUTH SHORE",
+        "month_avg": 782.7,
+        "share_pct": 3.4,
+        "seasonal_ratio": 1.11,
+        "persons_avg": 302.7,
+        "property_avg": 400.7
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "BRIDGEPORT",
+        "month_avg": 163.7,
+        "share_pct": 0.7,
+        "seasonal_ratio": 1.23,
+        "persons_avg": 49.7,
+        "property_avg": 101.3
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "LOOP",
+        "month_avg": 869.7,
+        "share_pct": 3.8,
+        "seasonal_ratio": 1.21,
+        "persons_avg": 188.3,
+        "property_avg": 615.3
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "GRAND BOULEVARD",
+        "month_avg": 366.7,
+        "share_pct": 1.6,
+        "seasonal_ratio": 1.2,
+        "persons_avg": 109.7,
+        "property_avg": 212.7
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "NEAR SOUTH SIDE",
+        "month_avg": 259.0,
+        "share_pct": 1.1,
+        "seasonal_ratio": 1.19,
+        "persons_avg": 73.3,
+        "property_avg": 161.0
+      },
+      {
+        "list": "largest_seasonal_increase",
+        "neighbourhood": "LAKE VIEW",
+        "month_avg": 628.0,
+        "share_pct": 2.7,
+        "seasonal_ratio": 1.19,
+        "persons_avg": 136.0,
+        "property_avg": 463.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "EDISON PARK",
+        "month_avg": 26.3,
+        "share_pct": 0.1,
+        "seasonal_ratio": 1.16,
+        "persons_avg": 7.7,
+        "property_avg": 15.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "BURNSIDE",
+        "month_avg": 28.7,
+        "share_pct": 0.1,
+        "seasonal_ratio": 1.06,
+        "persons_avg": 12.3,
+        "property_avg": 12.0
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "FOREST GLEN",
+        "month_avg": 42.0,
+        "share_pct": 0.2,
+        "seasonal_ratio": 0.91,
+        "persons_avg": 7.7,
+        "property_avg": 31.7
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "MOUNT GREENWOOD",
+        "month_avg": 48.7,
+        "share_pct": 0.2,
+        "seasonal_ratio": 1.17,
+        "persons_avg": 11.0,
+        "property_avg": 31.3
+      },
+      {
+        "list": "fewest_incidents",
+        "neighbourhood": "HEGEWISCH",
+        "month_avg": 58.0,
+        "share_pct": 0.3,
+        "seasonal_ratio": 0.96,
+        "persons_avg": 19.0,
+        "property_avg": 31.0
+      }
+    ]
+  }
+}

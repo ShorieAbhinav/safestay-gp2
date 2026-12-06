@@ -22,26 +22,8 @@
   "attraction_count": 948,
   "conversation_evidence": [
     {
-      "id": "00dcadb4ae8e4fdb82809219572f67a4",
-      "file": "cache/conversations/00dcadb4ae8e4fdb82809219572f67a4.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "0aa72f9ab0244378a6378093d8a9f53e",
-      "file": "cache/conversations/0aa72f9ab0244378a6378093d8a9f53e.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "147c912c95e8493a98f3cacbf3ede677",
-      "file": "cache/conversations/147c912c95e8493a98f3cacbf3ede677.json",
+      "id": "25e3d7a5d56145268219bcdf04b5f70f",
+      "file": "cache/conversations/25e3d7a5d56145268219bcdf04b5f70f.json",
       "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": false,
@@ -49,17 +31,8 @@
       "complete": true
     },
     {
-      "id": "288655559775425aa3a853f1569f2706",
-      "file": "cache/conversations/288655559775425aa3a853f1569f2706.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "2c56c1c7991a4d91b24470578593f298",
-      "file": "cache/conversations/2c56c1c7991a4d91b24470578593f298.json",
+      "id": "279996c848fa42fd9148a24ccffedb71",
+      "file": "cache/conversations/279996c848fa42fd9148a24ccffedb71.json",
       "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": false,
@@ -67,26 +40,53 @@
       "complete": true
     },
     {
-      "id": "2e1600eba35543db9faf3b21e4928362",
-      "file": "cache/conversations/2e1600eba35543db9faf3b21e4928362.json",
-      "last_status": "follow_up",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "30268caa8764454b8c2bb64bf25ddd2a",
-      "file": "cache/conversations/30268caa8764454b8c2bb64bf25ddd2a.json",
-      "last_status": "service_unavailable",
+      "id": "43ae763f8def420ab779ab6a6a49b66f",
+      "file": "cache/conversations/43ae763f8def420ab779ab6a6a49b66f.json",
+      "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": false,
       "has_decline": false,
-      "complete": false
+      "complete": true
     },
     {
-      "id": "302d7ebdfd6644ea964ffbfeaedaddb8",
-      "file": "cache/conversations/302d7ebdfd6644ea964ffbfeaedaddb8.json",
+      "id": "5ed477b2859348fd93ae1932be5ae2bd",
+      "file": "cache/conversations/5ed477b2859348fd93ae1932be5ae2bd.json",
+      "last_status": "answered",
+      "has_provider_metadata": true,
+      "has_follow_up": false,
+      "has_decline": false,
+      "complete": true
+    },
+    {
+      "id": "6babfbc5c4e14bdfb7cbf5a8325b9ad9",
+      "file": "cache/conversations/6babfbc5c4e14bdfb7cbf5a8325b9ad9.json",
+      "last_status": "answered",
+      "has_provider_metadata": true,
+      "has_follow_up": false,
+      "has_decline": false,
+      "complete": true
+    },
+    {
+      "id": "892dcd3b61394ccba5700386eb407daa",
+      "file": "cache/conversations/892dcd3b61394ccba5700386eb407daa.json",
+      "last_status": "answered",
+      "has_provider_metadata": true,
+      "has_follow_up": true,
+      "has_decline": false,
+      "complete": true
+    },
+    {
+      "id": "9ab8bf5eb3584f728c7d023db5dd6d1e",
+      "file": "cache/conversations/9ab8bf5eb3584f728c7d023db5dd6d1e.json",
+      "last_status": "answered",
+      "has_provider_metadata": true,
+      "has_follow_up": true,
+      "has_decline": false,
+      "complete": true
+    },
+    {
+      "id": "a1617a49c5514154a2152c9ff5b06f0b",
+      "file": "cache/conversations/a1617a49c5514154a2152c9ff5b06f0b.json",
       "last_status": "declined",
       "has_provider_metadata": false,
       "has_follow_up": false,
@@ -94,35 +94,8 @@
       "complete": true
     },
     {
-      "id": "3812e9677c964a5391c0ed1ba0e0d165",
-      "file": "cache/conversations/3812e9677c964a5391c0ed1ba0e0d165.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "42001e9380234a28800071dc317b0b46",
-      "file": "cache/conversations/42001e9380234a28800071dc317b0b46.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "43b228d829fe402f92a2138cf7891602",
-      "file": "cache/conversations/43b228d829fe402f92a2138cf7891602.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "4c96264adadd44b9a5cb659fbfc46949",
-      "file": "cache/conversations/4c96264adadd44b9a5cb659fbfc46949.json",
+      "id": "aefa33dc2e5844a3904dee046b3efc79",
+      "file": "cache/conversations/aefa33dc2e5844a3904dee046b3efc79.json",
       "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": true,
@@ -130,8 +103,8 @@
       "complete": true
     },
     {
-      "id": "570e7dc1b10b49dba0b57b28921128c8",
-      "file": "cache/conversations/570e7dc1b10b49dba0b57b28921128c8.json",
+      "id": "b31abe3e74904f56ae6e60f137a0f793",
+      "file": "cache/conversations/b31abe3e74904f56ae6e60f137a0f793.json",
       "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": false,
@@ -139,35 +112,8 @@
       "complete": true
     },
     {
-      "id": "587769bed79a45b098c7bbef682556ce",
-      "file": "cache/conversations/587769bed79a45b098c7bbef682556ce.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "697b22b75fbb40c392d7b59d1d1a49fb",
-      "file": "cache/conversations/697b22b75fbb40c392d7b59d1d1a49fb.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "6b617670e96849c48cbf6d70c903963d",
-      "file": "cache/conversations/6b617670e96849c48cbf6d70c903963d.json",
-      "last_status": "follow_up",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "6ba4cb5d1dc04d858f1ef205e4f71b6f",
-      "file": "cache/conversations/6ba4cb5d1dc04d858f1ef205e4f71b6f.json",
+      "id": "eac10410e47344cca7e4301bfd6d5cf7",
+      "file": "cache/conversations/eac10410e47344cca7e4301bfd6d5cf7.json",
       "last_status": "declined",
       "has_provider_metadata": false,
       "has_follow_up": false,
@@ -175,189 +121,27 @@
       "complete": true
     },
     {
-      "id": "786980aaf0304a15b1ed7a6709314a0f",
-      "file": "cache/conversations/786980aaf0304a15b1ed7a6709314a0f.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "798666c40dd0438895ae4be176bc6de0",
-      "file": "cache/conversations/798666c40dd0438895ae4be176bc6de0.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "7b560743a08348f79fe126c4d120ac49",
-      "file": "cache/conversations/7b560743a08348f79fe126c4d120ac49.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "7c107128941b45afa71025dd7bf43574",
-      "file": "cache/conversations/7c107128941b45afa71025dd7bf43574.json",
-      "last_status": "declined",
-      "has_provider_metadata": false,
-      "has_follow_up": false,
-      "has_decline": true,
-      "complete": true
-    },
-    {
-      "id": "9ec8b7d3a8734581a013fb32a49567bc",
-      "file": "cache/conversations/9ec8b7d3a8734581a013fb32a49567bc.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "a3c9dde79391481ea0bab551a6dd8149",
-      "file": "cache/conversations/a3c9dde79391481ea0bab551a6dd8149.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "af674798008f458eb509369fe6d318cc",
-      "file": "cache/conversations/af674798008f458eb509369fe6d318cc.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "b5bb04c7b4db4c9e8e7b3efc0540e9be",
-      "file": "cache/conversations/b5bb04c7b4db4c9e8e7b3efc0540e9be.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "b7258c175c96421993be4f5695482ce4",
-      "file": "cache/conversations/b7258c175c96421993be4f5695482ce4.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": false,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "be9623466e7c4136a3048bece3bcfcc9",
-      "file": "cache/conversations/be9623466e7c4136a3048bece3bcfcc9.json",
+      "id": "f5eaa9163aae4a26ae2962dfc3c7a682",
+      "file": "cache/conversations/f5eaa9163aae4a26ae2962dfc3c7a682.json",
       "last_status": "answered",
       "has_provider_metadata": true,
       "has_follow_up": true,
       "has_decline": false,
       "complete": true
-    },
-    {
-      "id": "cb41c85a322b464788cdc1e961bdd808",
-      "file": "cache/conversations/cb41c85a322b464788cdc1e961bdd808.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "ce6ac0a8a86840a09b2554e8f04c98e4",
-      "file": "cache/conversations/ce6ac0a8a86840a09b2554e8f04c98e4.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
-    },
-    {
-      "id": "d2cef5ccc3734c71bbe64824de920996",
-      "file": "cache/conversations/d2cef5ccc3734c71bbe64824de920996.json",
-      "last_status": "declined",
-      "has_provider_metadata": false,
-      "has_follow_up": false,
-      "has_decline": true,
-      "complete": true
-    },
-    {
-      "id": "d47361075e4445cbb3a41b53490f47b0",
-      "file": "cache/conversations/d47361075e4445cbb3a41b53490f47b0.json",
-      "last_status": "declined",
-      "has_provider_metadata": false,
-      "has_follow_up": false,
-      "has_decline": true,
-      "complete": true
-    },
-    {
-      "id": "d6563ff15c8b48f49d394411244c8553",
-      "file": "cache/conversations/d6563ff15c8b48f49d394411244c8553.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "e1e3b084116b447a9e2bdf51f188776c",
-      "file": "cache/conversations/e1e3b084116b447a9e2bdf51f188776c.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": false,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "e3a4a84eee814d96a4cc8796b11ba672",
-      "file": "cache/conversations/e3a4a84eee814d96a4cc8796b11ba672.json",
-      "last_status": "declined",
-      "has_provider_metadata": false,
-      "has_follow_up": false,
-      "has_decline": true,
-      "complete": true
-    },
-    {
-      "id": "f02a18bba80241fb8b633f07ce6def5d",
-      "file": "cache/conversations/f02a18bba80241fb8b633f07ce6def5d.json",
-      "last_status": "answered",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": true
-    },
-    {
-      "id": "f1485ad86f3942eaae686f77935e1371",
-      "file": "cache/conversations/f1485ad86f3942eaae686f77935e1371.json",
-      "last_status": "service_unavailable",
-      "has_provider_metadata": true,
-      "has_follow_up": true,
-      "has_decline": false,
-      "complete": false
     }
   ],
   "task5_export_present": true,
-  "completed_provider_sessions": 20,
-  "deterministic_decline_sessions": 6,
-  "provider_followup_sessions": 14,
+  "completed_provider_sessions": 10,
+  "deterministic_decline_sessions": 2,
+  "provider_followup_sessions": 4,
   "summary_status": [
     [
       "March",
-      "passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 03 Dec 2026 05:46:39 UTC."
+      "passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 05 Dec 2026 23:53:01 UTC."
     ],
     [
       "July",
-      "passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 03 Dec 2026 05:47:41 UTC."
+      "passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 05 Dec 2026 23:53:32 UTC."
     ]
   ],
   "task8_grounding": {
@@ -369,60 +153,60 @@
       "requested_provider": "groq",
       "requested_model": "openai/gpt-oss-120b",
       "response_model": "openai/gpt-oss-120b",
-      "retrieved_at": "2026-12-03T05:46:39.914+00:00",
+      "retrieved_at": "2026-12-05T23:53:01.848+00:00",
       "from_cache": true,
       "stale": false,
-      "age_seconds": 1602.165526,
+      "age_seconds": 551.374561,
       "attempts": 1,
       "numbers_ok": true,
       "number_check_performed": true,
       "metadata_verified": true,
       "used_fallback_provider": false,
       "reason": "The model receipt and exact response hash were verified, and every numerical value passed the shared check.",
-      "data_text": "{\"month\": 3, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-03-12\", \"check_out\": \"2027-03-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.762253}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.762253}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.750488}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 208.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:24:19.446+00:00\", \"score\": 0.726959}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.697239}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.685475}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.638416}, {\"attraction\": \"Begin Route 66\", \"category\": \"attraction\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}, {\"attraction\": \"Millennium Park\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}, {\"attraction\": \"Pritzker Military Museum & Library\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.621076}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 3, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 869.3333333333334, \"hotels_in_search\": 27, \"hotels_within_budget\": 22, \"median_nightly\": 247.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:34.229+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:37.537+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.67938, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 3, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 687.6666666666666, \"hotels_in_search\": 23, \"hotels_within_budget\": 18, \"median_nightly\": 267.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:19.627+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:00.117+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.669449, \"rank\": 2}, {\"neighbourhood\": \"NEAR SOUTH SIDE\", \"month\": 3, \"attraction_count\": 28, \"matching_attraction_count\": 28, \"month_avg\": 201.66666666666666, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:19.041+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:19.041+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.408933, \"rank\": 3}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 3, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 168.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 217.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:53.407+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:53.407+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.385927, \"rank\": 4}, {\"neighbourhood\": \"NEAR WEST SIDE\", \"month\": 3, \"attraction_count\": 50, \"matching_attraction_count\": 50, \"month_avg\": 819.3333333333334, \"hotels_in_search\": 3, \"hotels_within_budget\": 3, \"median_nightly\": 280.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:23:06.789+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:31.528+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.36896, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:20:47.188+00:00\", \"time_utc_to_seconds\": \"10:20:47\"}, {\"timestamp\": \"2026-12-02T10:21:50.159+00:00\", \"time_utc_to_seconds\": \"10:21:50\"}, {\"timestamp\": \"2026-12-02T10:24:19.446+00:00\", \"time_utc_to_seconds\": \"10:24:19\"}]}",
-      "data_sha256": "8662ae1e466f7a05d36955786bc042cbc4ebeb40e2f89876c86106bdf828383a",
-      "summary_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
-      "summary_text": "The highest\u2011scoring sights for a March visit are the Chicago Riverwalk and the McCormick Bridgehouse\u202f&\u202fChicago River Museum, both in the Loop and each with a score of\u202f0.762253. Nearby the Warwick Allerton\u202f\u2013\u202fChicago was listed as the cheapest hotel at a nightly rate of\u202f117.0\u202fUSD, with pricing retrieved on\u202f2026\u201112\u201102 at\u202f10:21:50\u202fUTC. Also in the Loop, the Chicago Architecture Center earned a score of\u202f0.750488, the American Writers Museum scored\u202f0.726959 and the Pritzker Military Museum\u202f&\u202fLibrary scored\u202f0.621076; the latter three share the same cheapest nearby hotel (Warwick Allerton\u202f\u2013\u202fChicago at\u202f117.0\u202fUSD) except the American Writers Museum, whose cheapest nearby option was Freehand Chicago at\u202f208.0\u202fUSD, both prices recorded on\u202f2026\u201112\u201102. Other well\u2011rated Loop attractions include Begin Route\u202f66, Millennium\u202fPark and the Pritzker Military Museum\u202f&\u202fLibrary, each with a score of\u202f0.621076 and the Congress Plaza Hotel\u202f&\u202fConvention Center listed as the cheapest nearby option at\u202f132.0\u202fUSD per night, pricing retrieved on\u202f2026\u201112\u201102 at\u202f10:20:47\u202fUTC.\n\nAmong neighbourhoods, Near North Side ranks first with a score of\u202f0.67938, offering 27 hotels in the search and 22 within the\u202f350.0\u202fUSD budget, a median nightly price of\u202f247.5\u202fUSD and a maximum of\u202f350.0\u202fUSD. The Loop follows with a score of\u202f0.669449, 23 hotels in the search, 18 within budget, a median nightly price of\u202f267.0\u202fUSD and the same maximum budget limit. Near South Side, Hyde\u202fPark and Near West Side complete the top five, with scores of\u202f0.408933,\u202f0.385927 and\u202f0.36896 respectively, each meeting the budget cap and providing a handful of hotels for a two\u2011night stay from\u202f2027\u201103\u201112\u202fto\u202f2027\u201103\u201114.",
+      "data_text": "{\"month\": 3, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-03-12\", \"check_out\": \"2027-03-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.760147}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.760147}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.748383}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 208.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:24:19.446+00:00\", \"score\": 0.724853}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.694755}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.68299}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 869.3333333333334, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Warwick Allerton - Chicago\", \"cheapest_nearby_nightly\": 117.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:21:50.159+00:00\", \"score\": 0.635931}, {\"attraction\": \"Begin Route 66\", \"category\": \"attraction\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.618971}, {\"attraction\": \"Millennium Park\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.618971}, {\"attraction\": \"Pritzker Military Museum & Library\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 687.6666666666666, \"hotels_within_1km\": 22, \"cheapest_nearby_hotel\": \"The Congress Plaza Hotel & Convention Center\", \"cheapest_nearby_nightly\": 132.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:20:47.188+00:00\", \"score\": 0.618971}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 3, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 869.3333333333334, \"hotels_in_search\": 27, \"hotels_within_budget\": 22, \"median_nightly\": 247.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:34.229+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:37.537+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.67725, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 3, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 687.6666666666666, \"hotels_in_search\": 23, \"hotels_within_budget\": 18, \"median_nightly\": 267.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:20:19.627+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:00.117+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.667644, \"rank\": 2}, {\"neighbourhood\": \"NEAR SOUTH SIDE\", \"month\": 3, \"attraction_count\": 28, \"matching_attraction_count\": 28, \"month_avg\": 201.66666666666666, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:19.041+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:19.041+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.407997, \"rank\": 3}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 3, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 168.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 217.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:25:53.407+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:25:53.407+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.385051, \"rank\": 4}, {\"neighbourhood\": \"NEAR WEST SIDE\", \"month\": 3, \"attraction_count\": 50, \"matching_attraction_count\": 50, \"month_avg\": 819.3333333333334, \"hotels_in_search\": 3, \"hotels_within_budget\": 3, \"median_nightly\": 280.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-03-12\", \"hotel_check_out\": \"2027-03-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:23:06.789+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:26:31.528+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.366919, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:20:47.188+00:00\", \"time_utc_to_seconds\": \"10:20:47\"}, {\"timestamp\": \"2026-12-02T10:21:50.159+00:00\", \"time_utc_to_seconds\": \"10:21:50\"}, {\"timestamp\": \"2026-12-02T10:24:19.446+00:00\", \"time_utc_to_seconds\": \"10:24:19\"}]}",
+      "data_sha256": "1b7874a3afa433e2105da142eca37cc547ed5d92439fadface2cd8e3dbca81e0",
+      "summary_sha256": "6efb296cc4b3d4a89515780258e4afdf75b9205e4c9d761f028f465772dab542",
+      "summary_text": "In the Loop, the Chicago Riverwalk and the McCormick Bridgehouse\u202f&\u202fChicago River Museum share the highest attraction score of\u202f0.760147. Both sit in a neighbourhood where 34 hotels lie within one kilometre, and the cheapest option recorded for the stay from\u202f2027\u201103\u201112\u202fto\u202f2027\u201103\u201114\u202fis the Warwick Allerton\u202f\u2013\u202fChicago at\u202f117.0\u202fUSD per night. The Chicago Architecture Center follows with a score of\u202f0.748383 and 33 nearby hotels, the same cheapest nightly rate of\u202f117.0\u202fUSD. The American Writers Museum scores\u202f0.724853; its nearest affordable hotel is Freehand Chicago at\u202f208.0\u202fUSD per night. Also in the Loop, the Begin Route\u202f66 attraction, Millennium\u202fPark and the Pritzker Military Museum\u202f&\u202fLibrary each have a score of\u202f0.618971, are surrounded by 22 hotels within one kilometre, and the least\u2011cost nearby stay is The Congress Plaza Hotel\u202f&\u202fConvention Center at\u202f132.0\u202fUSD per night.\n\nAmong the neighbourhoods, Near North Side ranks first for March, offering 62 attractions, a month\u2011average incident count of\u202f869.3333333333334, 27 hotels in the search of which 22 fall within the\u202f350.0\u202fUSD budget, a median nightly price of\u202f247.5\u202fUSD and a maximum nightly price of\u202f350.0\u202fUSD, and it is marked eligible for stay. The Loop is second, with 60 attractions, a month\u2011average of\u202f687.6666666666666, 23 hotels in the search, 18 within budget, a median nightly price of\u202f267.0\u202fUSD and the same maximum of\u202f350.0\u202fUSD, also eligible for stay. Near South Side comes third, featuring 28 attractions, a month\u2011average of\u202f201.66666666666666, a single hotel that meets the budget, a median nightly price of\u202f275.0\u202fUSD and a maximum of\u202f350.0\u202fUSD, and it is eligible for stay. Hyde\u202fPark ranks fourth, with 22 attractions, a month\u2011average of\u202f168.0, one budget\u2011compatible hotel, a median nightly price of\u202f217.0\u202fUSD and a maximum of\u202f350.0\u202fUSD, eligible for stay. Near West Side is fifth, presenting 50 attractions, a month\u2011average of\u202f819.3333333333334, three hotels within the search and budget, a median nightly price of\u202f280.0\u202fUSD, a maximum of\u202f350.0\u202fUSD, and it is also eligible for stay.",
       "model_metadata": {
-        "retrieved_at": "2026-12-03T05:46:39.914+00:00",
+        "retrieved_at": "2026-12-05T23:53:01.848+00:00",
         "from_cache": true,
-        "age_seconds": 1602.165526,
+        "age_seconds": 551.374561,
         "stale": false,
-        "warning": null,
+        "warning": "Offline mode: using a saved response.",
         "provider": "groq",
         "model": "openai/gpt-oss-120b",
-        "request_sha256": "93aefc674d26a6bf64de7f21c96db3869ef69d21386427816a581d9f66e5bd54",
-        "call_id": "36687c3a60974afead8fe52866c68d1f",
+        "request_sha256": "f24fa00c5a8441ad8f5439307cd58ce3ece60267282805dbeec09026de1ff218",
+        "call_id": "7f05c414edce42ebb7ae87815b742093",
         "status": "succeeded",
         "response_model": "openai/gpt-oss-120b",
-        "response_id": "chatcmpl-983dff9d-4ae9-41d9-bd1b-05e4ff85a7f5",
-        "request_digest": "78c8905c16e92a2ad13d315ee121cfd94d73fb58c88f4e02cb00236dc51fcbf6",
-        "response_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
+        "response_id": "chatcmpl-397d7a99-e039-4e2f-b778-8d77fbc491eb",
+        "request_digest": "b15f16f8a6e225300568b6ed1ea932997959bd9bb598437fdcc4fa7f461a2714",
+        "response_sha256": "6efb296cc4b3d4a89515780258e4afdf75b9205e4c9d761f028f465772dab542",
         "usage": {
-          "completion_time": 1.7427006999999999,
-          "completion_tokens": 833,
+          "completion_time": 2.838400643,
+          "completion_tokens": 1368,
           "completion_tokens_details": {
-            "reasoning_tokens": 364
+            "reasoning_tokens": 800
           },
-          "prompt_time": 0.152378551,
+          "prompt_time": 0.135512223,
           "prompt_tokens": 3096,
-          "queue_time": 0.221701183,
-          "total_time": 1.8950792509999999,
-          "total_tokens": 3929
+          "queue_time": 0.168990245,
+          "total_time": 2.973912866,
+          "total_tokens": 4464
         }
       },
-      "checked_at": "2026-12-03T06:13:22.077257+00:00",
+      "checked_at": "2026-12-06T00:02:13.221882+00:00",
       "unmatched_numbers": [],
-      "response_id": "chatcmpl-983dff9d-4ae9-41d9-bd1b-05e4ff85a7f5",
-      "warning": null,
-      "response_sha256": "f9989d949731d97a11e6cf34f51692b128c63db651a779004d69d18155bbaa44",
-      "request_sha256": "93aefc674d26a6bf64de7f21c96db3869ef69d21386427816a581d9f66e5bd54",
-      "request_digest": "78c8905c16e92a2ad13d315ee121cfd94d73fb58c88f4e02cb00236dc51fcbf6",
-      "call_id": "36687c3a60974afead8fe52866c68d1f",
-      "summary_file_sha256": "e934514e15cd0c7f39eda8369af2dbba877b6e6fc1a011373f785dfe030b6483",
+      "response_id": "chatcmpl-397d7a99-e039-4e2f-b778-8d77fbc491eb",
+      "warning": "Offline mode: using a saved response.",
+      "response_sha256": "6efb296cc4b3d4a89515780258e4afdf75b9205e4c9d761f028f465772dab542",
+      "request_sha256": "f24fa00c5a8441ad8f5439307cd58ce3ece60267282805dbeec09026de1ff218",
+      "request_digest": "b15f16f8a6e225300568b6ed1ea932997959bd9bb598437fdcc4fa7f461a2714",
+      "call_id": "7f05c414edce42ebb7ae87815b742093",
+      "summary_file_sha256": "2865b5bb5234af7d3b9c000602e86bc015c3335ecb8a3c41c32825780ca7e909",
       "table_sha256": {
-        "t8_attractions_march.csv": "ff13f4a16ec3959be4f5895e4c58b991961a695636611df1f20155623711eb79",
-        "t8_neighbourhoods_march.csv": "e7a6a0464b0d8689fba79395744feaf1fc866f2f5ba343a9b67c4b1ae0dcd558"
+        "t8_attractions_march.csv": "6a104e7b69558bdf8bdd835339b90bcf689f1914f0af23a0df5763e71a6865ab",
+        "t8_neighbourhoods_march.csv": "71afd96eb5e801952a06d3e2729c121f10a979734e5ac637e101c6f634299f1c"
       }
     },
     "July": {
@@ -433,70 +217,77 @@
       "requested_provider": "groq",
       "requested_model": "openai/gpt-oss-120b",
       "response_model": "openai/gpt-oss-120b",
-      "retrieved_at": "2026-12-03T05:47:41.200+00:00",
+      "retrieved_at": "2026-12-05T23:53:32.512+00:00",
       "from_cache": true,
       "stale": false,
-      "age_seconds": 1541.324469,
-      "attempts": 3,
+      "age_seconds": 520.859029,
+      "attempts": 1,
       "numbers_ok": true,
       "number_check_performed": true,
       "metadata_verified": true,
       "used_fallback_provider": false,
       "reason": "The model receipt and exact response hash were verified, and every numerical value passed the shared check.",
-      "data_text": "{\"month\": 7, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-07-12\", \"check_out\": \"2027-07-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.719832}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.719832}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.708067}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.684538}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.664806}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.653042}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.605983}, {\"attraction\": \"Chinese American Museum of Chicago\", \"category\": \"museum\", \"neighbourhood\": \"ARMOUR SQUARE\", \"month_avg\": 119.66666666666667, \"hotels_within_1km\": 3, \"cheapest_nearby_hotel\": \"SpringHill Suites by Marriott Chicago Chinatown\", \"cheapest_nearby_nightly\": 359.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:32:21.693+00:00\", \"score\": 0.605786}, {\"attraction\": \"Brooks Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 26.0, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}, {\"attraction\": \"Edison Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 26.0, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 7, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 1090.0, \"hotels_in_search\": 27, \"hotels_within_budget\": 8, \"median_nightly\": 280.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:35.688+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:34:04.852+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.65158, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 7, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 915.3333333333334, \"hotels_in_search\": 23, \"hotels_within_budget\": 3, \"median_nightly\": 330.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:41.489+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:09.119+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.500134, \"rank\": 2}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 7, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 221.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:20.919+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:20.919+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.401511, \"rank\": 3}, {\"neighbourhood\": \"ROGERS PARK\", \"month\": 7, \"attraction_count\": 24, \"matching_attraction_count\": 24, \"month_avg\": 378.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 235.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:44.762+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:44.762+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.370228, \"rank\": 4}, {\"neighbourhood\": \"WOODLAWN\", \"month\": 7, \"attraction_count\": 14, \"matching_attraction_count\": 14, \"month_avg\": 343.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 349.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:50.600+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:50.600+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.324124, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:31:43.793+00:00\", \"time_utc_to_seconds\": \"10:31:43\"}, {\"timestamp\": \"2026-12-02T10:32:21.693+00:00\", \"time_utc_to_seconds\": \"10:32:21\"}]}",
-      "data_sha256": "0d9f1a19a6b888a5b6907b5a28e0f26b0a88b45730e5442cd3d61f332d0852b1",
-      "summary_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
-      "summary_text": "In July the city\u2019s most\u2011visited sites cluster in the Loop and the Near North Side. Along the Loop\u2019s riverfront the Chicago Riverwalk draws visitors and, according to police\u2011reported incidents, sees an average of\u202f915.3333333333334 incidents for the month. It sits within\u202f34\u202fhotels that are a kilometre away, the cheapest of which is Freehand Chicago at\u202f182.0\u202fUSD per night for the stay from\u202f2027\u201107\u201112\u202fto\u202f2027\u201107\u201114, a price retrieved on\u202f2026\u201112\u201102T10:31:43.793+00:00. The nearby McCormick Bridgehouse & Chicago River Museum shares the same incident average, hotel count and price. A short walk away the Chicago Architecture Center, also in the Loop, has a score of\u202f0.708067,\u202f33\u202fnearby hotels and the same cheapest nightly rate. The American Writers Museum, still in the Loop, records a score of\u202f0.684538 and is within\u202f31\u202fhotels, again with Freehand Chicago as the most affordable option.\n\nFurther north, the Near North Side hosts the Illinois Holocaust Museum Presents Experience360, which reports an average of\u202f1090.0\u202fincidents for July. It is surrounded by\u202f34\u202fhotels, the same Freehand Chicago rate of\u202f182.0\u202fUSD per night. The Richard H. Driehaus Museum, also in this neighbourhood, has a score of\u202f0.653042 and\u202f33\u202fnearby hotels. Ogden Plaza, a park in the Near North Side, carries a score of\u202f0.605983 and\u202f29\u202fnearby hotels. In Armour Square, the Chinese American Museum of Chicago shows a lower incident average of\u202f119.66666666666667, is within\u202f3\u202fhotels and the cheapest nearby option is SpringHill Suites by Marriott Chicago Chinatown at\u202f359.0\u202fUSD per night, a price retrieved on\u202f2026\u201112\u201102T10:32:21.693+00:00. The two parks in Edison Park\u2014Brooks Park and Edison Park\u2014each have a score of\u202f0.6, an incident average of\u202f26.0 and no hotels within a kilometre.\n\nWhen looking at broader neighbourhoods, the Near North Side ranks highest with a month\u2011average of\u202f1090.0\u202fincidents,\u202f27\u202fhotels in the search,\u202f8\u202fwithin the\u202f350.0\u202fUSD budget, a median nightly price of\u202f280.5\u202fUSD and a maximum nightly price of\u202f350.0\u202fUSD. The Loop follows with a month\u2011average of\u202f915.3333333333334\u202fincidents,\u202f23\u202fhotels in the search,\u202f3\u202fwithin budget, a median nightly price of\u202f330.0\u202fUSD and the same maximum of\u202f350.0\u202fUSD. Hyde\u202fPark records a lower incident average of\u202f221.0, a single hotel that fits the budget and a median nightly price of\u202f275.0\u202fUSD. Rogers\u202fPark shows an incident average of\u202f378.0, one budget\u2011friendly hotel and a median nightly price of\u202f235.0\u202fUSD. Woodlawn has an incident average of\u202f343.0, one hotel within budget and a median nightly price of\u202f349.0\u202fUSD. All these figures apply only to the exact dates and retrieval times listed in the data.",
+      "data_text": "{\"month\": 7, \"budget\": 350.0, \"hotel_query\": {\"check_in\": \"2027-07-12\", \"check_out\": \"2027-07-14\", \"guests\": 2, \"currency\": \"USD\"}, \"attractions\": [{\"attraction\": \"Chicago Riverwalk\", \"category\": \"park\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.716783}, {\"attraction\": \"McCormick Bridgehouse & Chicago River Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.716783}, {\"attraction\": \"Chicago Architecture Center\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.705018}, {\"attraction\": \"American Writers Museum\", \"category\": \"museum\", \"neighbourhood\": \"LOOP\", \"month_avg\": 915.3333333333334, \"hotels_within_1km\": 31, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.681488}, {\"attraction\": \"Illinois Holocaust Museum Presents Experience360\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 34, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.661324}, {\"attraction\": \"Richard H. Driehaus Museum\", \"category\": \"museum\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 33, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.64956}, {\"attraction\": \"Chinese American Museum of Chicago\", \"category\": \"museum\", \"neighbourhood\": \"ARMOUR SQUARE\", \"month_avg\": 119.66666666666667, \"hotels_within_1km\": 3, \"cheapest_nearby_hotel\": \"SpringHill Suites by Marriott Chicago Chinatown\", \"cheapest_nearby_nightly\": 359.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:32:21.693+00:00\", \"score\": 0.604707}, {\"attraction\": \"Ogden Plaza\", \"category\": \"park\", \"neighbourhood\": \"NEAR NORTH SIDE\", \"month_avg\": 1090.0, \"hotels_within_1km\": 29, \"cheapest_nearby_hotel\": \"Freehand Chicago\", \"cheapest_nearby_nightly\": 182.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_price_retrieved_at\": \"2026-12-02T10:31:43.793+00:00\", \"score\": 0.602501}, {\"attraction\": \"Brooks Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 23.333333333333332, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}, {\"attraction\": \"Edison Park\", \"category\": \"park\", \"neighbourhood\": \"EDISON PARK\", \"month_avg\": 23.333333333333332, \"hotels_within_1km\": 0, \"cheapest_nearby_hotel\": null, \"cheapest_nearby_nightly\": null, \"hotel_check_in\": null, \"hotel_check_out\": null, \"hotel_price_retrieved_at\": null, \"score\": 0.6}], \"neighbourhoods\": [{\"neighbourhood\": \"NEAR NORTH SIDE\", \"month\": 7, \"attraction_count\": 62, \"matching_attraction_count\": 62, \"month_avg\": 1090.0, \"hotels_in_search\": 27, \"hotels_within_budget\": 8, \"median_nightly\": 280.5, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:35.688+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:34:04.852+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.648596, \"rank\": 1}, {\"neighbourhood\": \"LOOP\", \"month\": 7, \"attraction_count\": 60, \"matching_attraction_count\": 60, \"month_avg\": 915.3333333333334, \"hotels_in_search\": 23, \"hotels_within_budget\": 3, \"median_nightly\": 330.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:27:41.489+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:09.119+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.49752, \"rank\": 2}, {\"neighbourhood\": \"HYDE PARK\", \"month\": 7, \"attraction_count\": 22, \"matching_attraction_count\": 22, \"month_avg\": 221.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 275.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:20.919+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:20.919+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.400372, \"rank\": 3}, {\"neighbourhood\": \"ROGERS PARK\", \"month\": 7, \"attraction_count\": 24, \"matching_attraction_count\": 24, \"month_avg\": 363.6666666666667, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 235.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:44.762+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:44.762+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.372656, \"rank\": 4}, {\"neighbourhood\": \"WOODLAWN\", \"month\": 7, \"attraction_count\": 14, \"matching_attraction_count\": 14, \"month_avg\": 343.0, \"hotels_in_search\": 1, \"hotels_within_budget\": 1, \"median_nightly\": 349.0, \"max_price_per_night\": 350.0, \"hotel_check_in\": \"2027-07-12\", \"hotel_check_out\": \"2027-07-14\", \"hotel_guests\": 2, \"hotel_price_retrieved_at_min\": \"2026-12-02T10:33:50.600+00:00\", \"hotel_price_retrieved_at_max\": \"2026-12-02T10:33:50.600+00:00\", \"currency\": \"USD\", \"incident_source\": \"City of Chicago police reported incidents, 2022-2024; processed with Spark by Abhinav; outputs/neighbourhood_month.parquet\", \"eligible_for_stay\": true, \"score\": 0.322725, \"rank\": 5}], \"recorded_times_utc\": [{\"timestamp\": \"2026-12-02T10:31:43.793+00:00\", \"time_utc_to_seconds\": \"10:31:43\"}, {\"timestamp\": \"2026-12-02T10:32:21.693+00:00\", \"time_utc_to_seconds\": \"10:32:21\"}]}",
+      "data_sha256": "1ed33a3e90a387d7b9798b68e33fbd00ab03b14db9e3371dc72355dc6cba03c9",
+      "summary_sha256": "d29fe430ba7408ca368d3e22b1d3f91077508e6b09b8d7892e6618bc98c0be6e",
+      "summary_text": "For a short stay from\u202f2027\u201107\u201112 to\u202f2027\u201107\u201114 with two guests and a budget of\u202f350.0\u202fUSD, the data highlights several attractions and neighbourhoods that fit the query.  \n\nAlong the river in the LOOP, the Chicago Riverwalk and the McCormick Bridgehouse\u202f&\u202fChicago River Museum both score\u202f0.716783 and sit in an area where the average number of police\u2011reported incidents for July is\u202f915.3333333333334. The nearby Chicago Architecture Center, scoring\u202f0.705018, and the American Writers Museum, scoring\u202f0.681488, share the same neighbourhood and the same cheapest nearby hotel, Freehand Chicago, at a nightly rate of\u202f182.0\u202fUSD.  \n\nFurther north, the Near North Side offers the Illinois Holocaust Museum Presents Experience360 (score\u202f0.661324) and the Richard H.\u202fDriehaus Museum (score\u202f0.64956), each with the same nightly price of\u202f182.0\u202fUSD at Freehand Chicago and the same July incident average of\u202f1090.0. In Armour Square, the Chinese American Museum of Chicago (score\u202f0.604707) is close to SpringHill Suites by Marriott Chicago Chinatown, priced at\u202f359.0\u202fUSD per night.  \n\nParks such as Ogden Plaza (score\u202f0.602501) in the Near North Side and Brooks Park and Edison Park (both score\u202f0.6) in Edison Park are also listed, though the latter have no hotels within one kilometre.  \n\nWhen looking at neighbourhoods, Near North Side ranks first with\u202f62\u202fmatching attractions, a July incident average of\u202f1090.0,\u202f27\u202fhotels in the search,\u202f8\u202fwithin the budget, a median nightly price of\u202f280.5\u202fUSD and a maximum price of\u202f350.0\u202fUSD. The LOOP follows with\u202f60\u202fmatching attractions, a July incident average of\u202f915.3333333333334,\u202f23\u202fhotels in the search,\u202f3\u202fwithin the budget, a median nightly price of\u202f330.0\u202fUSD and the same maximum price of\u202f350.0\u202fUSD. Hyde\u202fPark, Rogers\u202fPark and Woodlawn complete the top five, each with fewer attractions, lower incident averages (\u202f221.0,\u202f363.6666666666667 and\u202f343.0 respectively), a single hotel in the search that fits the budget, and median nightly prices of\u202f275.0,\u202f235.0 and\u202f349.0\u202fUSD respectively.  \n\nAll price information was retrieved on\u202f2026\u201112\u201102, with timestamps at\u202f10:31:43\u202fUTC for the LOOP and Near North Side listings and\u202f10:32:21\u202fUTC for the Armour Square entry. The incident data comes from City of Chicago police reports for\u202f2022\u20112024.",
       "model_metadata": {
-        "retrieved_at": "2026-12-03T05:47:41.200+00:00",
+        "retrieved_at": "2026-12-05T23:53:32.512+00:00",
         "from_cache": true,
-        "age_seconds": 1541.324469,
+        "age_seconds": 520.859029,
         "stale": false,
-        "warning": null,
+        "warning": "Offline mode: using a saved response.",
         "provider": "groq",
         "model": "openai/gpt-oss-120b",
-        "request_sha256": "dcdbed74c126551a548ceee3469f4c93893a794afa8a3dbffa5b96ef2cd3358b",
-        "call_id": "35b2353516b44cfca7ee63e5f0aee873",
+        "request_sha256": "abf49b87dab41137d4eecdb6eac414bd4b198693b7ec538666b34974e3d2cd74",
+        "call_id": "2242e0fb177c4075bb4537e772bfdc5e",
         "status": "succeeded",
         "response_model": "openai/gpt-oss-120b",
-        "response_id": "chatcmpl-8720c60c-3d34-4573-976b-0ceec7054dd5",
-        "request_digest": "9a307db12493373728e758b580fb17a330d77fa24f214469ce8614cb4fe9d8c8",
-        "response_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
+        "response_id": "chatcmpl-d67bf6eb-e478-4d30-9b03-fe3baddaa834",
+        "request_digest": "3ad138f931d1265321b75056a2bb9b7aee825184cbf7a2f5744fe3c950323d7b",
+        "response_sha256": "d29fe430ba7408ca368d3e22b1d3f91077508e6b09b8d7892e6618bc98c0be6e",
         "usage": {
-          "completion_time": 3.282171373,
-          "completion_tokens": 1581,
+          "completion_time": 1.97138328,
+          "completion_tokens": 947,
           "completion_tokens_details": {
-            "reasoning_tokens": 858
+            "reasoning_tokens": 336
           },
-          "prompt_time": 0.14736866,
-          "prompt_tokens": 3000,
-          "queue_time": 0.224397065,
-          "total_time": 3.429540033,
-          "total_tokens": 4581
+          "prompt_time": 0.121580948,
+          "prompt_tokens": 2942,
+          "queue_time": 0.222296937,
+          "total_time": 2.092964228,
+          "total_tokens": 3889
         }
       },
-      "checked_at": "2026-12-03T06:13:22.515513+00:00",
+      "checked_at": "2026-12-06T00:02:13.369343+00:00",
       "unmatched_numbers": [],
-      "response_id": "chatcmpl-8720c60c-3d34-4573-976b-0ceec7054dd5",
-      "warning": null,
-      "response_sha256": "a6e4029f08abb26c4a6fad06d24354cecc516494df7af6be238469058e261506",
-      "request_sha256": "dcdbed74c126551a548ceee3469f4c93893a794afa8a3dbffa5b96ef2cd3358b",
-      "request_digest": "9a307db12493373728e758b580fb17a330d77fa24f214469ce8614cb4fe9d8c8",
-      "call_id": "35b2353516b44cfca7ee63e5f0aee873",
-      "summary_file_sha256": "ce63364aff8f5cec8e9ba73ef84be72c5468c903712108bb4186319e68482d9f",
+      "response_id": "chatcmpl-d67bf6eb-e478-4d30-9b03-fe3baddaa834",
+      "warning": "Offline mode: using a saved response.",
+      "response_sha256": "d29fe430ba7408ca368d3e22b1d3f91077508e6b09b8d7892e6618bc98c0be6e",
+      "request_sha256": "abf49b87dab41137d4eecdb6eac414bd4b198693b7ec538666b34974e3d2cd74",
+      "request_digest": "3ad138f931d1265321b75056a2bb9b7aee825184cbf7a2f5744fe3c950323d7b",
+      "call_id": "2242e0fb177c4075bb4537e772bfdc5e",
+      "summary_file_sha256": "d65e4fd6580b6b9e4f034c7f8ff15a7ba47015a27d2e4b109d5f05fd41d95ce7",
       "table_sha256": {
-        "t8_attractions_july.csv": "0f0242b0d6cf240910c37c83304e1a5ce4632f8b611977498b347555b1a175e9",
-        "t8_neighbourhoods_july.csv": "1a104c2d2cffdec758522e3086c09c440f34ea4d37b0e90a9f0c0dcb47f7402f"
+        "t8_attractions_july.csv": "84f90d6ef7c0dd68454cdb546ebb0ff3da120593f8162ec2da5523db9ee21c71",
+        "t8_neighbourhoods_july.csv": "50e0224d3f16f5cb631a70d18c456e1398d4621bfc1b343558b37ee9fdecb744"
       }
     }
   },
   "sarah_check": {
-    "checked_at": "2026-12-03T06:13:27.248193+00:00",
+    "checked_at": "2026-12-06T00:02:13.709301+00:00",
     "scope": "Sarah's Tasks 4, 5 and 8 implementation/data and actual model evidence. Partner Tasks 3/7 and full team submission are not assessed.",
-    "implementation_checks_passed": true,
+    "implementation_checks_passed": false,
     "live_evidence_checks_passed": true,
-    "automated_checks_passed": true,
-    "blockers": [],
+    "automated_checks_passed": false,
+    "blockers": [
+      {
+        "check": "API response cache",
+        "category": "implementation",
+        "status": "missing",
+        "detail": "532302421 bytes, 454 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+      }
+    ],
     "manual_review": [
       {
         "check": "Sarah complete development-AI transcripts",
@@ -563,8 +354,8 @@
       {
         "check": "API response cache",
         "category": "implementation",
-        "status": "pass",
-        "detail": "13281490 bytes, 350 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+        "status": "missing",
+        "detail": "532302421 bytes, 454 timestamped response records; include cache below size limit, otherwise provide an accessible link"
       },
       {
         "check": "Empty example credentials",
@@ -686,10 +477,10 @@
   },
   "task5_acceptance": {
     "schema_version": 1,
-    "recorded_at": "2026-12-03T06:13:18.091654+00:00",
+    "recorded_at": "2026-12-06T00:02:11.867221+00:00",
     "scope": "Actual application execution; not the hand-labelled Task 7 evaluation.",
     "data_policy": "exact saved source responses",
-    "model_policy": "main model live or exact cached responses",
+    "model_policy": "exact cached model responses only",
     "passed": true,
     "query": {
       "check_in": "2027-03-12",
@@ -705,7 +496,7 @@
         "statuses": [
           "answered"
         ],
-        "conversation_id": "3812e9677c964a5391c0ed1ba0e0d165",
+        "conversation_id": "43ae763f8def420ab779ab6a6a49b66f",
         "assistant_turns": 1,
         "scenario": "monthly_outlook"
       },
@@ -717,7 +508,7 @@
           "answered",
           "answered"
         ],
-        "conversation_id": "288655559775425aa3a853f1569f2706",
+        "conversation_id": "aefa33dc2e5844a3904dee046b3efc79",
         "assistant_turns": 3,
         "scenario": "hotel_follow_up_and_nearby"
       },
@@ -727,7 +518,7 @@
         "statuses": [
           "answered"
         ],
-        "conversation_id": "e1e3b084116b447a9e2bdf51f188776c",
+        "conversation_id": "6babfbc5c4e14bdfb7cbf5a8325b9ad9",
         "assistant_turns": 1,
         "scenario": "best_months"
       },
@@ -737,7 +528,7 @@
         "statuses": [
           "answered"
         ],
-        "conversation_id": "7b560743a08348f79fe126c4d120ac49",
+        "conversation_id": "25e3d7a5d56145268219bcdf04b5f70f",
         "assistant_turns": 1,
         "scenario": "places"
       },
@@ -748,7 +539,7 @@
           "follow_up",
           "answered"
         ],
-        "conversation_id": "be9623466e7c4136a3048bece3bcfcc9",
+        "conversation_id": "f5eaa9163aae4a26ae2962dfc3c7a682",
         "assistant_turns": 2,
         "scenario": "museum_neighbourhood_missing_month"
       },
@@ -758,7 +549,7 @@
         "statuses": [
           "declined"
         ],
-        "conversation_id": "302d7ebdfd6644ea964ffbfeaedaddb8",
+        "conversation_id": "a1617a49c5514154a2152c9ff5b06f0b",
         "assistant_turns": 1,
         "scenario": "unsupported_city"
       }
@@ -766,12 +557,12 @@
     "transcripts_written": true
   },
   "validation_source": "outputs/final_verification_results.json",
-  "built_at": "2026-12-03T06:38:11.967624+00:00",
+  "built_at": "2026-12-06T00:02:14.825113+00:00",
   "source": "docs/SARAH_REPORT_SECTIONS.md",
   "scope": "Sarah's Tasks 4/5/8 contribution; not the final complete group report.",
-  "source_sha256": "bbe60c92197045b2facb7cbdd0d1b96832b050483433155bdef7e2a706d1abc4",
+  "source_sha256": "1cb638a70adefe9c771ff87b6229487a2e26d09d61088e6d9abaa2a88263c606",
   "prepared_only": false,
   "pdf": "report/Sarah-Tasks-4-5-8-Report.pdf",
   "total_pages": 12,
-  "pdf_sha256": "db67b8e7aa47b81911bedce9d489ed6d6fc7241c1d07843cf49d2e99b276f00a"
+  "pdf_sha256": "4c87158eae6ae4c4e8ff04854b5580e751852fe874ddf6148be8aea7ca800c37"
 }

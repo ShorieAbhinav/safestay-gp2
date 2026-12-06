@@ -197,7 +197,8 @@ def check_submission(root: Path | str = config.ROOT, report: Path | str | None =
     add("Development AI transcript PDFs", "pass" if valid_names else "missing", f"{len(valid_names)} nonempty PDFs with Member-Tool-Number filenames")
     add("Development AI disclosure completeness", "review", "Each member must include every unedited AI chat from first to last message, confirm long code blocks are present, and document non-chat tools in the report appendix")
     cache = root / "cache"
-    cache_files = [p for p in cache.rglob("*") if p.is_file()] if cache.is_dir() else []
+    # cache/chicago_raw holds the raw incident pages, which are excluded from the archive (see the raw data check).
+    cache_files = [p for p in cache.rglob("*") if p.is_file() and "chicago_raw" not in p.relative_to(cache).parts] if cache.is_dir() else []
     cache_bytes = sum(p.stat().st_size for p in cache_files)
     api_cache = root / config.CACHE_DIR.relative_to(config.ROOT)
     timestamped_responses = 0

@@ -1,0 +1,119 @@
+{
+  "id": "abf7eeef54b54b95a3f718176bbdea7a",
+  "started_at": "2026-12-05T23:55:11.939110+00:00",
+  "scope": "task7_actual_evaluation",
+  "details": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": 2,
+    "guests": 2,
+    "max_price_per_night": 225.0,
+    "month": 3,
+    "preferences": []
+  },
+  "intent": "hotels",
+  "awaiting": true,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Cheapest hotel in Chicago for two nights from 12 March, two adults, under $225 a night.",
+      "created_at": "2026-12-05T23:55:11.939134+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Please tell me an exact future check-in date including the year (YYYY-MM-DD).",
+      "created_at": "2026-12-05T23:55:11.940764+00:00",
+      "status": "follow_up",
+      "intent": "hotels",
+      "extracted": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 225.0,
+        "month": 3,
+        "preferences": []
+      },
+      "facts": null,
+      "llm_metadata": {
+        "retrieved_at": "2026-12-04T00:10:27.026+00:00",
+        "from_cache": true,
+        "age_seconds": 171884.914584,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "04ef2011a794836a7a500750526e4a41e60325a0194eba8513ef0039c2c7f838",
+        "call_id": "88915fb80b0e44c58ac3c637e7f3cba4",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-03fd0fe1-9afa-4066-b5bf-da1edd71acc9",
+        "request_digest": "606c7c6cac53c755fe0ef6bc87aed94c5c75d64f1d1a76e96f30ae2ff86c623e",
+        "response_sha256": "374f28c66cea74dd777493fadd17844476eaa4bf75b852a7a5a97e92810102e6",
+        "usage": {
+          "completion_time": 0.72689518,
+          "completion_tokens": 348,
+          "completion_tokens_details": {
+            "reasoning_tokens": 284
+          },
+          "prompt_time": 0.029405182,
+          "prompt_tokens": 537,
+          "queue_time": 0.138529203,
+          "total_time": 0.756300362,
+          "total_tokens": 885
+        }
+      },
+      "summary_attempts": 0,
+      "raw_extraction": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 225,
+        "month": 3,
+        "preferences": []
+      },
+      "extraction_raw_response": null,
+      "extraction_metadata": {
+        "retrieved_at": "2026-12-04T00:10:27.026+00:00",
+        "from_cache": true,
+        "age_seconds": 171884.914584,
+        "stale": false,
+        "warning": null,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "request_sha256": "04ef2011a794836a7a500750526e4a41e60325a0194eba8513ef0039c2c7f838",
+        "call_id": "88915fb80b0e44c58ac3c637e7f3cba4",
+        "status": "succeeded",
+        "response_model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-03fd0fe1-9afa-4066-b5bf-da1edd71acc9",
+        "request_digest": "606c7c6cac53c755fe0ef6bc87aed94c5c75d64f1d1a76e96f30ae2ff86c623e",
+        "response_sha256": "374f28c66cea74dd777493fadd17844476eaa4bf75b852a7a5a97e92810102e6",
+        "usage": {
+          "completion_time": 0.72689518,
+          "completion_tokens": 348,
+          "completion_tokens_details": {
+            "reasoning_tokens": 284
+          },
+          "prompt_time": 0.029405182,
+          "prompt_tokens": 537,
+          "queue_time": 0.138529203,
+          "total_time": 0.756300362,
+          "total_tokens": 885
+        }
+      },
+      "summary_metadata": {},
+      "numerical_check_passed": null,
+      "grounding_evidence_sha256": null,
+      "grounding_evidence": null,
+      "tables": {},
+      "model_offline": false,
+      "data_offline": false,
+      "elapsed_seconds": 0.0016,
+      "api_calls": 0
+    }
+  ],
+  "hotel_result": null,
+  "task7_case_id": "T7-01",
+  "task7_labels_sha256": "2db0fe68b5445c055350fd1bc89d44c05b248279475b473319671d43974a6145"
+}

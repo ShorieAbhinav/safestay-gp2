@@ -1,0 +1,63 @@
+{
+  "case_id": "T7-04",
+  "request": "When is the best time of year to visit Chicago?",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:11:39.137Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": null,
+    "preferences": []
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": null,
+    "preferences": []
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": null,
+    "month": null,
+    "preferences": []
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": true
+  },
+  "exact_json_match": true,
+  "matched_fields": 7,
+  "expected_behavior": "answered",
+  "actual_status": "answered",
+  "actual_intent": "best_months",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": null,
+  "numerical_check_passed": true,
+  "summary_attempts": 1,
+  "elapsed_seconds": 0.0505,
+  "api_calls": 0,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "c9ede9724218481097ebe9bbcb049050",
+  "executed_at": "2026-12-05T23:55:14.045142+00:00",
+  "cache_hits": 2,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": true,
+  "summary_receipt_note": "Matches a timestamped successful provider response in the API cache."
+}

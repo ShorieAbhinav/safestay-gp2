@@ -1,0 +1,360 @@
+{
+  "status": "Human labels saved before a new evaluation run; review prior development exposure in the report.",
+  "origin": "AI-proposed worksheet, adapted from assignment starter categories plus additional cases.",
+  "instructions": "A team member must write and timestamp the correct seven-field JSON and expected follow-up/decline behavior by hand before the evaluation run. Some prompts resemble earlier development examples; this worksheet is not evidence of a new evaluation.",
+  "human_labeler": "Abhinav Shorie",
+  "cases": [
+    {
+      "case_id": "T7-01",
+      "request": "Cheapest hotel in Chicago for two nights from 12 March, two adults, under $225 a night.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 225,
+        "month": 3,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:07:13.988Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-02",
+      "request": "I am visiting Chicago in August. Which areas had the most reported incidents that month?",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 8,
+        "preferences": []
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:10:39.204Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-03",
+      "request": "Find me a hotel near Millennium Park for three nights next weekend and show me cheaper ones nearby.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": 3,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": [
+          "Millennium Park"
+        ]
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:30:31.374Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-04",
+      "request": "When is the best time of year to visit Chicago?",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": []
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:11:39.137Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-05",
+      "request": "Book me something comfortable in Chicago for under $225 a night.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225,
+        "month": null,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:31:04.858Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-06",
+      "request": "What is the safest hotel in Miami?",
+      "hand_labelled_request_json": {
+        "city": "Miami",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": []
+      },
+      "expected_behavior": "declined",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:13:02.287Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-07",
+      "request": "Compare Booking.com and Agoda prices for the cheapest three Chicago hotels next month.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:18:45.634Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-08",
+      "request": "Which Chicago neighbourhoods saw reported incidents rise the most in November?",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 11,
+        "preferences": []
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:17:14.369Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-09",
+      "request": "What are the best places to visit in Chicago in August? I prefer parks.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 8,
+        "preferences": [
+          "parks"
+        ]
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:18:33.536Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-10",
+      "request": "Which Chicago neighbourhood is best to stay in for museums, under $225 a night?",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 225,
+        "month": null,
+        "preferences": [
+          "museums"
+        ]
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:19:58.799Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-11",
+      "request": "Find Chicago hotels for 2027-04-15, three nights, three adults, under $275 per night.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2027-04-15",
+        "nights": 3,
+        "guests": 3,
+        "max_price_per_night": 275,
+        "month": 4,
+        "preferences": []
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:20:30.665Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-12",
+      "request": "Find two rooms in Chicago for 2027-04-15, three nights, four adults, under $275 per room.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2027-04-15",
+        "nights": 3,
+        "guests": 4,
+        "max_price_per_night": 275,
+        "month": 4,
+        "preferences": [
+          "two rooms"
+        ]
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:21:31.832Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-13",
+      "request": "Find a Seattle hotel for 2027-02-19, two nights, two adults, under $250 nightly.",
+      "hand_labelled_request_json": {
+        "city": "Seattle",
+        "check_in": "2027-02-19",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 250,
+        "month": 2,
+        "preferences": []
+      },
+      "expected_behavior": "declined",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:22:20.981Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-14",
+      "request": "Give me a pasta recipe for dinner.",
+      "hand_labelled_request_json": {
+        "city": null,
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": null,
+        "preferences": []
+      },
+      "expected_behavior": "declined",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:22:28.798Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-15",
+      "request": "Find a Chicago hotel for 2027-02-19, two nights, two adults, with a maximum nightly budget of -20 dollars.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2027-02-19",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": -20,
+        "month": 2,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:30:48.225Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-16",
+      "request": "Find a Chicago hotel for 2027-02-30, two nights, two adults, under $225 a night.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2027-02-30",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 225,
+        "month": 2,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:23:57.564Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-17",
+      "request": "Find a Chicago hotel for 2026-11-18, two nights, two adults, under $225 nightly.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2026-11-18",
+        "nights": 2,
+        "guests": 2,
+        "max_price_per_night": 225,
+        "month": 11,
+        "preferences": []
+      },
+      "expected_behavior": "follow_up",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:25:17.113Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-18",
+      "request": "Show Chicago museums for September and explain the incident context.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": null,
+        "month": 9,
+        "preferences": [
+          "museums"
+        ]
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:27:07.027Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-19",
+      "request": "Compare Chicago neighbourhoods for July under $275 per night, but do not assume any trip dates.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": null,
+        "nights": null,
+        "guests": null,
+        "max_price_per_night": 275,
+        "month": 7,
+        "preferences": []
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:27:54.710Z",
+      "evaluation_result": null
+    },
+    {
+      "case_id": "T7-20",
+      "request": "I want Chicago museum neighbourhoods for April; check in 2027-04-15 for three nights with three adults and a $200 nightly budget.",
+      "hand_labelled_request_json": {
+        "city": "Chicago",
+        "check_in": "2027-04-15",
+        "nights": 3,
+        "guests": 3,
+        "max_price_per_night": 200,
+        "month": 4,
+        "preferences": [
+          "museum"
+        ]
+      },
+      "expected_behavior": "answered",
+      "human_labeler": "Abhinav Shorie",
+      "labelled_at": "2026-12-05T21:28:35.429Z",
+      "evaluation_result": null
+    }
+  ]
+}

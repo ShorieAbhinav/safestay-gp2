@@ -35,7 +35,7 @@ The checks in `outputs/data_verification.json` describe validation of the suppli
 | Calendar months represented for every area/year | 12 |
 | Duplicate neighbourhood/year/month keys | 0 |
 | Missing values in the supplied aggregate table | 0 |
-| Aggregate reported incidents | 753,588 |
+| Aggregate reported incidents | 751,392 |
 | Chicago daily temperature observations | 1,827 |
 | Temperature years | 2020–2024 |
 | Missing or `-99` Chicago temperatures | 0 |

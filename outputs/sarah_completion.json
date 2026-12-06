@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-03T06:13:27.250848+00:00",
+  "finished_at": "2026-12-06T00:02:15.232282+00:00",
   "scope": "Sarah's Tasks 4, 5 and 8; partner tasks and whole-team submission are not certified.",
   "blocked_reason": null,
   "steps": [
@@ -19,7 +19,7 @@
       "passed": true
     }
   ],
-  "automated_checks_passed": true,
+  "automated_checks_passed": false,
   "manual_review": [
     {
       "check": "Sarah complete development-AI transcripts",

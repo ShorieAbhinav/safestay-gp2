@@ -230,3 +230,6 @@ data/raw/
 !outputs/*.parquet
 spark-warehouse/
 .DS_Store
+
+# Submission archives are built locally
+*.zip

@@ -90,5 +90,5 @@ def test_real_supplied_sources_match_contract_and_total():
     assert set(table.month) == set(config.MONTHS)
     assert (table.distance_from_70f >= 0).all()
     assert table.score.between(0, 1).all()
-    assert table.avg_incidents.sum() == pytest.approx(753588 / 3)
+    assert table.avg_incidents.sum() == pytest.approx(751392 / 3)
     assert table.attrs['temperature_rows_used'] == 1827

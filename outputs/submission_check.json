@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-03T07:18:33.113236+00:00",
+  "checked_at": "2026-12-06T00:26:03.860694+00:00",
   "scope": "File, schema, count, and reproducibility checks; not a guarantee of grading or a substitute for manual disclosure/demo verification.",
-  "automated_checks_passed": false,
-  "blocking_checks": 3,
-  "manual_review_checks": 4,
+  "automated_checks_passed": true,
+  "blocking_checks": 0,
+  "manual_review_checks": 8,
   "checks": [
     {
       "check": "neighbourhood_month.parquet",
@@ -52,8 +52,8 @@
     },
     {
       "check": "t7_evaluation.csv",
-      "status": "missing",
-      "detail": "Required output not present or empty"
+      "status": "pass",
+      "detail": "Present and nonempty"
     },
     {
       "check": "README.md",
@@ -156,6 +156,11 @@
       "detail": "Nearby alternatives recorded for 2 selected hotels"
     },
     {
+      "check": "Task 7 request coverage",
+      "status": "pass",
+      "detail": "20 requests; at least 20 required"
+    },
+    {
       "check": "Task 5 conversation count",
       "status": "pass",
       "detail": "6 conversation headings; at least 5 complete real conversations required"
@@ -163,7 +168,7 @@
     {
       "check": "Task 5 live execution evidence",
       "status": "pass",
-      "detail": "39 completed live_application sessions with model evidence or an actual deterministic decline"
+      "detail": "12 completed live_application sessions with model evidence or an actual deterministic decline"
     },
     {
       "check": "Task 5 required scenarios",
@@ -176,14 +181,19 @@
       "detail": "Verify complete turns and model metadata; JSON labels alone cannot prove authenticity. Unit-test fixtures do not satisfy this requirement"
     },
     {
-      "check": "Report PDF",
-      "status": "missing",
-      "detail": "Expected report: report\\Group53-Chicago-Report.pdf"
+      "check": "Report length / AI appendix",
+      "status": "review",
+      "detail": "18 pages; identify the appendix boundary manually to confirm 10-15 body pages"
+    },
+    {
+      "check": "Report final status",
+      "status": "review",
+      "detail": "Confirm results, retrieval dates, contribution table, responsible use, and full prompts match the actual runs"
     },
     {
       "check": "Development AI transcript PDFs",
-      "status": "missing",
-      "detail": "0 nonempty PDFs with Member-Tool-Number filenames"
+      "status": "pass",
+      "detail": "1 nonempty PDFs with Member-Tool-Number filenames"
     },
     {
       "check": "Development AI disclosure completeness",
@@ -193,7 +203,12 @@
     {
       "check": "API response cache",
       "status": "pass",
-      "detail": "16078554 bytes, 350 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+      "detail": "7186828 bytes, 498 timestamped response records; include cache below size limit, otherwise provide an accessible link"
+    },
+    {
+      "check": "Local secrets exclusion",
+      "status": "review",
+      "detail": "Local .env exists; exclude it from the submission archive. Never print its contents."
     },
     {
       "check": "Empty example credentials",
@@ -202,8 +217,8 @@
     },
     {
       "check": "Raw incident data exclusion",
-      "status": "pass",
-      "detail": "No full raw incident data directories found"
+      "status": "review",
+      "detail": "Exclude full raw incident data from archive"
     },
     {
       "check": "Task 7 hand-label provenance",

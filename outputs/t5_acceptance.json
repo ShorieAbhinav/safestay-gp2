@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-03T07:17:31.939288+00:00",
+  "recorded_at": "2026-12-06T00:02:11.867221+00:00",
   "scope": "Actual application execution; not the hand-labelled Task 7 evaluation.",
   "data_policy": "exact saved source responses",
   "model_policy": "exact cached model responses only",
@@ -10,7 +10,7 @@
     "month_name": "March",
     "nights": 2,
     "guests": 2,
-    "budget": 350
+    "budget": 350.0
   },
   "scenarios": [
     {
@@ -19,7 +19,7 @@
       "statuses": [
         "answered"
       ],
-      "conversation_id": "5b99b2fcb35b464b9286b475a7599e30",
+      "conversation_id": "43ae763f8def420ab779ab6a6a49b66f",
       "assistant_turns": 1,
       "scenario": "monthly_outlook"
     },
@@ -31,7 +31,7 @@
         "answered",
         "answered"
       ],
-      "conversation_id": "6edb2bb74b9b477289a40b9340594486",
+      "conversation_id": "aefa33dc2e5844a3904dee046b3efc79",
       "assistant_turns": 3,
       "scenario": "hotel_follow_up_and_nearby"
     },
@@ -41,7 +41,7 @@
       "statuses": [
         "answered"
       ],
-      "conversation_id": "fa8fb1b43b7047958073fbf97720310e",
+      "conversation_id": "6babfbc5c4e14bdfb7cbf5a8325b9ad9",
       "assistant_turns": 1,
       "scenario": "best_months"
     },
@@ -51,7 +51,7 @@
       "statuses": [
         "answered"
       ],
-      "conversation_id": "4b4a2f8c30b643229ebf7776928f6ae5",
+      "conversation_id": "25e3d7a5d56145268219bcdf04b5f70f",
       "assistant_turns": 1,
       "scenario": "places"
     },
@@ -62,7 +62,7 @@
         "follow_up",
         "answered"
       ],
-      "conversation_id": "d92058eb2d3d411fa6c68978990260b1",
+      "conversation_id": "f5eaa9163aae4a26ae2962dfc3c7a682",
       "assistant_turns": 2,
       "scenario": "museum_neighbourhood_missing_month"
     },
@@ -72,7 +72,7 @@
       "statuses": [
         "declined"
       ],
-      "conversation_id": "4d7fdf95762441e9833e8dc1659ebbba",
+      "conversation_id": "a1617a49c5514154a2152c9ff5b06f0b",
       "assistant_turns": 1,
       "scenario": "unsupported_city"
     }

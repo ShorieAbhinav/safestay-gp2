@@ -2,7 +2,9 @@
 
 CS4371 Fall 2026, Group Project 2. Local Streamlit trip-planning application.
 
-This integration package combines Abhinav's latest supplied Task 1/2/3 code and outputs with Sarah's ChatGPT-assisted Tasks 4/5/8 implementation, shared cache/geography, tests, documentation, and a Task 6 integration helper for Abhinav's review. Read `docs/TEAM_MERGE_NOTES.md` for the merge evidence and `START_HERE.txt` for next steps. The complete team submission still needs Task 7, the final group report and the full development-AI transcripts.
+This integration package combines Abhinav's latest supplied Task 1/2/3 code and outputs with Sarah's ChatGPT-assisted Tasks 4/5/8 implementation, shared cache/geography, tests, documentation, and a Task 6 integration helper for Abhinav's review. Read `docs/TEAM_MERGE_NOTES.md` for the merge evidence and `START_HERE.txt` for next steps. The final group report is `report/Group53-Chicago-Report.pdf` (built by `python scripts/build_group_report.py` from `docs/GROUP_REPORT_ABHINAV.md` and `docs/SARAH_REPORT_SECTIONS.md`). Task 7 results are in `outputs/t7_evaluation.csv` and `outputs/t7_runs/`. Development AI chats are PDFs in `ai_transcripts/`.
+
+API response cache: the submitted `cache/` holds the saved hotel, attraction, boundary and model responses (about 8 MB) so the app and the offline checks replay without keys. The raw incident pages (`cache/chicago_raw`, about 500 MB) are not included; `outputs/neighbourhood_month.parquet` is the processed result and `src/t1_download.py` retrieves the raw pages again. Create the archive with `python scripts/make_submission_zip.py`.
 
 The app uses actual processed incident counts, the supplied temperature file, Xotelo hotel quotes, and OpenStreetMap attractions. It makes no reservations. Prices describe one room for adult guests in USD and carry exact stay dates and retrieval timestamps. Null taxes/fees are unknown, not confirmed zero.
 

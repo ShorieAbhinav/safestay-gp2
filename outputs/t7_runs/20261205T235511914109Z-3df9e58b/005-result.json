@@ -1,0 +1,67 @@
+{
+  "case_id": "T7-05",
+  "request": "Book me something comfortable in Chicago for under $225 a night.",
+  "human_labeler": "Abhinav Shorie",
+  "labelled_at": "2026-12-05T21:31:04.858Z",
+  "expected_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225,
+    "month": null,
+    "preferences": []
+  },
+  "actual_raw_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225,
+    "month": null,
+    "preferences": [
+      "comfortable"
+    ]
+  },
+  "validated_json": {
+    "city": "Chicago",
+    "check_in": null,
+    "nights": null,
+    "guests": null,
+    "max_price_per_night": 225.0,
+    "month": null,
+    "preferences": [
+      "comfortable"
+    ]
+  },
+  "field_matches": {
+    "city": true,
+    "check_in": true,
+    "nights": true,
+    "guests": true,
+    "max_price_per_night": true,
+    "month": true,
+    "preferences": false
+  },
+  "exact_json_match": false,
+  "matched_fields": 6,
+  "expected_behavior": "follow_up",
+  "actual_status": "follow_up",
+  "actual_intent": "hotels",
+  "behavior_correct": true,
+  "follow_up_or_decline_correct": true,
+  "numerical_check_passed": null,
+  "summary_attempts": 0,
+  "elapsed_seconds": 0.0005,
+  "api_calls": 0,
+  "model_offline": false,
+  "data_offline": false,
+  "conversation_id": "e9e7fedc9dc64385b18f472633940d55",
+  "executed_at": "2026-12-05T23:55:14.048648+00:00",
+  "cache_hits": 1,
+  "stale_fallbacks": 0,
+  "extraction_receipt_verified": true,
+  "extraction_receipt_note": "Matches a timestamped successful provider response in the API cache.",
+  "summary_receipt_verified": null,
+  "summary_receipt_note": "No model receipt for this phase."
+}

@@ -5,7 +5,7 @@ SafeStay / Chicago / CS4371 Group Project 2 / Group 53
 This document records Sarah's contribution to Tasks 4, 5 and 8. It supplies the architecture, source provenance, methods, actual API results, application checks and limitations to merge into the team's final report. Abhinav supplies the model-comparison and system-evaluation sections under the agreed task split.
 
 <!-- BEGIN AUTO:BUILD_DATE -->
-Evidence assembled 03 December 2026, 06:38 UTC. Original source receipt times remain listed separately.
+Evidence assembled 06 December 2026, 00:02 UTC. Original source receipt times remain listed separately.
 <!-- END AUTO:BUILD_DATE -->
 
 <!-- BEGIN AUTO:SCOPE_MATRIX -->
@@ -13,12 +13,12 @@ Evidence assembled 03 December 2026, 06:38 UTC. Original source receipt times re
 | Task | Sarah's deliverable | Observed evidence |
 | --- | --- | --- |
 | 4 | Hotel comparison, custom geography and nearby alternatives | 60 retrieved properties, including 56 labelled Hotel; two dated scenarios; nearby CSV for two selected properties. |
-| 5 | Local Streamlit chat/map app, validation and grounded answers | Implementation and AppTest evidence available. 20 completed sessions with provider metadata; live receipts are assessed separately. |
+| 5 | Local Streamlit chat/map app, validation and grounded answers | Implementation and AppTest evidence available. 10 completed sessions with provider metadata; live receipts are assessed separately. |
 | 8 | Attractions, neighbourhood rankings and checked summaries | 948 named attractions; March, July output sets. Each summary's actual status is shown on page 7. |
 <!-- END AUTO:SCOPE_MATRIX -->
 
 <!-- BEGIN AUTO:SARAH_CHECK -->
-Recorded Sarah-only checker: implementation checks passed; live-evidence checks passed. 0 blockers and 3 manual-review items are recorded. The checker does not assess completion of the whole team submission.
+Recorded Sarah-only checker: implementation checks incomplete; live-evidence checks passed. 1 blockers and 3 manual-review items are recorded. The checker does not assess completion of the whole team submission.
 <!-- END AUTO:SARAH_CHECK -->
 
 ## What is ready to merge
@@ -65,7 +65,7 @@ The source receipt is the time data was received, not the report-writing date. E
 | Xotelo catalogue | Chicago destination g35805; paged inventory | 02 Dec 2026 10:20:05 UTC |
 | Xotelo March rates | Exact stay, adults, one room, USD | 02 Dec 2026 10:20:13 UTC; to 02 Dec 2026 10:26:37 UTC |
 | Xotelo July rates | Exact stay, adults, one room, USD | 02 Dec 2026 10:26:54 UTC; to 02 Dec 2026 10:34:04 UTC |
-| OpenStreetMap / Overpass | Named attractions, parks, tags and coordinates | 02 Dec 2026 10:20:59 UTC |
+| OpenStreetMap / Overpass | Named attractions, parks, tags and coordinates | 04 Dec 2026 00:15:26 UTC |
 | Imported incident aggregates | 2022-2024 reports; 77 communities | Original download receipt absent from partner ZIP; supplied aggregates structurally verified |
 <!-- END AUTO:SOURCE_TABLE -->
 
@@ -153,7 +153,7 @@ The interface reuses local data and API caches and shows a spinner during slow w
 ## Actual conversation evidence
 
 <!-- BEGIN AUTO:LIVE_EVIDENCE -->
-Recorded live-application sessions: 36. Completed sessions containing provider metadata: 20; deterministic scope-decline sessions: 6; sessions with provider metadata and a follow-up: 14. The Task 5 Markdown export is present; inspect its complete turns against the logs before claiming rubric completion. The saved acceptance manifest verifies 6/6 scenarios; overall passed=True; transcripts written=True. Recorded 03 Dec 2026 06:13:18 UTC.
+Recorded live-application sessions: 12. Completed sessions containing provider metadata: 10; deterministic scope-decline sessions: 2; sessions with provider metadata and a follow-up: 4. The Task 5 Markdown export is present; inspect its complete turns against the logs before claiming rubric completion. The saved acceptance manifest verifies 6/6 scenarios; overall passed=True; transcripts written=True. Recorded 06 Dec 2026 00:02:11 UTC.
 <!-- END AUTO:LIVE_EVIDENCE -->
 
 Evidence: The full conversation export must include a missing-field exchange and an out-of-scope request. Mocked tests are labeled automated integration tests and are excluded from live-application evidence. A source-backed numerical membership check screens generated prose before display; its semantic limits are discussed on page 8.
@@ -210,7 +210,7 @@ Community rows combine attraction counts, the chosen month's average reported in
 | Jul | NEAR NORTH SIDE | 62 | 1,090.0 | 8 | $280.50 |
 | Jul | LOOP | 60 | 915.3 | 3 | $330.00 |
 | Jul | HYDE PARK | 22 | 221.0 | 1 | $275.00 |
-| Jul | ROGERS PARK | 24 | 378.0 | 1 | $235.00 |
+| Jul | ROGERS PARK | 24 | 363.7 | 1 | $235.00 |
 | Jul | WOODLAWN | 14 | 343.0 | 1 | $349.00 |
 <!-- END AUTO:AREAS -->
 
@@ -223,8 +223,8 @@ A stay recommendation requires known incident context, at least one matching att
 ## Saved grounded-explanation status
 
 <!-- BEGIN AUTO:SUMMARY_STATUS -->
-- March: passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 03 Dec 2026 05:46:39 UTC.
-- July: passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 03 Dec 2026 05:47:41 UTC.
+- March: passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 05 Dec 2026 23:53:01 UTC.
+- July: passed; verified model receipt; numbers passed. groq/openai/gpt-oss-120b; 05 Dec 2026 23:53:32 UTC.
 <!-- END AUTO:SUMMARY_STATUS -->
 
 The prompt receives only the top ten attractions, top five eligible communities and their verified data. Numbers are checked before display; factual tables remain when generation fails. A fallback table is not a successful model explanation.
@@ -308,6 +308,8 @@ Write a short traveler-friendly answer using only VERIFIED DATA.
 Use 'reported incidents'. Never label a neighbourhood or hotel safe, safest, dangerous, or crime-free.
 Incident counts describe reports, not a visitor's personal risk; explain this when comparing areas.
 Every numerical value, including numbers written as words, must occur in VERIFIED DATA.
+Copy every number exactly as written in VERIFIED DATA. Never round numbers or add decimals.
+Never compute totals, averages, or differences. If an exact value is absent, omit the number.
 Do not calculate new figures, invent availability, opening hours, travel times, rates, or bookings.
 Quote names and associate numbers with the correct record. Cheapest means among the fetched usable quotes.
 If rates are unavailable, make that clear; taxes and fees are unconfirmed when stated.
